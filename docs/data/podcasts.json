@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-11-28T02:23:35.564Z",
+    "updatedAt": "2026-11-28T16:19:05.052Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "20vc",
+      "showName": "20VC",
+      "category": "vc",
+      "title": "20VC: Why ARR Per Employee is a BS Metric | Message-Market Fit vs. Product-Market Fit: Why Founders Should Launch Broken Products | The Biggest Mistakes Founders Make When Scaling Sales Teams with David Paffenholz, Juicebox",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-arr-per-employee-is-a-bs-metric-message-market-fit-vs-product-market-fit-why-founders-should-launch-broken-products-the-biggest-mistakes-founders-make-when-scaling-sales-teams-with-david-paffenholz-juicebox",
+      "pubDate": "2026-11-28T07:07:00.000Z",
+      "duration": "01:00:34",
+      "summary": "David Paffenholz is the Co-Founder and CEO of Juicebox, one of Silicon Valley's fastest-growing AI startups. To date, Juicebox has raised $116M in funding, most recently an $80M Series B at an $850M v",
+      "art": "https://static.libsyn.com/p/assets/5/8/b/b/58bb128641335017a04421dee9605cbd/WhatsApp_Image_2026-11-27_at_12.10.01.jpeg"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -988,17 +999,6 @@
       "duration": "26:06",
       "summary": "Satya Nadella is the CEO of Microsoft and one of the greatest CEOs of our time. Satya has been at the company for an astonishing 34 years. When he joined, Microsoft had a market cap of $23.5BN. 22 yea",
       "art": "https://static.libsyn.com/p/assets/e/5/c/5/e5c54d6848e445c85f2e77a3093c12a1/WhatsApp_Image_2026-10-23_at_16.06.17.jpeg"
-    },
-    {
-      "showId": "20vc",
-      "showName": "20VC",
-      "category": "vc",
-      "title": "20VC: Why Robotics Will be 100x Bigger than Coding Agents | Inference Will Be a $10TRN Market: What No One Sees | Why Software Investors are F***** Today with Naveen Rao, Unconventional",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-robotics-will-be-100x-bigger-than-coding-agents-inference-will-be-a-10trn-market-what-no-one-sees-why-software-investors-are-f-today-with-naveen-rao-unconventional",
-      "pubDate": "2026-10-24T07:07:00.000Z",
-      "duration": "01:09:23",
-      "summary": "AGENDA: 05:00 Will we run out of energy? 19:00 Will specialised chips threaten NVIDIA's dominance? 26:00 Can we trust AI agents more than humans? 31:00 Will data companies become commodities? 36:00 Wh",
-      "art": "https://static.libsyn.com/p/assets/d/9/b/4/d9b4b33072db6fcc5f2e77a3093c12a1/WhatsApp_Image_2026-10-23_at_15.41.03.jpeg"
     },
     {
       "showId": "allin",
