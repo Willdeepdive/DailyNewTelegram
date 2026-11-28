@@ -1,69 +1,6 @@
 {
-  "generatedAt": "2026-11-27T17:35:25.968Z",
+  "generatedAt": "2026-11-28T16:18:59.006Z",
   "items": [
-    {
-      "title": "Anthropic set to be worth $1.9 trillion in strong Nasdaq debut",
-      "link": "https://newslink.reuters.com/click/48522344.57786/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTExMTkyNiZ1dG1fY29udGVudD0xMTE5MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B1caf2861",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-11-19T16:00:30.000Z",
-      "summary": "96 Anthropic is on track to be worth a massive $1.9 trillion when it launches on the Nasdaq on Thursday, as investors rush to own a stake in the world's first publicly ​traded frontier AI company. --> Technology Roundup Technology Roundup Anthropic set to be worth $1.9 trillion in strong Nasdaq debu",
-      "llmComment": null
-    },
-    {
-      "title": "Kirkland did $11.8 million in free legal work for Trump admin, Dems say",
-      "link": "https://newslink.reuters.com/click/48526940.38881/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249QWZ0ZXJub29uLURvY2tldCZ1dG1fdGVybT0xMTE5MjYmdXRtX2NvbnRlbnQ9MTExOTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B1ee50c9d",
-      "author": "The Afternoon Docket",
-      "source": "newsletter:The Afternoon Docket",
-      "pubDate": "2026-11-19T20:20:02.000Z",
-      "summary": "96 + Associate pay raises spread to more firms. The Afternoon Docket The Afternoon Docket A weekly newsletter by Reuters and Westlaw By Sara Merken What's going on this week? Associates at more major law firms are getting raises ; two DOJ lawyers are facing misconduct inquiries over AI use; and Keke",
-      "llmComment": null
-    },
-    {
-      "title": "Anthropic's splashy IPO fails to lift AI boat",
-      "link": "https://newslink.reuters.com/click/48531918.22388/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtRXVyb3BlJnV0bV90ZXJtPTExMjAyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158Bc86d1859",
-      "author": "Reuters Morning Bid Europe",
-      "source": "newsletter:Reuters Morning Bid Europe",
-      "pubDate": "2026-11-20T06:13:01.000Z",
-      "summary": "96 A look at the day ahead in European and global markets Morning Bid Europe Morning Bid Europe A look at the day ahead in European and global markets By Jiaxing Li, China Markets Correspondent Data refreshes every time you open this email. For more European market news, click here . Please send any",
-      "llmComment": null
-    },
-    {
-      "title": "AI's last stand?",
-      "link": "https://newslink.reuters.com/click/48533810.54714/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtVVMmdXRtX3Rlcm09MTEyMDI2JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0YiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158B0f8e63a6",
-      "author": "Reuters Morning Bid",
-      "source": "newsletter:Reuters Morning Bid",
-      "pubDate": "2026-11-20T11:30:23.000Z",
-      "summary": "96 Have we reached peak AI? Morning Bid Weekend Morning Bid Weekend A Reuters Open Interest newsletter Your weekly market recap, with reading, watching and listening recommendations from the ROI team From the Editor Hello Morning Bid readers! This should have been a fantastic week for AI bulls: Nvid",
-      "llmComment": null
-    },
-    {
-      "title": "Why Jeffrey Epstein loved Russia",
-      "link": "https://newslink.reuters.com/click/48533918.387264/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktQnJpZWZpbmcmdXRtX3Rlcm09MTEyMDI2JnV0bV9jb250ZW50PTExMjAyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158B7efa6fd9",
-      "author": "Reuters Daily Briefing",
-      "source": "newsletter:Reuters Daily Briefing",
-      "pubDate": "2026-11-20T12:01:09.000Z",
-      "summary": "96 And Donald Trump’s personalized diplomacy hits its limits. Daily Briefing Daily Briefing By Robert MacMillan Thank you for reading today’s edition of the Daily Briefing. Anthropic is testing Wall Street’s faith in the AI boom, President Trump says nuclear-arms limits with China and Russia will be",
-      "llmComment": null
-    },
-    {
-      "title": "The lame-duck judicial logjam",
-      "link": "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap",
-      "author": "The Daily Docket",
-      "source": "newsletter:The Daily Docket",
-      "pubDate": "2026-11-20T12:50:03.000Z",
-      "summary": "96 + Lifetime judgeships are on the line. The Daily Docket The Daily Docket A newsletter by Reuters and Westlaw By Caitlin Tremblay --> Good morning. Today let’s talk about judges, specifically those of the federal variety. There’s a bit of a Republican tug-of-war going on in the Senate over Preside",
-      "llmComment": null
-    },
-    {
-      "title": "PayPal names Claire Bramley as chief financial officer",
-      "link": "https://newslink.reuters.com/click/48534994.60434/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMTIwMjYmdXRtX2NvbnRlbnQ9MTEyMDI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Bba436e1f",
-      "author": "Reuters Business",
-      "source": "newsletter:Reuters Business",
-      "pubDate": "2026-11-20T13:01:53.000Z",
-      "summary": "96 Payments firm PayPal said on ​Friday it has named Claire ‌Bramley as chief financial officer, succeeding Jamie Miller, as part of ​a broader shake-up of ​its senior leadership team. --> Reuters Business Reuters Business PayPal names Claire Bramley as chief financial officer Anthropic IPO haul ris",
-      "llmComment": null
-    },
     {
       "title": "Anthropic's post-debut stumble delivers reality check for AI trade",
       "link": "https://newslink.reuters.com/click/48537659.52897/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTExMjAyNiZ1dG1fY29udGVudD0xMTIwMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B7a1189c0",
@@ -350,6 +287,33 @@
       "source": "newsletter:Reuters Technology Roundup",
       "pubDate": "2026-11-27T16:01:34.000Z",
       "summary": "96 The development could jeopardize a vast swathe of sensitive tactical, personnel and logistics data. --> Technology Roundup Technology Roundup Hackers breach US Air Force flagship Cloud One computing platform A million satellites? What SpaceX's Starmind could mean for Earth and space Black Friday ",
+      "llmComment": null
+    },
+    {
+      "title": "Sleeping agents",
+      "link": "https://newslink.reuters.com/click/48646424.31895/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGhlLVdlZWstSW4tQnJlYWtpbmd2aWV3cyZ1dG1fdGVybT0xMTI4MjYmdXRtX2NvbnRlbnQ9MTEyODI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B39382ad3",
+      "author": "The Week in Breakingviews",
+      "source": "newsletter:The Week in Breakingviews",
+      "pubDate": "2026-11-28T11:00:02.000Z",
+      "summary": "96 Plus: Chinese bond yields, and Anthropic’s financial mystery New: Explore Breakingviews subscription plans The Week in Breakingviews The Week in Breakingviews Insights from Reuters global financial commentary team --> By Peter Thal Larsen, Global Editor Welcome back! Wishing all our readers in th",
+      "llmComment": null
+    },
+    {
+      "title": "Russia turns its Libya boats around",
+      "link": "https://newslink.reuters.com/click/48650401.463033/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249V2Vla2VuZC1CcmllZmluZyZ1dG1fdGVybT0xMTI4MjYmdXRtX2NvbnRlbnQ9MTEyODI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B1eb72a3b",
+      "author": "Reuters Weekend Briefing",
+      "source": "newsletter:Reuters Weekend Briefing",
+      "pubDate": "2026-11-28T11:59:15.000Z",
+      "summary": "96 And what Starmind could mean for Earth and space. Weekend Briefing Weekend Briefing From Reuters Daily Briefing By Robert MacMillan, Reuters.com Weekend Editor Welcome to another Saturday with the Reuters Weekend Briefing crew. We have lots to read below, but first: Iran’s flogging of singer Para",
+      "llmComment": null
+    },
+    {
+      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
+      "link": "https://newslink.reuters.com/click/48652063.63692/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTExMjgyNiZ1dG1fY29udGVudD0xMTI4MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B78d69b6a",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2026-11-28T16:00:38.000Z",
+      "summary": "96 US online spending rose 11% to $13.1 billion on Black Friday, data from Adobe Analytics showed, topping its forecast as shoppers snapped up popular toys and AI-powered gadgets ​and stocked up on essentials as inflation weighs on holiday budgets. --> Technology Roundup Technology Roundup US Black ",
       "llmComment": null
     }
   ]
