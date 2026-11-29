@@ -1,33 +1,6 @@
 {
-  "generatedAt": "2026-11-28T16:18:59.006Z",
+  "generatedAt": "2026-11-29T16:27:04.005Z",
   "items": [
-    {
-      "title": "Anthropic's post-debut stumble delivers reality check for AI trade",
-      "link": "https://newslink.reuters.com/click/48537659.52897/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTExMjAyNiZ1dG1fY29udGVudD0xMTIwMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B7a1189c0",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-11-20T16:00:17.000Z",
-      "summary": "96 Anthropic's much-hyped arrival on Wall Street fizzled out on Friday, as a dramatic unraveling of the AI trade showed that even a blockbuster ​listing could not shake the gloom hanging over the sector. --> Technology Roundup Technology Roundup Anthropic's post-debut stumble delivers reality check ",
-      "llmComment": null
-    },
-    {
-      "title": "Know your chip customer",
-      "link": "https://newslink.reuters.com/click/48539028.31129/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGhlLVdlZWstSW4tQnJlYWtpbmd2aWV3cyZ1dG1fdGVybT0xMTIxMjYmdXRtX2NvbnRlbnQ9MTEyMTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Ba0d44b15",
-      "author": "The Week in Breakingviews",
-      "source": "newsletter:The Week in Breakingviews",
-      "pubDate": "2026-11-21T11:00:04.000Z",
-      "summary": "96 Plus: Unwinding the Bank of Jensen, and the US goes green – again New: Explore Breakingviews subscription plans The Week in Breakingviews The Week in Breakingviews Insights from Reuters global financial commentary team --> By Peter Thal Larsen, Global Editor Welcome back! Anthropic went public th",
-      "llmComment": null
-    },
-    {
-      "title": "Anthropic’s momentous debut falls flat",
-      "link": "https://newslink.reuters.com/click/48547345.450311/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249V2Vla2VuZC1CcmllZmluZyZ1dG1fdGVybT0xMTIxMjYmdXRtX2NvbnRlbnQ9MTEyMTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B16c0bc8c",
-      "author": "Reuters Weekend Briefing",
-      "source": "newsletter:Reuters Weekend Briefing",
-      "pubDate": "2026-11-21T12:04:21.000Z",
-      "summary": "96 And the SEC probes Nvidia’s accounting practices Weekend Briefing Weekend Briefing From Reuters Daily Briefing By Robert MacMillan, Reuters.com Weekend Editor Thanks for reading the Weekend Briefing. We have the latest stories on markets and politics below. But first, here’s our report on the lar",
-      "llmComment": null
-    },
     {
       "title": "Nvidia's accounting is a focus of US SEC investigation, sources say",
       "link": "https://newslink.reuters.com/click/48549206.41390/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTExMjEyNiZ1dG1fY29udGVudD0xMTIxMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B8d916d9e",
@@ -314,6 +287,15 @@
       "source": "newsletter:Reuters Technology Roundup",
       "pubDate": "2026-11-28T16:00:38.000Z",
       "summary": "96 US online spending rose 11% to $13.1 billion on Black Friday, data from Adobe Analytics showed, topping its forecast as shoppers snapped up popular toys and AI-powered gadgets ​and stocked up on essentials as inflation weighs on holiday budgets. --> Technology Roundup Technology Roundup US Black ",
+      "llmComment": null
+    },
+    {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "link": "https://newslink.reuters.com/click/48657476.56202/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTExMjkyNiZ1dG1fY29udGVudD0xMTI5MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Bb563b1a7",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2026-11-29T16:00:55.000Z",
+      "summary": "96 The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas in January, entering an increasingly crowded market that includes China's Unitree, Tesla and Hyundai Motor's Boston ​Dynamics. --> Technology Roundup Technology Roundup Samsung Electronics gears up for",
       "llmComment": null
     }
   ]
