@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-11-30T20:27:21.079Z",
-    "totalEpisodes": 150,
+    "updatedAt": "2026-12-01T04:33:05.835Z",
+    "totalEpisodes": 135,
     "health": [
       {
         "id": "20vc",
@@ -18,8 +18,8 @@
       {
         "id": "jre",
         "name": "Joe Rogan Experience",
-        "ok": true,
-        "count": 15
+        "ok": false,
+        "error": "所有源均失败"
       },
       {
         "id": "indicator",
@@ -96,7 +96,7 @@
       "id": "jre",
       "name": "Joe Rogan Experience",
       "category": "general",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "art": null,
       "link": "https://feeds.megaphone.fm/GLT1412515089"
     },
     {
@@ -198,17 +198,6 @@
       "art": "https://static.libsyn.com/p/assets/5/8/b/b/58bb128641335017a04421dee9605cbd/WhatsApp_Image_2026-11-27_at_12.10.01.jpeg"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2588 - Deric Poston & Ehsan Ahmad",
-      "link": "https://traffic.megaphone.fm/GLT5769762647.mp3",
-      "pubDate": "2026-11-27T18:00:00.000Z",
-      "duration": "10499",
-      "summary": "Deric Poston and Ehsan Ahmad are stand-up comedians and hosts of \"The Solid Show with Deric and Ehsan.\"www.youtube.com/@TheSolidShow1www.patreon.com/cw/TheSolidShowwww.youtube.com/@ehsanjahmadwww.ehsa",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/9e6fd7d6-e9f7-11f1-a7d8-8f63ca85b2be/image/e900079264ea970b6cb687a43b46d11c.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -218,17 +207,6 @@
       "duration": "605",
       "summary": "Today we're bringing you an episode from our friends at Short Wave on the economic toll this year's El Niño could have. Peru's anchovy industry, the largest single-species fishery in the world, is bei",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F01%2F9f%2Fc0ef3b01421dbf4d4fa7217133a2%2F27b9a00b-0409-4034-be07-1363a3f7e12c.jpg"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2587 - Anthony Kim",
-      "link": "https://traffic.megaphone.fm/GLT9030692803.mp3",
-      "pubDate": "2026-11-26T18:00:00.000Z",
-      "duration": "8193",
-      "summary": "Anthony Kim is a professional golfer competing in LIV Golf. A three-time PGA Tour winner and member of the 2008 U.S. Ryder Cup team, he returned to professional golf in 2024 following a 12-year absenc",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/cd9cc458-e92d-11f1-85de-7723364e53f0/image/773e84fe8b593efad8ceb25164090619.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
@@ -253,17 +231,6 @@
       "art": "https://static.libsyn.com/p/assets/c/8/a/5/c8a56cf003798980a04421dee9605cbd/WhatsApp_Image_2026-11-25_at_13.48.33.jpeg"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2586 - Jocko Willink",
-      "link": "https://traffic.megaphone.fm/GLT3001876879.mp3",
-      "pubDate": "2026-11-25T18:00:00.000Z",
-      "duration": "9414",
-      "summary": "Jocko Willink is a retired U.S. Navy SEAL, author, podcaster, and leadership instructor. He hosts the \"Jocko Podcast\" and authored several books, including \"Way of the Warrior Kid,\" which has been ada",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d65cc440-e7f6-11f1-92c7-07f9881e21ab/image/c71a3adb1fb611dc0ae79d3ffaf6eb0c.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "talksat",
       "showName": "Talks at GS",
       "category": "finance",
@@ -284,17 +251,6 @@
       "duration": "508",
       "summary": "Why have prices for budget groceries risen faster than name brands? Meet cheapflation. Fact checking by Sierra Juarez . Your Next Listen – Go ask ALICE about grocery prices –Over 2,000 episodes in our",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F55%2F90%2Fceaff47746b7ac0b788a820ff462%2Fc51db5f4-97e6-4da5-97f0-1f2dea5f5aa4.png"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2585 - Sam Tripoli & Eddie Bravo",
-      "link": "https://traffic.megaphone.fm/GLT3903659981.mp3",
-      "pubDate": "2026-11-24T18:00:00.000Z",
-      "duration": "10481",
-      "summary": "Sam Tripoli is a stand-up comedian, writer, and host of the \"Tin Foil Hat with Sam Tripoli\" podcast. He also co-hosts several podcasts, including \"Cash Daddies\" and \"Broken Simulation.\" His latest sta",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/f0ddd1ca-e7b9-11f1-a591-d7385ac06142/image/6be06ba8f7fa3521240c26c8f984f1b1.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -374,17 +330,6 @@
       "art": "https://static.libsyn.com/p/assets/2/2/f/d/22fd0b9c51d9114ea04421dee9605cbd/1_Pod_E298.png"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2584 - Mike Baker",
-      "link": "https://traffic.megaphone.fm/GLT2887940704.mp3",
-      "pubDate": "2026-11-20T18:00:00.000Z",
-      "duration": "10079",
-      "summary": "Mike Baker is a former CIA covert operations officer and CEO of Portman Square Group, a global intelligence and security firm. He is the author of \"Company Rules\" and host of the twice-daily news podc",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/1ea015ee-e497-11f1-8bae-bb726a86569e/image/0ca9f9f522caabb328c6ce7d87999875.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "ezraklein",
       "showName": "The Ezra Klein Show",
       "category": "politics",
@@ -405,17 +350,6 @@
       "duration": "564",
       "summary": "This week’s indicators: Software outages are piling up, Black Friday deals might not actually be Black Friday deals, and companies are cashing in on tariff refund payouts. Fact-checking by Leyla Doss.",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd7%2Fce%2F6f4e73014228963205f024e801b7%2F0dcd815b-6f54-4a26-8270-b11e4334de5e.png"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2583 - Bob Gymlan",
-      "link": "https://traffic.megaphone.fm/GLT1211480054.mp3",
-      "pubDate": "2026-11-19T18:00:00.000Z",
-      "duration": "10209",
-      "summary": "Bob Gymlan is a YouTuber who explores cryptozoology, unexplained phenomena, and other mysterious topics.www.patreon.com/BobGymlanwww.youtube.com/@BobGymlan Perplexity: Download the app or ask Perplexi",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/40e30eaa-e3e2-11f1-9bd1-c34e7b9c9d32/image/817bb93be3a7453d0a3bd56fe12e81d8.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
@@ -473,17 +407,6 @@
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2582 - Greg Anderson",
-      "link": "https://traffic.megaphone.fm/GLT8132860054.mp3",
-      "pubDate": "2026-11-18T18:00:00.000Z",
-      "duration": "9994",
-      "summary": "Greg Anderson is a Brazilian jiu-jitsu black belt, U.S. Army veteran, former law enforcement officer, and founder of Electric North Jiu-Jitsu. He is the author of \"Courage Through Adversity\" and host ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/2e58f11e-e306-11f1-8e27-277008c7b349/image/0242781da8df6edfd95c11b2c79ddb31.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -515,17 +438,6 @@
       "duration": "1195",
       "summary": "When APL (Athletic Propulsion Labs) set out to create basketball shoes that helped athletes instantly jump higher, the technology worked so well that the NBA banned the shoes for providing the wearer ",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "JRE MMA Show #189 with Tommy McMililen",
-      "link": "https://traffic.megaphone.fm/GLT7685860836.mp3",
-      "pubDate": "2026-11-17T18:00:00.000Z",
-      "duration": "8922",
-      "summary": "Joe sits down with Tommy McMillen, a professional mixed martial artist competing in the UFC Featherweight division.www.ufc.com/athlete/tommy-mcmillenwww.youtube.com/@TommyGunMafia Download Uber Eats a",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/e4225d06-e238-11f1-8b63-ab796739cefe/image/3af13aedebea55521f19b57a05fbe000.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -605,17 +517,6 @@
       "art": "https://static.libsyn.com/p/assets/c/b/1/f/cb1fdd299945f2f6a04421dee9605cbd/1_Pod_E297.png"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2581 - Protect Our Parks 18",
-      "link": "https://traffic.megaphone.fm/GLT2131296942.mp3",
-      "pubDate": "2026-11-13T18:30:00.000Z",
-      "duration": "13648",
-      "summary": "Shane Gillis is the co-host of \"Matt and Shane's Secret Podcast,\" creator and star of Netflix's comedy series \"Tires,\" and one half of the sketch comedy duo Gilly and Keeves. His new movie, \"Madden,\" ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/8ea2bc8c-df8a-11f1-b646-13979babfcd7/image/a8ad6548fba60b52f5dc74e5619bae7e.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "ezraklein",
       "showName": "The Ezra Klein Show",
       "category": "politics",
@@ -636,17 +537,6 @@
       "duration": "546",
       "summary": "This week’s indicators: Inflation is disturbing, workers are getting their stolen wages back, and NVIDIA ex-CEO’s alleged affairs become a $465 billion business expense. (Woof!) Fact-checking by Tyler",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F27%2Fff%2Fe7924a7241bb8b92527f80b3fa34%2F7bd550be-ddc6-4c3f-83fe-fc2a9a8969c4.png"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2580 - Kenneth Lacovara",
-      "link": "https://traffic.megaphone.fm/GLT9977701761.mp3",
-      "pubDate": "2026-11-12T18:00:00.000Z",
-      "duration": "8829",
-      "summary": "Kenneth Lacovara, PhD, is a paleontologist, founding dean of the School of Earth & Environment at Rowan University, and director of the Jean & Ric Edelman Fossil Park. He is the author of \"Why Dinosau",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/717f0dd4-de4c-11f1-af83-9f5e45b228c5/image/3f909d4d2c389987a417643139868e55.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
@@ -682,17 +572,6 @@
       "art": "https://static.libsyn.com/p/assets/7/2/7/1/72719cd1d3fab9eea04421dee9605cbd/WhatsApp_Image_2026-11-11_at_16.36.40.jpeg"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "JRE MMA Show #188 with Paddy Pimblett",
-      "link": "https://traffic.megaphone.fm/GLT7656101079.mp3",
-      "pubDate": "2026-11-11T18:00:00.000Z",
-      "duration": "10902",
-      "summary": "Joe sits down with Paddy Pimblett, a professional mixed martial artist currently competing in the UFC Lightweight division.www.youtube.com/@PaddyTheBaddyUFCwww.thebaddy.com Don’t miss out on all the a",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/61caf9fa-dd90-11f1-a603-032ff04a3020/image/0b39d2f62a17a13c93dc0cf1e5b219b6.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -724,17 +603,6 @@
       "duration": "55:36",
       "summary": "(0:00) Axon CEO Rick Smith joins David Friedberg (2:39) History of TASER/Axon: brink of bankruptcy to IPO (9:05) Going public during the dot-com crash, selling to police, battling shorts and an SEC in",
       "art": "https://static.libsyn.com/p/assets/0/d/7/2/0d727740547c20335f2e77a3093c12a1/1_Pod_RickSmith.png"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2579 - Gary Sinise",
-      "link": "https://traffic.megaphone.fm/GLT8785723657.mp3",
-      "pubDate": "2026-11-10T18:00:00.000Z",
-      "duration": "8160",
-      "summary": "Gary Sinise is an Academy Award-nominated actor, musician, director, author, and philanthropist. His new book, \"Graceful Warrior,\" is available now.www.nelsonbooks.com/books/graceful-warrior/www.youtu",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/ccadeb34-dca4-11f1-af0c-13d358cf1a21/image/24cd4d036137fe8adb3ee33083f9a781.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -825,28 +693,6 @@
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2578 - Calley Means",
-      "link": "https://traffic.megaphone.fm/GLT2681832801.mp3",
-      "pubDate": "2026-11-06T18:00:00.000Z",
-      "duration": "8671",
-      "summary": "Calley Means is a health advocate, author, and former senior advisor to the United States Department of Health and Human Services. He is also a co-founder of Truemed and co-author of the book \"Good En",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/9a21b2c6-d99e-11f1-9c2f-e7736191fbbd/image/dba6a76aabfc978b8b4a6ff1a695f11e.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2577 - Gregory Forth",
-      "link": "https://traffic.megaphone.fm/GLT6183630462.mp3",
-      "pubDate": "2026-11-05T18:00:00.000Z",
-      "duration": "8559",
-      "summary": "Gregory Forth, DPhil, is an anthropologist, Fellow of the Royal Society of Canada, and author of \"Between Ape and Human: An Anthropologist on the Trail of a Hidden Hominid.\"www.pegasusbooks.com/books/",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/6a6c6c02-d907-11f1-ab03-1beaa1609dd6/image/b73d63cd1ed6730e66fcc997aeaa0c94.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "talksat",
       "showName": "Talks at GS",
       "category": "finance",
@@ -889,17 +735,6 @@
       "duration": "00:50:04",
       "summary": "Tuesday night, a blue tsunami crashed across the political map. Democrats won control of the House and the Senate with room to spare, flipping seats in states that once seemed unimaginable: South Caro",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2576 - Dr. Peter McCullough",
-      "link": "https://traffic.megaphone.fm/GLT1721245652.mp3",
-      "pubDate": "2026-11-04T18:00:00.000Z",
-      "duration": "9728",
-      "summary": "Peter A. McCullough, MD, MPH, is a physician, author, and chief scientific officer of The Wellness Company. His most recent book is \"Vaccines: Mythology, Ideology, and Reality,\" co-authored with John ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/843a4c4c-d814-11f1-b9a1-43aa4be9aada/image/764aae128b0171ebac833146ecdfed19.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "20vc",
