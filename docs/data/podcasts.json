@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-02T04:51:19.432Z",
+    "updatedAt": "2026-12-02T12:20:23.853Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "The spite acquisition that launched Warren Buffett (encore)",
+      "link": "https://www.npr.org/2026/12/02/nx-s1-6060852/the-spite-acquisition-that-launched-warren-buffett-encore",
+      "pubDate": "2026-12-02T08:00:00.000Z",
+      "duration": "541",
+      "summary": "Legendary investor Warren Buffett died Tuesday at the age of 96. Buffett led his company, Berkshire Hathaway, for six decades. We did a two-part series on his life and career last year, and are re-air",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffa%2F0e%2F3c09b54f491d85a1fa1dce28d376%2Fd8a58e81-1176-45a9-94f7-8d5d0b9598ea.jpg"
+    },
     {
       "showId": "lexfridman",
       "showName": "Lex Fridman Podcast",
@@ -790,17 +801,6 @@
       "duration": "00:54:33",
       "summary": "Democrats are on track to have more power in the next Congress than they’ve had since 2009. How can they navigate the divides in a party that now stretches from Abdul El-Sayed in Michigan to Adam Hami",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Where did all the sitcoms go?",
-      "link": "https://www.npr.org/2026/11/10/nx-s1-6035016/where-did-all-the-sitcoms-go",
-      "pubDate": "2026-11-10T08:00:00.000Z",
-      "duration": "562",
-      "summary": "Comedy writer and producer Mike Schur (\"The Good Place,\" \"Parks and Recreation\") breaks down how streaming killed the classic sitcom — and what comedy is doing to survive. Fact checking by Leyla Doss.",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F5d%2F6c%2F628bda544ddf980c0410ff059e2c%2F67363c67-7dc1-4fa3-bfec-3ead45e56afa.png"
     },
     {
       "showId": "20vc",
