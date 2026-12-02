@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-01T09:09:29.750Z",
+    "updatedAt": "2026-12-02T04:51:19.432Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -165,6 +165,39 @@
   ],
   "episodes": [
     {
+      "showId": "lexfridman",
+      "showName": "Lex Fridman Podcast",
+      "category": "tech",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=daniel-kokotajlo",
+      "pubDate": "2026-12-01T22:43:29.000Z",
+      "duration": "3:48:01",
+      "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI cou",
+      "art": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2589 - Bobby Lee",
+      "link": "https://traffic.megaphone.fm/GLT5209042220.mp3",
+      "pubDate": "2026-12-01T18:00:00.000Z",
+      "duration": "6567",
+      "summary": "Bobby Lee is a comedian and actor who hosts \"Bad Friends\" with Andrew Santino and \"TigerBelly\" with Khalyla Kuhn. His new special, \"Finally,\" is streaming on Hulu.www.hulu.com/movie/bobby-lee-finally ",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/603b6366-ed0f-11f1-9e67-e7751a0c5a42/image/3ee4ece1ded301472c4aa29876b2c769.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "ezraklein",
+      "showName": "The Ezra Klein Show",
+      "category": "politics",
+      "title": "My Favorite Novel About A.I. Isn’t Really About A.I.",
+      "link": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+      "pubDate": "2026-12-01T10:00:00.000Z",
+      "duration": "01:06:30",
+      "summary": "Kazuo Ishiguro is one of our great living novelists, a winner of a Nobel Prize in Literature and someone I’ve been hoping to have on the show for years. His novels — including “ Never Let Me Go ,” “ T",
+      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -215,7 +248,7 @@
       "title": "#2588 - Deric Poston & Ehsan Ahmad",
       "link": "https://traffic.megaphone.fm/GLT5769762647.mp3",
       "pubDate": "2026-11-27T18:00:00.000Z",
-      "duration": "10499",
+      "duration": "10739",
       "summary": "Deric Poston and Ehsan Ahmad are stand-up comedians and hosts of \"The Solid Show with Deric and Ehsan.\"www.youtube.com/@TheSolidShow1www.patreon.com/cw/TheSolidShowwww.youtube.com/@ehsanjahmadwww.ehsa",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/9e6fd7d6-e9f7-11f1-a7d8-8f63ca85b2be/image/e900079264ea970b6cb687a43b46d11c.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
@@ -891,17 +924,6 @@
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2576 - Dr. Peter McCullough",
-      "link": "https://traffic.megaphone.fm/GLT1721245652.mp3",
-      "pubDate": "2026-11-04T18:00:00.000Z",
-      "duration": "9728",
-      "summary": "Peter A. McCullough, MD, MPH, is a physician, author, and chief scientific officer of The Wellness Company. His most recent book is \"Vaccines: Mythology, Ideology, and Reality,\" co-authored with John ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/843a4c4c-d814-11f1-b9a1-43aa4be9aada/image/764aae128b0171ebac833146ecdfed19.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "20vc",
       "showName": "20VC",
       "category": "vc",
@@ -1186,17 +1208,6 @@
       "duration": "1:01:44",
       "summary": "来和「声东击西」一起线下庆祝十周年吧！ 从 10 月 10 日至 12 月 9 日，我们将和「岩时攀岩」一起，在北京、上海、杭州三座城市的活动门店，推出「声东击西」的十周年定制攀岩线路。 如果你本来就攀岩，欢迎来到线下爬一爬这条线，参加打卡体验活动并带走一份小礼物；即使不会攀岩也没关系，因为我们就是想要换一种方式和你一起庆祝十周年，所以即使不上墙，只是拍照打卡，也能带走一份属于十周年的小纪念。 除",
       "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/episodes/2/2f9cb979-23b4-4112-b345-4cb9fd31014b/cover.jpg?v=1"
-    },
-    {
-      "showId": "ezraklein",
-      "showName": "The Ezra Klein Show",
-      "category": "politics",
-      "title": "‘This Is Nuts.’ An OpenAI Insider Explains Why He Quit.",
-      "link": "https://www.nytimes.com/2026/10/06/opinion/ezra-klein-podcast-david-robinson.html",
-      "pubDate": "2026-10-07T09:00:00.000Z",
-      "duration": "01:11:24",
-      "summary": "Last week, David Robinson resigned from OpenAI. He’d been in charge of writing the safety reports for new models and came to believe that OpenAI and the broader artificial intelligence industry lack t",
-      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
     },
     {
       "showId": "talksat",
@@ -1603,17 +1614,6 @@
       "pubDate": "2026-03-01T04:33:22.000Z",
       "duration": "2:42:27",
       "summary": "Rick Beato is a music educator, interviewer, producer, songwriter, and a true multi-instrument musician, playing guitar, bass, cello piano. His incredible YouTube channel celebrates great musicians mu",
-      "art": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg"
-    },
-    {
-      "showId": "lexfridman",
-      "showName": "Lex Fridman Podcast",
-      "category": "tech",
-      "title": "#491 – OpenClaw: The Viral AI Agent that Broke the Internet Peter Steinberger",
-      "link": "https://lexfridman.com/peter-steinberger/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=peter-steinberger",
-      "pubDate": "2026-02-12T03:10:39.000Z",
-      "duration": "3:25:50",
-      "summary": "Peter Steinberger is the creator of OpenClaw, an open-source AI agent framework thats the fastest-growing project in GitHub history. Thank you for listening ❤ Check out our sponsors: https://lexfridma",
       "art": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg"
     },
     {
