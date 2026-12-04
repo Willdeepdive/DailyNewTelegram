@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-03T20:21:32.041Z",
+    "updatedAt": "2026-12-04T16:16:44.563Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,39 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Is America’s creative class shrinking?",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6064856/is-americas-creative-class-shrinking",
+      "pubDate": "2026-12-04T15:48:34.000Z",
+      "duration": "537",
+      "summary": "Is the creative class in the U.S. shrinking? It’s not easy to find out. Today on the show: the art and science of measuring how cultural workers are faring amid disruptions like generative AI. Fact ch",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2Fb6%2Ffc254697474c835bcf35be8ec081%2F30da5c47-57ab-4357-ac4e-6de2460142f0.png"
+    },
+    {
+      "showId": "talksat",
+      "showName": "Talks at GS",
+      "category": "finance",
+      "title": "Dame Amanda Blanc’s Playbook for Transformational Leadership",
+      "link": "https://traffic.megaphone.fm/GLD3664107487.mp3",
+      "pubDate": "2026-12-04T14:00:00.000Z",
+      "duration": "1229",
+      "summary": "Dame Amanda Blanc took charge of Aviva during a global pandemic and had just 30 days to set a new direction. In this episode of Talks at GS with Anna Skoglund, Goldman Sachs’ co-head of investment ban",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "ezraklein",
+      "showName": "The Ezra Klein Show",
+      "category": "politics",
+      "title": "We Outlawed Animal Cruelty. Except Where It’s Most Common.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/ezra-klein-podcast-lewis-bollard.html",
+      "pubDate": "2026-12-04T10:00:00.000Z",
+      "duration": "01:08:10",
+      "summary": "Most of us already know that the way we treat animals in industrial agriculture is wrong. In polls, Americans overwhelmingly find many standard factory farming practices unacceptable. But the system c",
+      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -770,17 +803,6 @@
       "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
     },
     {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Should personal finance be part of the liberal arts?",
-      "link": "https://www.npr.org/2026/11/12/nx-s1-6037729/should-personal-finance-be-part-of-the-liberal-arts",
-      "pubDate": "2026-11-12T08:00:00.000Z",
-      "duration": "561",
-      "summary": "We take you inside an AP personal finance class in Alabama where students are learning about Roth IRAs and compound interest. As states add personal finance classes, should business be more woven into",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F2d%2Ff9%2F09a15958453b9cc3b5ad45af3555%2Fdcf918a1-abaf-4227-ae3f-2e0f99b7c394.jpg"
-    },
-    {
       "showId": "20vc",
       "showName": "20VC",
       "category": "vc",
@@ -1199,17 +1221,6 @@
       "art": "https://static.libsyn.com/p/assets/0/5/1/0/05106eb3c174bb5de5bbc093207a2619/1_Pod_E292.png"
     },
     {
-      "showId": "ezraklein",
-      "showName": "The Ezra Klein Show",
-      "category": "politics",
-      "title": "Intelligence Isnt Power",
-      "link": "https://www.nytimes.com/2026/10/09/opinion/ezra-klein-podcast-arvind-narayanan.html",
-      "pubDate": "2026-10-09T09:00:00.000Z",
-      "duration": "01:01:29",
-      "summary": "At the center of the country’s debates over artificial intelligence is a simple but hard question: What kind of technology is this? Is A.I. a kind of “alien mind”? Are we unleashing a new species on t",
-      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
       "showId": "etw",
       "showName": "声东击西",
       "category": "zh",
@@ -1438,17 +1449,6 @@
       "pubDate": "2026-07-17T18:53:00.000Z",
       "duration": "1178",
       "summary": "The 2026 FIFA World Cup is set to become the largest and most inclusive tournament in the sport's history, spanning 104 soccer matches across the US, Canada, and Mexico. Carlos Cordeiro, senior adviso",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "talksat",
-      "showName": "Talks at GS",
-      "category": "finance",
-      "title": "Strengthening the Navy SEAL Community Amid Geopolitical Shifts",
-      "link": "https://traffic.megaphone.fm/GLD9255890037.mp3",
-      "pubDate": "2026-07-01T15:01:00.000Z",
-      "duration": "1399",
-      "summary": "The Navy SEAL Foundation serves as a critical pillar of support for the SEAL community, providing comprehensive resources for active-duty operators, veterans, and their families. Goldman Sachs’ Vanya ",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
