@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-03",
+  "lastRun": "2026-12-04",
   "feeds": [
     {
       "name": "Stratechery",
@@ -55,7 +55,7 @@
       "url": "https://news.crunchbase.com/feed/",
       "ok": false,
       "itemCount": 0,
-      "consecutiveFails": 1,
+      "consecutiveFails": 2,
       "error": "HTTP 403 for https://news.crunchbase.com/feed/"
     },
     {
@@ -211,7 +211,7 @@
       "name": "email",
       "url": "sources/newsletters.json",
       "ok": true,
-      "itemCount": 34,
+      "itemCount": 41,
       "consecutiveFails": 0,
       "skipped": false
     }
