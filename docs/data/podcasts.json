@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T16:16:44.563Z",
+    "updatedAt": "2026-12-04T21:53:39.816Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2592 - Taylor McMahon",
+      "link": "https://traffic.megaphone.fm/GLT9754217744.mp3",
+      "pubDate": "2026-12-04T18:00:00.000Z",
+      "duration": "10308",
+      "summary": "Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.www.youtube.com/@tayjmcm www.tayjmcm.com Perplexity: Download the app or ask Perplexity any",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -845,17 +856,6 @@
       "duration": "55:36",
       "summary": "(0:00) Axon CEO Rick Smith joins David Friedberg (2:39) History of TASER/Axon: brink of bankruptcy to IPO (9:05) Going public during the dot-com crash, selling to police, battling shorts and an SEC in",
       "art": "https://static.libsyn.com/p/assets/0/d/7/2/0d727740547c20335f2e77a3093c12a1/1_Pod_RickSmith.png"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2579 - Gary Sinise",
-      "link": "https://traffic.megaphone.fm/GLT8785723657.mp3",
-      "pubDate": "2026-11-10T18:00:00.000Z",
-      "duration": "8160",
-      "summary": "Gary Sinise is an Academy Award-nominated actor, musician, director, author, and philanthropist. His new book, \"Graceful Warrior,\" is available now.www.nelsonbooks.com/books/graceful-warrior/www.youtu",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/ccadeb34-dca4-11f1-af0c-13d358cf1a21/image/24cd4d036137fe8adb3ee33083f9a781.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
