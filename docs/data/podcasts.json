@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-05T02:09:17.823Z",
+    "updatedAt": "2026-12-05T16:29:44.541Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "20vc",
+      "showName": "20VC",
+      "category": "vc",
+      "title": "20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated | Why Foundation Model Companies Are a Race to the Bottom | How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive",
+      "pubDate": "2026-12-05T15:24:00.000Z",
+      "duration": "57:26",
+      "summary": "Richard Socher is the Co-Founder and CEO of Recursive Superintelligence, building AI that improves itself, with $650M raised from GV, NVIDIA and AMD. He previously co-founded You.com, which raised app",
+      "art": "https://static.libsyn.com/p/assets/6/4/0/d/640dff2d92ea31105f2e77a3093c12a1/WhatsApp_Image_2026-12-04_at_14.29.31-20261205-rb7mkbb3i7.jpeg"
+    },
     {
       "showId": "allin",
       "showName": "All-In",
@@ -988,17 +999,6 @@
       "duration": "01:02:10",
       "summary": "Erik Bernhardsson is the Co-Founder and CEO of Modal, the AI infrastructure platform for training models, running inference and powering AI agents. Modal has raised over $1.2 billion, including a rece",
       "art": "https://static.libsyn.com/p/assets/e/8/7/2/e872067a63cd07335f2e77a3093c12a1/WhatsApp_Image_2026-10-30_at_13.54.30.jpeg"
-    },
-    {
-      "showId": "20vc",
-      "showName": "20VC",
-      "category": "vc",
-      "title": "20VC: David Tisch on Why High Ownership and Concentration is BS | Why No Manager Actually Wants to Stay Small | Why Competing with the Mega Platforms is a Losing Game | Why the Lean Startup is a Fake?",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-david-tisch-on-why-high-ownership-and-concentration-is-bs-why-no-manager-actually-wants-to-stay-small-why-competing-with-the-mega-platforms-is-a-losing-game-why-the-lean-startup-is-a-fake",
-      "pubDate": "2026-10-31T07:07:00.000Z",
-      "duration": "01:16:56",
-      "summary": "David Tisch is the Founder of Box Group, one of the best seed funds of the last decade with early investments in Cursor, Baseten and Clay to name a few. Today the fund invests from two funds, a $275M ",
-      "art": "https://static.libsyn.com/p/assets/9/5/7/1/9571e67f0f307d07a04421dee9605cbd/WhatsApp_Image_2026-10-30_at_13.54.13.jpeg"
     },
     {
       "showId": "allin",
