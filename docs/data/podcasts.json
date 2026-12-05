@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T21:53:39.816Z",
+    "updatedAt": "2026-12-05T02:09:17.823Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "allin",
+      "showName": "All-In",
+      "category": "tech",
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "link": "https://allinchamathjason.libsyn.com/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffetts-legacy",
+      "pubDate": "2026-12-05T00:24:00.000Z",
+      "duration": "01:26:40",
+      "summary": "(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open sourc",
+      "art": "https://static.libsyn.com/p/assets/e/d/2/a/ed2a276afb597bb2a04421dee9605cbd/1_Pod_E299.png"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -1208,17 +1219,6 @@
       "duration": "25:17",
       "summary": "(0:00) Martin Shkreli joins the Besties! (0:55) Why quantum computing is a one-trick business and why he's betting against it (7:42) The drugs big pharma sells too cheap and his journey from hedge fun",
       "art": "https://static.libsyn.com/p/assets/0/3/8/9/03899771e763cf5de5bbc093207a2619/Podcast_Thumbnail_-_AIS_26_2.png"
-    },
-    {
-      "showId": "allin",
-      "showName": "All-In",
-      "category": "tech",
-      "title": "Is Claude Conscious? Pope Rejects, Model Welfare Movement, OpenAI's Math Backlash, France Riots",
-      "link": "https://allinchamathjason.libsyn.com/is-claude-conscious-pope-rejects-model-welfare-movement-openais-math-backlash-france-riots",
-      "pubDate": "2026-10-10T02:06:00.000Z",
-      "duration": "01:33:15",
-      "summary": "(0:00) Bestie intros! (2:53) Anthropic believes Claude might be conscious: a new religion? Lobbying the Pope, alignment risks, model welfare (38:28) OpenAI's math breakthroughs and community backlash ",
-      "art": "https://static.libsyn.com/p/assets/0/5/1/0/05106eb3c174bb5de5bbc093207a2619/1_Pod_E292.png"
     },
     {
       "showId": "etw",
