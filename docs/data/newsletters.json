@@ -1,42 +1,6 @@
 {
-  "generatedAt": "2026-12-04T16:16:38.385Z",
+  "generatedAt": "2026-12-05T16:29:36.305Z",
   "items": [
-    {
-      "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-      "link": "https://newslink.reuters.com/click/48636676.57321/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTExMjYyNiZ1dG1fY29udGVudD0xMTI2MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B5c125118",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-11-26T16:00:40.000Z",
-      "summary": "96 China's Z.AI has fallen behind schedule on its next flagship AI model, while rival Moonshot AI expects the interval between major releases could double from six months to a year ​or longer if it loses access to overseas computing power, people familiar with the matter said. --> Technology Roundup",
-      "llmComment": null
-    },
-    {
-      "title": "Is this a dead turkey bounce?",
-      "link": "https://newslink.reuters.com/click/48640029.3822/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtRXVyb3BlJnV0bV90ZXJtPTExMjcyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158B98d4390a",
-      "author": "Reuters Morning Bid Europe",
-      "source": "newsletter:Reuters Morning Bid Europe",
-      "pubDate": "2026-11-27T06:00:09.000Z",
-      "summary": "96 A look at the day ahead in European and global markets Morning Bid Europe Morning Bid Europe A look at the day ahead in European and global markets By Stella Qiu, Australia Economics & Markets Correspondent Data refreshes every time you open this email. For more European market news, click here .",
-      "llmComment": null
-    },
-    {
-      "title": "Trump asks Putin to ease aggression",
-      "link": "https://newslink.reuters.com/click/48642068.389330/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktQnJpZWZpbmcmdXRtX3Rlcm09MTEyNzI2JnV0bV9jb250ZW50PTExMjcyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158Bde6f4f34",
-      "author": "Reuters Daily Briefing",
-      "source": "newsletter:Reuters Daily Briefing",
-      "pubDate": "2026-11-27T12:06:24.000Z",
-      "summary": "96 And Zelenskiy makes a Hitler comparison. Daily Briefing Daily Briefing By Robert MacMillan Happy Friday and thanks for reading today’s edition of the Daily Briefing. Donald Trump says Vladimir Putin is welcome to attend the next G20 meeting and Volodymyr Zelenskiy makes a caustic Hitler reference",
-      "llmComment": null
-    },
-    {
-      "title": "Trump's new tariffs aim to prise global trade from China's grip",
-      "link": "https://newslink.reuters.com/click/48642851.49592/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMTI3MjYmdXRtX2NvbnRlbnQ9MTEyNzI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Bdc93b84a",
-      "author": "Reuters Business",
-      "source": "newsletter:Reuters Business",
-      "pubDate": "2026-11-27T13:02:32.000Z",
-      "summary": "96 The latest tariff hikes are set to inflame trade tension with Beijing, making it the key target of Washington's bid ​to reorder global trade by punishing the factory of the world through pressure on other countries. --> Reuters Business Reuters Business Trump's new tariffs aim to prise global tra",
-      "llmComment": null
-    },
     {
       "title": "Hackers breach US Air Force flagship Cloud One computing platform",
       "link": "https://newslink.reuters.com/click/48645149.57610/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTExMjcyNiZ1dG1fY29udGVudD0xMTI3MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B48a7a4da",
@@ -368,6 +332,33 @@
       "source": "newsletter:Reuters Technology Roundup",
       "pubDate": "2026-12-04T16:00:54.000Z",
       "summary": "96 The New York Times said on ​Friday it was shutting ‌down its application programming interfaces (APIs) to protect ​its intellectual property ​from unauthorized use. --> Technology Roundup Technology Roundup New York Times to shut down APIs to protect content from unauthorized use SK Hynix drops $",
+      "llmComment": null
+    },
+    {
+      "title": "Meddling with markets",
+      "link": "https://newslink.reuters.com/click/48751898.62939/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGhlLVdlZWstSW4tQnJlYWtpbmd2aWV3cyZ1dG1fdGVybT0xMjA1MjYmdXRtX2NvbnRlbnQ9MTIwNTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Ba52f76bc",
+      "author": "The Week in Breakingviews",
+      "source": "newsletter:The Week in Breakingviews",
+      "pubDate": "2026-12-05T11:00:06.000Z",
+      "summary": "96 Plus: Measuring wealth effects, and remembering Warren Buffett New: Explore Breakingviews subscription plans The Week in Breakingviews The Week in Breakingviews Insights from Reuters global financial commentary team --> By Peter Thal Larsen, Global Editor Welcome back! I spent the past week at Re",
+      "llmComment": null
+    },
+    {
+      "title": "Downed pilot rescued by drone boat",
+      "link": "https://newslink.reuters.com/click/48765701.461720/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249V2Vla2VuZC1CcmllZmluZyZ1dG1fdGVybT0xMjA1MjYmdXRtX2NvbnRlbnQ9MTIwNTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Ba7edb138",
+      "author": "Reuters Weekend Briefing",
+      "source": "newsletter:Reuters Weekend Briefing",
+      "pubDate": "2026-12-05T12:15:45.000Z",
+      "summary": "96 Plus, Nvidia delays quarterly filing. Weekend Briefing Weekend Briefing From Reuters Daily Briefing By Robert MacMillan, Reuters.com Weekend Editor Thanks for reading the Weekend Briefing. We have the latest on the F-16 pilot rescued by drone boat after a US jet was downed near Iran. Don't miss o",
+      "llmComment": null
+    },
+    {
+      "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+      "link": "https://newslink.reuters.com/click/48767148.46453/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMDUyNiZ1dG1fY29udGVudD0xMjA1MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Bd6e81bb4",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2026-12-05T16:00:42.000Z",
+      "summary": "96 The move follows an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a \"significant threat\" to encryption. --> Technology Roundup Technology Roundup Google, Mozilla move to ditch widely used cryptographic standard after NSA warning Binance launch",
       "llmComment": null
     }
   ]
