@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T01:37:39.015Z",
+    "updatedAt": "2026-12-07T20:57:13.415Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -168,6 +168,39 @@
       "showId": "20vc",
       "showName": "20VC",
       "category": "vc",
+      "title": "20VC: Why OpenAI May Not Survive | Why No Good Engineer Wants to Work at Meta | The Elon Musk No One Gets to See | Bull Case & Bear Case for Data Centres in Space | Tesla Underpriced or Waymo Over-Priced with Steve Jurvetson",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-why-openai-may-not-survive-why-no-good-engineer-wants-to-work-at-spacex-the-elon-musk-no-one-gets-to-see-bull-case-bear-case-for-data-centres-in-space-tesla-underpriced-or-waymo-over-priced-with-steve-jurvetson",
+      "pubDate": "2026-12-07T16:17:00.000Z",
+      "duration": "01:26:23",
+      "summary": "Steve Jurvetson is an early investor in Tesla and SpaceX, backing two of the most consequential companies of our time. One of Elon Musk's closest friends and longtime confidants, he has served on Spac",
+      "art": "https://static.libsyn.com/p/assets/5/e/7/a/5e7aec411f273b055f2e77a3093c12a1/WhatsApp_Image_2026-12-04_at_14.30.04.jpeg"
+    },
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "What the CVS breakup tells us about the state of healthcare",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6063632/what-the-cvs-breakup-tells-us-about-the-state-of-healthcare",
+      "pubDate": "2026-12-07T08:00:00.000Z",
+      "duration": "536",
+      "summary": "CVS spent billions turning itself into a healthcare empire. They didn’t just want pharmacies, they wanted every piece of the puzzle: insurance, clinics, everything. It should make their whole enterpri",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F05%2Fd316b18c46848b98c47161812b83%2F5c7cd3e3-014f-4801-84d0-32b5bae42d2c.jpeg"
+    },
+    {
+      "showId": "acquired",
+      "showName": "Acquired",
+      "category": "tech",
+      "title": "LEGO",
+      "link": "https://www.acquired.fm/episodes/lego",
+      "pubDate": "2026-12-07T03:09:48.000Z",
+      "duration": "14484",
+      "summary": "The LEGO Group has become the world’s biggest toy company with a single product… Sort of. LEGO’s genius is that it isn’t a product, but rather an entire system upon which products are built. And it ha",
+      "art": "https://img.transistorcdn.com/mptAxXW11wxifZ7N83IHDU4s-gFewg6I3i_7XFSg6jM/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS9lYWIx/MmU5NmU1Yjk3N2E3/NDFmMmE0YmM4YmQ5/MWZhNS5qcGc.jpg"
+    },
+    {
+      "showId": "20vc",
+      "showName": "20VC",
+      "category": "vc",
       "title": "20VC: Why New Chip Companies are Uninvestable & World Models Are Overrated | Why Foundation Model Companies Are a Race to the Bottom | How I Lost Billions Missing Out on Investing in Cursor with Richard Socher @ Recursive",
       "link": "https://thetwentyminutevc.libsyn.com/20vc-why-new-chip-companies-are-uninvestable-world-models-are-overrated-why-foundation-model-companies-are-a-race-to-the-bottom-how-i-lost-billions-missing-out-on-investing-in-cursor-with-rich-socher-recursive",
       "pubDate": "2026-12-05T15:24:00.000Z",
@@ -193,7 +226,7 @@
       "title": "#2592 - Taylor McMahon",
       "link": "https://traffic.megaphone.fm/GLT9754217744.mp3",
       "pubDate": "2026-12-04T18:00:00.000Z",
-      "duration": "10308",
+      "duration": "10548",
       "summary": "Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.www.youtube.com/@tayjmcm www.tayjmcm.com Perplexity: Download the app or ask Perplexity any",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
@@ -237,7 +270,7 @@
       "title": "#2591 - Derek, More Plates More Dates",
       "link": "https://traffic.megaphone.fm/GLT6030254032.mp3",
       "pubDate": "2026-12-03T18:00:00.000Z",
-      "duration": "9110",
+      "duration": "9350",
       "summary": "Derek is the fitness educator, entrepreneur, and preventive health advocate behind the \"More Plates More Dates\" YouTube channel, podcast, and companion website. He is also a co-founder of Marek Health",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
@@ -803,17 +836,6 @@
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
     },
     {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "An inflation scare, workers get their fair share, and Nvidia’s billion-dollar affairs",
-      "link": "https://www.npr.org/2026/11/13/nx-s1-6039338/an-inflation-scare-workers-get-their-fair-share-and-nvidias-billion-dollar-affairs",
-      "pubDate": "2026-11-13T08:00:00.000Z",
-      "duration": "546",
-      "summary": "This week’s indicators: Inflation is disturbing, workers are getting their stolen wages back, and NVIDIA ex-CEO’s alleged affairs become a $465 billion business expense. (Woof!) Fact-checking by Tyler",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F27%2Fff%2Fe7924a7241bb8b92527f80b3fa34%2F7bd550be-ddc6-4c3f-83fe-fc2a9a8969c4.png"
-    },
-    {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
       "category": "general",
@@ -988,17 +1010,6 @@
       "duration": "00:50:04",
       "summary": "Tuesday night, a blue tsunami crashed across the political map. Democrats won control of the House and the Senate with room to spare, flipping seats in states that once seemed unimaginable: South Caro",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "20vc",
-      "showName": "20VC",
-      "category": "vc",
-      "title": "20VC: Who Wins the Inference Market | Has Open-Source LLM Inference Peaked? | What Happens to the Cost of Compute | The Real Limits of Post-Training and RL with Erik Bernhardsson, Modal CEO",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-who-wins-the-inference-market-has-open-source-llm-inference-peaked-what-happens-to-the-cost-of-compute-the-real-limits-of-post-training-and-rl-with-erik-bernhardsson-modal-ceo",
-      "pubDate": "2026-11-02T07:07:00.000Z",
-      "duration": "01:02:10",
-      "summary": "Erik Bernhardsson is the Co-Founder and CEO of Modal, the AI infrastructure platform for training models, running inference and powering AI agents. Modal has raised over $1.2 billion, including a rece",
-      "art": "https://static.libsyn.com/p/assets/e/8/7/2/e872067a63cd07335f2e77a3093c12a1/WhatsApp_Image_2026-10-30_at_13.54.30.jpeg"
     },
     {
       "showId": "allin",
@@ -1703,17 +1714,6 @@
       "duration": "14165",
       "summary": "Google faces the greatest innovator's dilemma in history. They invented the Transformer — the breakthrough technology powering every modern AI system from ChatGPT to Claude (and, of course, Gemini). T",
       "art": "https://img.transistorcdn.com/y4nQdH_zx3Uiyr6Ege0RkhfJtRXIVZUB6JJ34AeqLko/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8xOTY3/YzI4NjFjYzg4NWFl/NjY1YjZlM2E0ZDI3/MWE0OC5qcGc.jpg"
-    },
-    {
-      "showId": "acquired",
-      "showName": "Acquired",
-      "category": "tech",
-      "title": "Acquired Live at Radio City Music Hall (Presented by J.P. Morgan)",
-      "link": "https://www.acquired.fm/episodes/acquired-live-at-radio-city-music-hall-presented-by-j-p-morgan",
-      "pubDate": "2025-10-01T03:08:00.000Z",
-      "duration": "78",
-      "summary": "It’s finally here! Today we are releasing Acquired’s first “concert film” — the full video recording of our Radio City live show from this summer with Jamie Dimon, Andrew Ross Sorkin, New York Times C",
-      "art": "https://img.transistorcdn.com/HAD3NV74Wb50v-K4eRAxFNbaEFsr0q_59z4n2664oYA/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81ZGI5/MzRlOGI5MmMyNGZj/ZWFiYzY2ZmE0YmNh/Mjc1ZC5wbmc.jpg"
     },
     {
       "showId": "bg2pod",
