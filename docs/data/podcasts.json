@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T04:26:51.953Z",
+    "updatedAt": "2026-12-09T22:40:58.432Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -117,7 +117,7 @@
       "id": "talksat",
       "name": "Talks at GS",
       "category": "finance",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "link": "http://www.goldmansachs.com/our-thinking/talks-at-gs/index.html"
     },
     {
@@ -165,6 +165,39 @@
   ],
   "episodes": [
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2594 - Luke Reagan",
+      "link": "https://traffic.megaphone.fm/GLT6385747512.mp3",
+      "pubDate": "2026-12-09T18:00:00.000Z",
+      "duration": "10359",
+      "summary": "Luke \"Caverns\" Reagan is an explorer and YouTuber whose content focuses on lost worlds, archaeology, anthropology, history, and travel. http://www.youtube.com/@LukeCavernshttps://luke-caverns-shop.fou",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/29bea0b6-f36b-11f1-9995-4347dbbd3fdf/image/727badb4068c352ff8351757f0835f84.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "ezraklein",
+      "showName": "The Ezra Klein Show",
+      "category": "politics",
+      "title": "Barack Obama’s Advice to the Incoming Democrats",
+      "link": "https://www.nytimes.com/2026/12/09/opinion/ezra-klein-podcast-barack-obama.html",
+      "pubDate": "2026-12-09T10:00:00.000Z",
+      "duration": "01:23:56",
+      "summary": "Our guest this week — former President Barack Obama — really needs no introduction. This is his first sit-down interview since the Democrats’ historic sweep in the midterms, and the first moment of re",
+      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+    },
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Would you let an AI agent read your emails to save $54?",
+      "link": "https://www.npr.org/2026/12/09/nx-s1-6069926/would-you-let-an-ai-agent-read-your-emails-to-save-54",
+      "pubDate": "2026-12-09T08:00:00.000Z",
+      "duration": "569",
+      "summary": "From price matching to privacy risks, AI agents are changing how we spend . Fact checking by Leyla Doss. Your Next Listen – Why Meta is giving you Muse for free –Over 2,000 episodes in our archive on ",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6a%2F75%2F8cafdc854305a6f537db4b8ee73f%2Fd3c86820-4799-4d79-9d9f-367feb2a746e.png"
+    },
+    {
       "showId": "talksat",
       "showName": "Talks at GS",
       "category": "finance",
@@ -173,7 +206,7 @@
       "pubDate": "2026-12-08T22:13:00.000Z",
       "duration": "1107",
       "summary": "The future of AI involves multiple models for different use cases—and Microsoft is focused on supporting that to deliver the best value to its clients, Amy Hood, the company's CFO, says. Speaking to G",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "jre",
@@ -283,7 +316,7 @@
       "pubDate": "2026-12-04T14:00:00.000Z",
       "duration": "1229",
       "summary": "Dame Amanda Blanc took charge of Aviva during a global pandemic and had just 30 days to set a new direction. In this episode of Talks at GS with Anna Skoglund, Goldman Sachs’ co-head of investment ban",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -514,7 +547,7 @@
       "pubDate": "2026-11-25T17:00:00.000Z",
       "duration": "1232",
       "summary": "After losing his sight at the age of 14, Lord Chris Holmes became one of Britain’s most successful Paralympic swimmers and went on to build a career spanning law, public service, and technology policy",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "indicator",
@@ -712,7 +745,7 @@
       "pubDate": "2026-11-18T18:03:00.000Z",
       "duration": "1225",
       "summary": "The launch of ESPN’s direct-to-consumer service a year ago was a marker of change in the sports media business—offering the full suite of ESPN networks without a pay-TV bundle for the first time. ESPN",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "jre",
@@ -756,7 +789,7 @@
       "pubDate": "2026-11-17T20:08:00.000Z",
       "duration": "1195",
       "summary": "When APL (Athletic Propulsion Labs) set out to create basketball shoes that helped athletes instantly jump higher, the technology worked so well that the NBA banned the shoes for providing the wearer ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "jre",
@@ -778,7 +811,7 @@
       "pubDate": "2026-11-17T14:12:00.000Z",
       "duration": "1448",
       "summary": "The best investors are often wrong. What sets them apart is how they learn, adapt, and respond to risk, says Citadel co-CIO Pablo Salame. In this episode of Talks at GS, Salame joins Alexandra Wilson-",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -790,17 +823,6 @@
       "duration": "01:04:41",
       "summary": "Rob Sand will soon be Iowa’s first Democratic governor in more than 15 years. And he won the race in a walk – trouncing his opponent by 11 points, a 24-point swing from how Kamala Harris performed in ",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "How a tribal water deal could put a price tag on the Colorado River",
-      "link": "https://www.npr.org/2026/11/17/nx-s1-6042565/how-a-tribal-water-deal-could-put-a-price-tag-on-the-colorado-river",
-      "pubDate": "2026-11-17T08:00:00.000Z",
-      "duration": "557",
-      "summary": "What’s stopping a pipeline that would bring running water from the Colorado River to tribal lands who’ve long gone without it? Today on the show, the multi-billion dollar project to bring clean water ",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0b%2F8d%2Fc6a2d83e468aac9c33722f08c5ce%2F48951c94-b4c5-4b7e-b5de-cea8e8169b8b.png"
     },
     {
       "showId": "20vc",
@@ -856,17 +878,6 @@
       "duration": "01:26:26",
       "summary": "“I’m pragmatic,” Hasan Piker says, when it comes to how Democrats wield power. Our last episode of the show featured a more centrist perspective on what Democrats should learn from their midterm trium",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2580 - Kenneth Lacovara",
-      "link": "https://traffic.megaphone.fm/GLT9977701761.mp3",
-      "pubDate": "2026-11-12T18:00:00.000Z",
-      "duration": "8829",
-      "summary": "Kenneth Lacovara, PhD, is a paleontologist, founding dean of the School of Earth & Environment at Rowan University, and director of the Jean & Ric Edelman Fossil Park. He is the author of \"Why Dinosau",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/717f0dd4-de4c-11f1-af83-9f5e45b228c5/image/3f909d4d2c389987a417643139868e55.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
@@ -976,7 +987,7 @@
       "pubDate": "2026-11-06T18:42:00.000Z",
       "duration": "1309",
       "summary": "David Schwimmer, CEO of London Stock Exchange Group, explains why investors may be underestimating risks in today’s markets. In particular, Schwimmer says inflation and geopolitical tension limit the ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -987,7 +998,7 @@
       "pubDate": "2026-11-05T15:49:00.000Z",
       "duration": "1292",
       "summary": "Aaru, a two-and-a-half-year-old startup valued at $1 billion, is redefining market research and consumer intelligence by deploying multi-agent AI simulations to predict how humans will make decisions.",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
@@ -1064,7 +1075,7 @@
       "pubDate": "2026-10-28T19:33:00.000Z",
       "duration": "1096",
       "summary": "David Booth, the founder and chairman of Dimensional Fund Advisors, uses academic research and market evidence to manage more than $1 trillion in assets. Booth, the author of Stay Calm, joins Raj Maha",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -1221,17 +1232,6 @@
       "art": "https://static.libsyn.com/p/assets/9/3/a/e/93ae5febfd8efeb75f2e77a3093c12a1/1_Pod_AIS_Evans.png"
     },
     {
-      "showId": "ezraklein",
-      "showName": "The Ezra Klein Show",
-      "category": "politics",
-      "title": "Is It a Relationship if No One’s on the Other Side?",
-      "link": "https://www.nytimes.com/2026/10/14/opinion/ezra-klein-podcast-sherry-turkle.html",
-      "pubDate": "2026-10-14T09:00:00.000Z",
-      "duration": "01:14:50",
-      "summary": "Roughly half of American adults are using chatbots. Nearly one in five U.S. adults has chatted with an A.I. that simulates a romantic partner. And some children now struggle to distinguish between tal",
-      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
       "showId": "allin",
       "showName": "All-In",
       "category": "tech",
@@ -1262,7 +1262,7 @@
       "pubDate": "2026-09-30T13:30:00.000Z",
       "duration": "1096",
       "summary": "OpenEvidence is working to rapidly advance clinical decision-making, emerging as a global leader in delivering gold-standard medical knowledge to physicians at the point of care. Daniel Nadler, co-fou",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -1273,7 +1273,7 @@
       "pubDate": "2026-09-25T22:20:00.000Z",
       "duration": "1583",
       "summary": "U.S. Soccer has entered a transformative era, driving the growth of the sport across the nation as it capitalizes on hosting the 2026 World Cup and other global sporting tournaments to come. JT Batson",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -1284,7 +1284,7 @@
       "pubDate": "2026-09-21T17:14:00.000Z",
       "duration": "1167",
       "summary": "The luxury real estate brokerage SERHANT. generates over $1 billion in transactions every month. On Talks at GS, Ryan Serhant, founder and CEO of SERHANT., joins Tucker York, chair of Goldman Sachs gl",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
@@ -1427,7 +1427,7 @@
       "pubDate": "2026-08-05T21:40:00.000Z",
       "duration": "1454",
       "summary": "WellWithAll is a purpose-led health and wellness company built on an inclusive capitalism model that reinvests 20% of its profits into health equity initiatives to help close the wellness gap across g",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -1438,7 +1438,7 @@
       "pubDate": "2026-07-29T13:00:00.000Z",
       "duration": "1547",
       "summary": "The NobleReach Foundation taps into leaders across sectors – technology, science, government, academia – who have a penchant for national service and a desire to bridge the gap between a flourishing p",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "lexfridman",
@@ -1460,7 +1460,7 @@
       "pubDate": "2026-07-27T14:18:00.000Z",
       "duration": "1059",
       "summary": "TPG has evolved into one of the world's leading alternative asset management firms, with over $300 billion in assets under management. Jon Winkelried, CEO of TPG and a Goldman Sachs alum, joins Matt M",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "lexfridman",
