@@ -1,60 +1,6 @@
 {
-  "generatedAt": "2026-12-08T19:40:54.857Z",
+  "generatedAt": "2026-12-09T22:40:50.095Z",
   "items": [
-    {
-      "title": "Nvidia adds AI chip tracking, security chiefs ahead of Huang's hearings",
-      "link": "https://newslink.reuters.com/click/48665360.52556/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTExMzAyNiZ1dG1fY29udGVudD0xMTMwMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B4965f3d4",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-11-30T16:01:20.000Z",
-      "summary": "96 Nvidia will use chip-tracking technology and has created three senior security roles, beefing up its oversight on how advanced AI chips are exported and used globally ahead of Congressional hearings on ​CEO Jensen Huang's tumultuous exit and return. --> Technology Roundup Technology Roundup Nvidi",
-      "llmComment": null
-    },
-    {
-      "title": "Santa rally coming to town?",
-      "link": "https://newslink.reuters.com/click/48672725.13419/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtRXVyb3BlJnV0bV90ZXJtPTEyMDEyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158Bfe2929df",
-      "author": "Reuters Morning Bid Europe",
-      "source": "newsletter:Reuters Morning Bid Europe",
-      "pubDate": "2026-12-01T06:00:11.000Z",
-      "summary": "96 A look at the day ahead in European and global markets Morning Bid Europe Morning Bid Europe A look at the day ahead in European and global markets By Kevin Buckland, Correspondent Data refreshes every time you open this email. For more European market news, click here . Please send any feedback ",
-      "llmComment": null
-    },
-    {
-      "title": "Final hurdles of wild 2026",
-      "link": "https://newslink.reuters.com/click/48673484.37588/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtVVMmdXRtX3Rlcm09MTIwMTI2JnV0bV9jb250ZW50PTEyMDEyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158B98026128",
-      "author": "Morning Bid U.S.",
-      "source": "newsletter:Morning Bid U.S.",
-      "pubDate": "2026-12-01T11:30:03.000Z",
-      "summary": "96 What matters in U.S. and global markets today Morning Bid U.S. Morning Bid U.S. A Reuters Open Interest newsletter What matters in U.S. and global markets today By Mike Dolan , Editor-at-Large, Finance & Markets After the wild swings of November, markets enter the final month of 2026 in something",
-      "llmComment": null
-    },
-    {
-      "title": "Kim Jong Un arrives in Beijing",
-      "link": "https://newslink.reuters.com/click/48683897.410479/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktQnJpZWZpbmcmdXRtX3Rlcm09MTIwMTI2JnV0bV9jb250ZW50PTEyMDEyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158Be5233884",
-      "author": "Reuters Daily Briefing",
-      "source": "newsletter:Reuters Daily Briefing",
-      "pubDate": "2026-12-01T12:03:15.000Z",
-      "summary": "96 Plus, Megaspeed records reveal $13 billion in Nvidia deals. Daily Briefing Daily Briefing By Kate Turton Hello. Be sure to check out our exclusive about Megaspeed records revealing $13 billion in Nvidia deals with Chinese companies. Plus, North Korea's Kim arrives in Beijing for a state visit. He",
-      "llmComment": null
-    },
-    {
-      "title": "72 beers. One seaplane. SCOTUS.",
-      "link": "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap",
-      "author": "The Daily Docket",
-      "source": "newsletter:The Daily Docket",
-      "pubDate": "2026-12-01T13:01:24.000Z",
-      "summary": "96 + A small Alaska case could reshape asset forfeiture nationwide. The Daily Docket The Daily Docket A newsletter by Reuters and Westlaw By Caitlin Tremblay --> Good morning. Today the US Supreme Court will hear an Alaska pilot’s bid to get his plane back after it was seized over 72 cans of beer . ",
-      "llmComment": null
-    },
-    {
-      "title": "Wall St futures gain as AI shares extend recovery",
-      "link": "https://newslink.reuters.com/click/48689511.39487/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMjAxMjYmdXRtX2NvbnRlbnQ9MTIwMTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B0ca6e9c0",
-      "author": "Reuters Business",
-      "source": "newsletter:Reuters Business",
-      "pubDate": "2026-12-01T13:02:02.000Z",
-      "summary": "96 US stock index futures climbed on Tuesday, kicking off December on a firmer note as AI-linked ‌shares extended their recovery after a bruising selloff that rattled equity markets last month. --> Reuters Business Reuters Business Wall St futures gain as AI shares extend recovery Nvidia debuts supe",
-      "llmComment": null
-    },
     {
       "title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
       "link": "https://newslink.reuters.com/click/48695012.59437/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMDEyNiZ1dG1fY29udGVudD0xMjAxMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B0adb3322",
@@ -395,6 +341,69 @@
       "source": "newsletter:Reuters Technology Roundup",
       "pubDate": "2026-12-08T16:00:27.000Z",
       "summary": "96 The US National ​Security Agency says ‌it is collaborating with artificial intelligence ​companies to ​defend them against foreign ⁠spies that ​are \"actively targeting\" the ​firms' technology and people. --> Technology Roundup Technology Roundup US National Security Agency says it is collaboratin",
+      "llmComment": null
+    },
+    {
+      "title": "Poised for 25 basis points",
+      "link": "https://newslink.reuters.com/click/48819400.13504/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtRXVyb3BlJnV0bV90ZXJtPTEyMDkyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158B4e182ebd",
+      "author": "Reuters Morning Bid Europe",
+      "source": "newsletter:Reuters Morning Bid Europe",
+      "pubDate": "2026-12-09T06:50:01.000Z",
+      "summary": "96 A look at the day ahead in European and global markets Morning Bid Europe Morning Bid Europe A look at the day ahead in European and global markets By Jiaxing Li, China Markets Correspondent Data refreshes every time you open this email. For more European market news, click here . Please send any",
+      "llmComment": null
+    },
+    {
+      "title": "Screws tighten",
+      "link": "https://newslink.reuters.com/click/48821071.46361/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtVVMmdXRtX3Rlcm09MTIwOTI2JnV0bV9jb250ZW50PTEyMDkyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158Bca42537a",
+      "author": "Morning Bid U.S.",
+      "source": "newsletter:Morning Bid U.S.",
+      "pubDate": "2026-12-09T11:30:03.000Z",
+      "summary": "96 Fed hike looms as Nvidia feels heat Morning Bid U.S. Morning Bid U.S. A Reuters Open Interest newsletter What matters in U.S. and global markets today By Mike Dolan , Editor-at-Large, Finance & Markets A Federal Reserve rate rise and multiple worries over AI, chips and tech are the backdrop for W",
+      "llmComment": null
+    },
+    {
+      "title": "Houthis attack Saudi landmark",
+      "link": "https://newslink.reuters.com/click/48821407.416383/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktQnJpZWZpbmcmdXRtX3Rlcm09MTIwOTI2JnV0bV9jb250ZW50PTEyMDkyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158B907c5be3",
+      "author": "Reuters Daily Briefing",
+      "source": "newsletter:Reuters Daily Briefing",
+      "pubDate": "2026-12-09T11:59:42.000Z",
+      "summary": "96 Plus, a sanctions-busting oil trader back in business. Daily Briefing Daily Briefing By Kate Turton Hello. In the US, the Justice Department accused a Chinese businessman of working with Megaspeed to divert computer servers with Nvidia technology to China , and the Supreme Court weighs Trump depo",
+      "llmComment": null
+    },
+    {
+      "title": "29,000 deportations. One big question.",
+      "link": "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap",
+      "author": "The Daily Docket",
+      "source": "newsletter:The Daily Docket",
+      "pubDate": "2026-12-09T12:40:02.000Z",
+      "summary": "96 + High-stakes immigration case hits SCOTUS. The Daily Docket The Daily Docket A newsletter by Reuters and Westlaw By Caitlin Tremblay --> Good morning. Can the government deport you to a country that isn't yours , without a chance to object? That’s the question the US Supreme Court will take up t",
+      "llmComment": null
+    },
+    {
+      "title": "Campbell's reaffirms annual targets on subdued consumer spending",
+      "link": "https://newslink.reuters.com/click/48822311.48459/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMjA5MjYmdXRtX2NvbnRlbnQ9MTIwOTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B78fcee0c",
+      "author": "Reuters Business",
+      "source": "newsletter:Reuters Business",
+      "pubDate": "2026-12-09T13:01:33.000Z",
+      "summary": "96 Campbell's reaffirmed its annual sales and profit forecast on Wednesday after price hikes ​drove a marginal quarterly sales and profit beat, even as ‌pressure from a pullback by cautious consumers persists. --> Reuters Business Reuters Business Campbell's reaffirms annual targets on subdued consu",
+      "llmComment": null
+    },
+    {
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "link": "https://newslink.reuters.com/click/48824775.37160/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMDkyNiZ1dG1fY29udGVudD0xMjA5MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Ba0f4083c",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2026-12-09T16:01:40.000Z",
+      "summary": "96 Americans take a dim view of AI ​mogul Jensen Huang and of the fast-evolving technology, a sharply different view than President Donald Trump's praise of the embattled ‌executive, a new Reuters/Ipsos poll found. --> Technology Roundup Technology Roundup Americans sour on Nvidia CEO Huang, skeptic",
+      "llmComment": null
+    },
+    {
+      "title": "The control over AI encryption research",
+      "link": "https://newslink.reuters.com/click/48829328.45817/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1BSSZ1dG1fdGVybT0xMjA5MjYmdXRtX2NvbnRlbnQ9MTIwOTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B9231543d",
+      "author": "Reuters Artificial Intelligencer",
+      "source": "newsletter:Reuters Artificial Intelligencer",
+      "pubDate": "2026-12-09T21:04:51.000Z",
+      "summary": "96 And, who owns AI discoveries Artificial Intelligencer Artificial Intelligencer What matters in AI this week --> By Krystal Hu , Technology Correspondent If you're a miner who buys a shovel to dig, you own whatever gold you pull out of the ground. In the world of AI, the intellectual property is t",
       "llmComment": null
     }
   ]
