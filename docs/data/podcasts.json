@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-08T19:41:01.704Z",
+    "updatedAt": "2026-12-09T00:35:50.319Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "talksat",
+      "showName": "Talks at GS",
+      "category": "finance",
+      "title": "Microsoft's Amy Hood on Making AI Spending Count",
+      "link": "https://traffic.megaphone.fm/GLD8461529330.mp3",
+      "pubDate": "2026-12-08T22:13:00.000Z",
+      "duration": "1107",
+      "summary": "The future of AI involves multiple models for different use cases—and Microsoft is focused on supporting that to deliver the best value to its clients, Amy Hood, the company's CFO, says. Speaking to G",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -1449,17 +1460,6 @@
       "pubDate": "2026-07-27T14:18:00.000Z",
       "duration": "1059",
       "summary": "TPG has evolved into one of the world's leading alternative asset management firms, with over $300 billion in assets under management. Jon Winkelried, CEO of TPG and a Goldman Sachs alum, joins Matt M",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "talksat",
-      "showName": "Talks at GS",
-      "category": "finance",
-      "title": "Carlos Cordeiro on the Legacy of the FIFA World Cup 2026",
-      "link": "https://traffic.megaphone.fm/GLD2827046354.mp3",
-      "pubDate": "2026-07-17T18:53:00.000Z",
-      "duration": "1178",
-      "summary": "The 2026 FIFA World Cup is set to become the largest and most inclusive tournament in the sport's history, spanning 104 soccer matches across the US, Canada, and Mexico. Carlos Cordeiro, senior adviso",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
