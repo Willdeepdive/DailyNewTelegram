@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T00:35:50.319Z",
+    "updatedAt": "2026-12-09T04:26:51.953Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -96,7 +96,7 @@
       "id": "jre",
       "name": "Joe Rogan Experience",
       "category": "general",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "link": "https://feeds.megaphone.fm/GLT1412515089"
     },
     {
@@ -184,7 +184,7 @@
       "pubDate": "2026-12-08T18:00:00.000Z",
       "duration": "10341",
       "summary": "Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock & Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Aw",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "indicator",
@@ -261,7 +261,7 @@
       "pubDate": "2026-12-04T18:00:00.000Z",
       "duration": "10548",
       "summary": "Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.www.youtube.com/@tayjmcm www.tayjmcm.com Perplexity: Download the app or ask Perplexity any",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "indicator",
@@ -305,7 +305,7 @@
       "pubDate": "2026-12-03T18:00:00.000Z",
       "duration": "9350",
       "summary": "Derek is the fitness educator, entrepreneur, and preventive health advocate behind the \"More Plates More Dates\" YouTube channel, podcast, and companion website. He is also a co-founder of Marek Health",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "20vc",
@@ -349,7 +349,7 @@
       "pubDate": "2026-12-02T18:00:00.000Z",
       "duration": "9598",
       "summary": "Helen Andrews is a writer and political commentator. She is a former senior editor at \"The American Conservative\" and former managing editor of the \"Washington Examiner.\" She is the author of \"Boomers",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/4ffc02ac-ede2-11f1-a0c8-17ecffe13d64/image/f6784279c0b89b023d3f9f2eb9c72c9d.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/4ffc02ac-ede2-11f1-a0c8-17ecffe13d64/image/f6784279c0b89b023d3f9f2eb9c72c9d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "indicator",
@@ -382,7 +382,7 @@
       "pubDate": "2026-12-01T18:00:00.000Z",
       "duration": "6807",
       "summary": "Bobby Lee is a comedian and actor who hosts \"Bad Friends\" with Andrew Santino and \"TigerBelly\" with Khalyla Kuhn. His new special, \"Finally,\" is streaming on Hulu.www.hulu.com/movie/bobby-lee-finally ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/603b6366-ed0f-11f1-9e67-e7751a0c5a42/image/3ee4ece1ded301472c4aa29876b2c769.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/603b6366-ed0f-11f1-9e67-e7751a0c5a42/image/3ee4ece1ded301472c4aa29876b2c769.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -448,7 +448,7 @@
       "pubDate": "2026-11-27T18:00:00.000Z",
       "duration": "10739",
       "summary": "Deric Poston and Ehsan Ahmad are stand-up comedians and hosts of \"The Solid Show with Deric and Ehsan.\"www.youtube.com/@TheSolidShow1www.patreon.com/cw/TheSolidShowwww.youtube.com/@ehsanjahmadwww.ehsa",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/9e6fd7d6-e9f7-11f1-a7d8-8f63ca85b2be/image/e900079264ea970b6cb687a43b46d11c.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/9e6fd7d6-e9f7-11f1-a7d8-8f63ca85b2be/image/e900079264ea970b6cb687a43b46d11c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "indicator",
@@ -470,7 +470,7 @@
       "pubDate": "2026-11-26T18:00:00.000Z",
       "duration": "8193",
       "summary": "Anthony Kim is a professional golfer competing in LIV Golf. A three-time PGA Tour winner and member of the 2008 U.S. Ryder Cup team, he returned to professional golf in 2024 following a 12-year absenc",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/cd9cc458-e92d-11f1-85de-7723364e53f0/image/773e84fe8b593efad8ceb25164090619.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/cd9cc458-e92d-11f1-85de-7723364e53f0/image/773e84fe8b593efad8ceb25164090619.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
@@ -503,7 +503,7 @@
       "pubDate": "2026-11-25T18:00:00.000Z",
       "duration": "9414",
       "summary": "Jocko Willink is a retired U.S. Navy SEAL, author, podcaster, and leadership instructor. He hosts the \"Jocko Podcast\" and authored several books, including \"Way of the Warrior Kid,\" which has been ada",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d65cc440-e7f6-11f1-92c7-07f9881e21ab/image/c71a3adb1fb611dc0ae79d3ffaf6eb0c.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d65cc440-e7f6-11f1-92c7-07f9881e21ab/image/c71a3adb1fb611dc0ae79d3ffaf6eb0c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -536,7 +536,7 @@
       "pubDate": "2026-11-24T18:00:00.000Z",
       "duration": "10481",
       "summary": "Sam Tripoli is a stand-up comedian, writer, and host of the \"Tin Foil Hat with Sam Tripoli\" podcast. He also co-hosts several podcasts, including \"Cash Daddies\" and \"Broken Simulation.\" His latest sta",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/f0ddd1ca-e7b9-11f1-a591-d7385ac06142/image/6be06ba8f7fa3521240c26c8f984f1b1.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/f0ddd1ca-e7b9-11f1-a591-d7385ac06142/image/6be06ba8f7fa3521240c26c8f984f1b1.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -624,7 +624,7 @@
       "pubDate": "2026-11-20T18:00:00.000Z",
       "duration": "10079",
       "summary": "Mike Baker is a former CIA covert operations officer and CEO of Portman Square Group, a global intelligence and security firm. He is the author of \"Company Rules\" and host of the twice-daily news podc",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/1ea015ee-e497-11f1-8bae-bb726a86569e/image/0ca9f9f522caabb328c6ce7d87999875.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/1ea015ee-e497-11f1-8bae-bb726a86569e/image/0ca9f9f522caabb328c6ce7d87999875.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -657,7 +657,7 @@
       "pubDate": "2026-11-19T18:00:00.000Z",
       "duration": "10209",
       "summary": "Bob Gymlan is a YouTuber who explores cryptozoology, unexplained phenomena, and other mysterious topics.www.patreon.com/BobGymlanwww.youtube.com/@BobGymlan Perplexity: Download the app or ask Perplexi",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/40e30eaa-e3e2-11f1-9bd1-c34e7b9c9d32/image/817bb93be3a7453d0a3bd56fe12e81d8.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/40e30eaa-e3e2-11f1-9bd1-c34e7b9c9d32/image/817bb93be3a7453d0a3bd56fe12e81d8.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
@@ -723,7 +723,7 @@
       "pubDate": "2026-11-18T18:00:00.000Z",
       "duration": "9994",
       "summary": "Greg Anderson is a Brazilian jiu-jitsu black belt, U.S. Army veteran, former law enforcement officer, and founder of Electric North Jiu-Jitsu. He is the author of \"Courage Through Adversity\" and host ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/2e58f11e-e306-11f1-8e27-277008c7b349/image/0242781da8df6edfd95c11b2c79ddb31.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/2e58f11e-e306-11f1-8e27-277008c7b349/image/0242781da8df6edfd95c11b2c79ddb31.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "indicator",
@@ -767,7 +767,7 @@
       "pubDate": "2026-11-17T18:00:00.000Z",
       "duration": "8922",
       "summary": "Joe sits down with Tommy McMillen, a professional mixed martial artist competing in the UFC Featherweight division.www.ufc.com/athlete/tommy-mcmillenwww.youtube.com/@TommyGunMafia Download Uber Eats a",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/e4225d06-e238-11f1-8b63-ab796739cefe/image/3af13aedebea55521f19b57a05fbe000.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/e4225d06-e238-11f1-8b63-ab796739cefe/image/3af13aedebea55521f19b57a05fbe000.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -844,7 +844,7 @@
       "pubDate": "2026-11-13T18:30:00.000Z",
       "duration": "13648",
       "summary": "Shane Gillis is the co-host of \"Matt and Shane's Secret Podcast,\" creator and star of Netflix's comedy series \"Tires,\" and one half of the sketch comedy duo Gilly and Keeves. His new movie, \"Madden,\" ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/8ea2bc8c-df8a-11f1-b646-13979babfcd7/image/a8ad6548fba60b52f5dc74e5619bae7e.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/8ea2bc8c-df8a-11f1-b646-13979babfcd7/image/a8ad6548fba60b52f5dc74e5619bae7e.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -866,7 +866,7 @@
       "pubDate": "2026-11-12T18:00:00.000Z",
       "duration": "8829",
       "summary": "Kenneth Lacovara, PhD, is a paleontologist, founding dean of the School of Earth & Environment at Rowan University, and director of the Jean & Ric Edelman Fossil Park. He is the author of \"Why Dinosau",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/717f0dd4-de4c-11f1-af83-9f5e45b228c5/image/3f909d4d2c389987a417643139868e55.jpg?ixlib=rails-4.3.1&amp;max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/717f0dd4-de4c-11f1-af83-9f5e45b228c5/image/3f909d4d2c389987a417643139868e55.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
