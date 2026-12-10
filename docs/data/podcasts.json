@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-10T04:57:57.774Z",
+    "updatedAt": "2026-12-10T08:39:29.253Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,28 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "How GTA VI could fix the gender gap",
+      "link": "https://www.npr.org/2026/12/10/nx-s1-6070960/how-gta-vi-could-fix-the-gender-gap",
+      "pubDate": "2026-12-10T08:00:00.000Z",
+      "duration": "569",
+      "summary": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason. Could the latest installment of Rockstar’s popular crime sim",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F32%2Fd1%2F6a9b0e0d4e43b8d0c84b162a9d1c%2Fe417a302-4a5a-4413-9dce-a256a61a13b6.jpg"
+    },
+    {
+      "showId": "20vc",
+      "showName": "20VC",
+      "category": "vc",
+      "title": "20VC: Jensen Huang Grilled By Senate: Can He Come Back? | OpenAI Spends $45BN with Flat Revenue | Cognition Raises $3BN at $78BN | Tesla–SpaceX Merger Reportedly Off | Cyber Chaos Causes Bitcoin Meltdown",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-grilled-by-senate-can-he-come-back-openai-spends-45bn-with-flat-revenue-cognition-raises-3bn-at-78bn-teslaspacex-merger-reportedly-off-cyber-chaos-causes-bitcoin-meltdown",
+      "pubDate": "2026-12-10T07:07:00.000Z",
+      "duration": "01:21:50",
+      "summary": "AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spending Hits $45 Billion 24:20 Meta's Muse Takes Aim at ChatGPT 27:00 Bitcoin Falls on AI",
+      "art": "https://static.libsyn.com/p/assets/0/f/9/3/0f934975f133120427a2322813b393ee/WhatsApp_Image_2026-12-09_at_17.22.43-20261209-8bbo5zrbtq.jpeg"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -759,17 +781,6 @@
       "art": "https://megaphone-images.spotifycdn.com/podcasts/2e58f11e-e306-11f1-8e27-277008c7b349/image/0242781da8df6edfd95c11b2c79ddb31.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "We got this economics podcast before GTA VI",
-      "link": "https://www.npr.org/2026/11/18/nx-s1-6044776/we-got-this-economics-podcast-before-gta-vi",
-      "pubDate": "2026-11-18T08:00:00.000Z",
-      "duration": "529",
-      "summary": "GTA VI is poised to become one of the biggest entertainment launches of all time when it’s released on November 19. Today, we dig into why this game is such a global phenomenon and how the developers ",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F14%2Fb56516924606aa8a740e2c418ed5%2F1a319c3a-3796-49cf-a279-e49bb0403c8d.jpg"
-    },
-    {
       "showId": "allin",
       "showName": "All-In",
       "category": "tech",
@@ -1010,17 +1021,6 @@
       "duration": "2:13:50",
       "summary": "当教育上升通道、就业在发生变化，新技术也加速这一切的时候，普通人如何去思考“出路”、“成长”、“成功”这些事呢？ 本期节目是声东击西「十周年」特别系列的第五期。在这个系列中，我们通过访谈那些亲历结构性变化并拥有独特观察的嘉宾，去听听过去这十年中，他们看见了什么，洞察到了什么，如何理解今天，又如何辨认出那些塑造未来的力量。 本期的嘉宾欧阳艳琴在 2017 年那一年去北京一所打工子弟学校做了半年班主任",
       "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/episodes/9/95e34c80-ffa3-4f50-8077-078d315ee1f4/cover.jpg?v=1"
-    },
-    {
-      "showId": "20vc",
-      "showName": "20VC",
-      "category": "vc",
-      "title": "20VC: OpenAI Cuts Valuation to $1.25TRN | Public Market Meltdown: GOOG Loses $500BN in 12 Hours | DoorDash Buys Instacart for $17BN | Kalshi Raises $1BN and Cognition Eyes $80BN Valuation",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-openai-cuts-valuation-to-125trn-public-market-meltdown-goog-loses-500bn-in-12-hours-doordash-buys-instacart-for-17bn-kalshi-raises-1bn-and-cognition-eyes-80bn-valuation",
-      "pubDate": "2026-11-05T07:07:00.000Z",
-      "duration": "01:09:27",
-      "summary": "AGENDA: 04:00 OpenAI Cuts Valuation to $1.25 Trillion as Fundraise Shrinks 08:00 Google Loses $500 Billion as AI Stocks Sell Off 10:00 Anthropic's Growth Slows as AI Price War Intensifies 27:00 DoorDa",
-      "art": "https://static.libsyn.com/p/assets/1/d/b/e/1dbe7459626dc0305f2e77a3093c12a1/WhatsApp_Image_2026-11-04_at_16.48.50-20261104-cnsi0fozto.jpeg"
     },
     {
       "showId": "ezraklein",
