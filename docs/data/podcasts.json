@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-11T07:01:22.852Z",
+    "updatedAt": "2026-12-11T09:55:21.473Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Less red tape for the grid, no more TikTok for the kids, and a crazy eBay bid",
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6072957/less-red-tape-for-the-grid-no-more-tiktok-for-the-kids-and-a-crazy-ebay-bid",
+      "pubDate": "2026-12-11T08:00:00.000Z",
+      "duration": "533",
+      "summary": "This week’s indicators: Why a permitting bill could lower energy costs, Australia’s social media ban for kids, and GameStop’s bizarre $100 million eBay auction. Fact checking by Leyla Doss. Your Next ",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2Ff7%2F5d15083c48bd874f81fbceeba227%2F024417d7-c3d3-45bc-961e-d10653e8c18d.png"
+    },
     {
       "showId": "talksat",
       "showName": "Talks at GS",
@@ -746,17 +757,6 @@
       "duration": "1:24:22",
       "summary": "本期节目是声东击西「十周年」特别系列的第六期。在这个系列中，我们通过访谈那些亲历结构性变化并拥有独特观察的嘉宾，去听听过去这十年中，他们看见了什么，洞察到了什么，如何理解今天，又如何辨认出那些塑造未来的力量。 本期的嘉宾赵玉顺和袁贞贞，是村镇纪录片频道「遇真纪事」的两位创作者。2016 年前后，赵玉顺和袁贞贞带着对新闻和纪录片的憧憬走入职场。几年辗转后，他们选择离开大城市、辞掉工作，把镜头对准那些",
       "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/episodes/9/98b809db-0025-4671-9ca4-195f6e0c722f/cover.jpg?v=1"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Why the 'good old days' of American manufacturing are long gone",
-      "link": "https://www.npr.org/2026/11/19/nx-s1-6045922/why-the-good-old-days-of-american-manufacturing-are-long-gone",
-      "pubDate": "2026-11-19T08:00:00.000Z",
-      "duration": "534",
-      "summary": "Harvard professor Willy Shih tells us why the manufacturing renaissance President Trump envisioned has not come to pass and how a different type of resurgence may still be possible. Willy Shih’s book ",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Feb%2Fd7%2Fde373ed74f25acbafb0309d036b3%2F18403627-49e2-4d84-8cca-202f3f941a4d.jpg"
     },
     {
       "showId": "20vc",
