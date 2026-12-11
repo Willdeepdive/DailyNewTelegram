@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-10T08:39:29.253Z",
+    "updatedAt": "2026-12-11T00:30:52.936Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,28 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "talksat",
+      "showName": "Talks at GS",
+      "category": "finance",
+      "title": "Harvey CEO Winston Weinberg on the Future of Legal and Professional Services",
+      "link": "https://traffic.megaphone.fm/GLD2587179418.mp3",
+      "pubDate": "2026-12-10T20:00:00.000Z",
+      "duration": "1551",
+      "summary": "Artificial intelligence (AI) is beginning to change not only how lawyers work, but also how legal services are priced, delivered, and scaled, says Winston Weinberg, co-founder and CEO of Harvey. He ex",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2595 - Jessica Jackson & Josh Dubin",
+      "link": "https://traffic.megaphone.fm/GLT3909965789.mp3",
+      "pubDate": "2026-12-10T18:00:00.000Z",
+      "duration": "9391",
+      "summary": "Jessica Jackson is an American human rights attorney and chief executive officer at REFORM Alliance. She is also the co-founder of Dream Corps JUSTICE, a national bipartisan effort aimed at reducing A",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/1a473d38-f432-11f1-90cc-cba489ba2db9/image/85ecb3f6e00cad9a5c3c0bcf2654a226.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -869,17 +891,6 @@
       "art": "https://static.libsyn.com/p/assets/c/b/1/f/cb1fdd299945f2f6a04421dee9605cbd/1_Pod_E297.png"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2581 - Protect Our Parks 18",
-      "link": "https://traffic.megaphone.fm/GLT2131296942.mp3",
-      "pubDate": "2026-11-13T18:30:00.000Z",
-      "duration": "13648",
-      "summary": "Shane Gillis is the co-host of \"Matt and Shane's Secret Podcast,\" creator and star of Netflix's comedy series \"Tires,\" and one half of the sketch comedy duo Gilly and Keeves. His new movie, \"Madden,\" ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/8ea2bc8c-df8a-11f1-b646-13979babfcd7/image/a8ad6548fba60b52f5dc74e5619bae7e.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "ezraklein",
       "showName": "The Ezra Klein Show",
       "category": "politics",
@@ -1450,17 +1461,6 @@
       "duration": "3:53:07",
       "summary": "Gary Gallagher is a historian of the American Civil War. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep499-sc See below for timestamps, transcript, and to give fe",
       "art": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg"
-    },
-    {
-      "showId": "talksat",
-      "showName": "Talks at GS",
-      "category": "finance",
-      "title": "Jon Winkelried on Lessons from Goldman Sachs and TPG’s Next Chapter",
-      "link": "https://traffic.megaphone.fm/GLD1281120931.mp3",
-      "pubDate": "2026-07-27T14:18:00.000Z",
-      "duration": "1059",
-      "summary": "TPG has evolved into one of the world's leading alternative asset management firms, with over $300 billion in assets under management. Jon Winkelried, CEO of TPG and a Goldman Sachs alum, joins Matt M",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "lexfridman",
