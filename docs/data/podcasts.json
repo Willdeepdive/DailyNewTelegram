@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-12T06:59:29.537Z",
+    "updatedAt": "2026-12-12T10:21:29.016Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "20vc",
+      "showName": "20VC",
+      "category": "vc",
+      "title": "20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook | How to Close Bigger Deals & Hire Elite Sales Reps | The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-100m-arr-in-under-12-months-inside-factorys-enterprise-sales-playbook-how-to-close-bigger-deals-hire-elite-sales-reps-the-questions-sales-reps-are-too-scared-to-ask-but-crucial-with-marcello-gallo-cro-factory",
+      "pubDate": "2026-12-12T07:07:00.000Z",
+      "duration": "01:02:05",
+      "summary": "Marcello Gallo is the CRO @ Factory, the company that has scaled to $100M in ARR in just 11 months providing AI coding agents to the world's largest companies. Prior to Factory, he was CRO at Sigma, w",
+      "art": "https://static.libsyn.com/p/assets/d/b/c/3/dbc38a55cc89e0b2e55e3c100dce7605/WhatsApp_Image_2026-12-11_at_12.24.39.jpeg"
+    },
     {
       "showId": "allin",
       "showName": "All-In",
@@ -999,17 +1010,6 @@
       "duration": "01:07:20",
       "summary": "President Trump is primarily responsible for the Republican shellacking on Tuesday. But to get over the finish line in so many places — across the Midwest and deep into the South – Democrats had to ru",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "20vc",
-      "showName": "20VC",
-      "category": "vc",
-      "title": "20VC: From $8BN to $19BN: Inside WashU's Endowment Fund | SpaceX Made Up 20% of Our AUM | Why Europe and China Has So Much Opportunity | The Reckoning That is Coming for AI Companies with Scott Wilson",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-from-8bn-to-19bn-inside-washus-endowment-fund-spacex-made-up-20-of-our-aum-why-europe-and-china-has-so-much-opportunity-the-reckoning-that-is-coming-for-ai-companies-with-scott-wilson",
-      "pubDate": "2026-11-07T07:07:00.000Z",
-      "duration": "58:04",
-      "summary": "Scott Wilson is the CIO of WashU, one of the best-performing endowment funds in the world. Under his leadership, Scott has grown the endowment from $8BN to $19BN today. At one point, SpaceX was over 2",
-      "art": "https://static.libsyn.com/p/assets/8/a/3/1/8a313c4d709abaed5f2e77a3093c12a1/WhatsApp_Image_2026-11-06_at_12.19.13.jpeg"
     },
     {
       "showId": "talksat",
