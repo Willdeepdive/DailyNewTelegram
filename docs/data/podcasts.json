@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-12T00:43:06.930Z",
+    "updatedAt": "2026-12-12T06:59:29.537Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "allin",
+      "showName": "All-In",
+      "category": "tech",
+      "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+      "link": "https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk",
+      "pubDate": "2026-12-12T01:49:00.000Z",
+      "duration": "01:24:28",
+      "summary": "(0:00) Episode 300 and Dario wins TIME Person of the Year! (4:07) Open source surging vs closed model token usage and spend (16:45) Anthropic's power grab, the end of open source? (44:13) Massive nega",
+      "art": "https://static.libsyn.com/p/assets/a/3/8/9/a38939aa311e73dc27a2322813b393ee/1_Pod_E300-20261212-q63fpey6rw.png"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -1241,17 +1252,6 @@
       "duration": "41:55",
       "summary": "(0:00) Billy Evans joins Friedberg (3:38) How they met, Elizabeth the person vs the headlines, indictment (11:02) Life on trial, having a child, where she went wrong in fundraising (19:28) Understandi",
       "art": "https://static.libsyn.com/p/assets/9/3/a/e/93ae5febfd8efeb75f2e77a3093c12a1/1_Pod_AIS_Evans.png"
-    },
-    {
-      "showId": "allin",
-      "showName": "All-In",
-      "category": "tech",
-      "title": "Martin Shkreli: Big Pharma's Blind Spot, Betting Against Quantum & What Prison Taught Him",
-      "link": "https://allinchamathjason.libsyn.com/martin-shkreli-big-pharmas-blind-spot-betting-against-quantum-what-prison-taught-him",
-      "pubDate": "2026-10-12T15:49:00.000Z",
-      "duration": "25:17",
-      "summary": "(0:00) Martin Shkreli joins the Besties! (0:55) Why quantum computing is a one-trick business and why he's betting against it (7:42) The drugs big pharma sells too cheap and his journey from hedge fun",
-      "art": "https://static.libsyn.com/p/assets/0/3/8/9/03899771e763cf5de5bbc093207a2619/Podcast_Thumbnail_-_AIS_26_2.png"
     },
     {
       "showId": "etw",
