@@ -1,69 +1,6 @@
 {
-  "generatedAt": "2026-12-11T00:30:44.846Z",
+  "generatedAt": "2026-12-12T00:43:00.275Z",
   "items": [
-    {
-      "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
-      "link": "https://newslink.reuters.com/click/48740639.56906/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMDMyNiZ1dG1fY29udGVudD0xMjAzMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B344514e9",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-12-03T16:00:49.000Z",
-      "summary": "96 A coalition of US tech companies made an extraordinary call ​for organizations to urgently adopt an advanced form of encryption \"as soon as possible,\" with one executive warning, \"Do not ignore this. Do not underestimate it.\" --> Technology Roundup Technology Roundup Big Tech sounds encryption al",
-      "llmComment": null
-    },
-    {
-      "title": "Cyber threats hit bar associations",
-      "link": "https://newslink.reuters.com/click/48744308.45343/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249QWZ0ZXJub29uLURvY2tldCZ1dG1fdGVybT0xMjAzMjYmdXRtX2NvbnRlbnQ9MTIwMzI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Ba0214c61",
-      "author": "The Afternoon Docket",
-      "source": "newsletter:The Afternoon Docket",
-      "pubDate": "2026-12-03T20:00:19.000Z",
-      "summary": "96 + A look at where law firm paychecks go furthest. The Afternoon Docket The Afternoon Docket A weekly newsletter by Reuters and Westlaw By Sara Merken What's going on this week? A judge barred lawyers from relying on AI platforms to formulate real-time answers in her court ; Amal Clooney joined la",
-      "llmComment": null
-    },
-    {
-      "title": "From AI jitters to crypto nerves",
-      "link": "https://newslink.reuters.com/click/48749199.19816/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtRXVyb3BlJnV0bV90ZXJtPTEyMDQyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158B828f133f",
-      "author": "Reuters Morning Bid Europe",
-      "source": "newsletter:Reuters Morning Bid Europe",
-      "pubDate": "2026-12-04T06:00:18.000Z",
-      "summary": "96 A look at the day ahead in European and global markets Morning Bid Europe Morning Bid Europe A look at the day ahead in European and global markets By Ankur Banerjee, Asia Finance & Markets Correspondent Data refreshes every time you open this email. For more European market news, click here . Pl",
-      "llmComment": null
-    },
-    {
-      "title": "Stocks stumble near the finish line",
-      "link": "https://newslink.reuters.com/click/48749869.57499/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtVVMmdXRtX3Rlcm09MTIwNDI2JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0YiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158Bda004581",
-      "author": "Reuters Morning Bid",
-      "source": "newsletter:Reuters Morning Bid",
-      "pubDate": "2026-12-04T11:30:41.000Z",
-      "summary": "96 What would Buffett do? Morning Bid Weekend Morning Bid Weekend A Reuters Open Interest newsletter Your weekly market recap, with reading, watching and listening recommendations from the ROI team From the Editor Hello Morning Bid readers! Traders returning from the US Thanksgiving break faced a le",
-      "llmComment": null
-    },
-    {
-      "title": "Senators line up to lash Jensen Huang",
-      "link": "https://newslink.reuters.com/click/48751104.406565/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktQnJpZWZpbmcmdXRtX3Rlcm09MTIwNDI2JnV0bV9jb250ZW50PTEyMDQyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158B7c0d42a5",
-      "author": "Reuters Daily Briefing",
-      "source": "newsletter:Reuters Daily Briefing",
-      "pubDate": "2026-12-04T12:01:00.000Z",
-      "summary": "96 And a Russian nuclear-research center accident kills five. Daily Briefing Daily Briefing By Robert MacMillan Senators from both parties excoriated Nvidia’s CEO in a blistering hearing, Russia is building up its defenses near Finland , Tesla could owe millions in a discrimination suit. We have the",
-      "llmComment": null
-    },
-    {
-      "title": "Scalia's legacy, front and center",
-      "link": "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap",
-      "author": "The Daily Docket",
-      "source": "newsletter:The Daily Docket",
-      "pubDate": "2026-12-04T12:45:03.000Z",
-      "summary": "96 + How a 2008 ruling could decide the AR-15 fight. The Daily Docket The Daily Docket A newsletter by Reuters and Westlaw By Caitlin Tremblay --> Good morning. This week the US Supreme Court heard arguments in the next major Second Amendment case that could change a dozen gun laws in the US. The la",
-      "llmComment": null
-    },
-    {
-      "title": "Nasdaq futures slide as OpenAI report rekindles AI concerns",
-      "link": "https://newslink.reuters.com/click/48752104.65775/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMjA0MjYmdXRtX2NvbnRlbnQ9MTIwNDI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B06bdade9",
-      "author": "Reuters Business",
-      "source": "newsletter:Reuters Business",
-      "pubDate": "2026-12-04T13:02:20.000Z",
-      "summary": "96 Nasdaq 100 futures dropped on ​Friday as doubts about the strength of the AI trade resurfaced, pushing investors to the sidelines ahead of a ‌November jobs report that could shape expectations for the Federal Reserve's monetary policy. --> Reuters Business Reuters Business Nasdaq futures slide as",
-      "llmComment": null
-    },
     {
       "title": "New York Times to shut down APIs to protect content from unauthorized use",
       "link": "https://newslink.reuters.com/click/48754640.44076/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMDQyNiZ1dG1fY29udGVudD0xMjA0MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Bec565c55",
@@ -350,6 +287,60 @@
       "source": "newsletter:The Afternoon Docket",
       "pubDate": "2026-12-10T20:15:06.000Z",
       "summary": "96 + ABA stripped of federal accreditor role. The Afternoon Docket The Afternoon Docket A weekly newsletter by Reuters and Westlaw By Sara Merken What's going on this week? Kirkland rolled out a public interest program akin to the prestigious Skadden Fellowship ; Quinn Emanuel sued the US government",
+      "llmComment": null
+    },
+    {
+      "title": "AI, AI, AI... so who pays for it?",
+      "link": "https://newslink.reuters.com/click/48863903.16613/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtRXVyb3BlJnV0bV90ZXJtPTEyMTEyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158B27e9a651",
+      "author": "Reuters Morning Bid Europe",
+      "source": "newsletter:Reuters Morning Bid Europe",
+      "pubDate": "2026-12-11T06:13:01.000Z",
+      "summary": "96 A look at the day ahead in European and global markets Morning Bid Europe Morning Bid Europe A look at the day ahead in European and global markets By Ankur Banerjee, Asia Financial Markets Correspondent Data refreshes every time you open this email. For more European market news, click here . Pl",
+      "llmComment": null
+    },
+    {
+      "title": "Don't fight the Fed",
+      "link": "https://newslink.reuters.com/click/48865700.67212/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtVVMmdXRtX3Rlcm09MTIxMTI2JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0YiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158B497df6bc",
+      "author": "Reuters Morning Bid",
+      "source": "newsletter:Reuters Morning Bid",
+      "pubDate": "2026-12-11T11:32:03.000Z",
+      "summary": "96 Fed tightening, Nvidia woes and Israeli vote Morning Bid Weekend Morning Bid Weekend A Reuters Open Interest newsletter Your weekly market recap, with reading, watching and listening recommendations from the ROI team From the Editor Hello Morning Bid readers! You can't always get what you want, e",
+      "llmComment": null
+    },
+    {
+      "title": "Netanyahu may face an Oct. 7 reckoning",
+      "link": "https://newslink.reuters.com/click/48865885.388587/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktQnJpZWZpbmcmdXRtX3Rlcm09MTIxMTI2JnV0bV9jb250ZW50PTEyMTEyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158Bd3e7758e",
+      "author": "Reuters Daily Briefing",
+      "source": "newsletter:Reuters Daily Briefing",
+      "pubDate": "2026-12-11T12:03:40.000Z",
+      "summary": "96 And Russian general’s Ukraine war claims raise eyebrows. Daily Briefing Daily Briefing By Robert MacMillan Thanks for joining me, and I hope you’ll be back Saturday when I bring you the Weekend Briefing . There’s lots of news below to share, but first, read how growing numbers of measles cases ar",
+      "llmComment": null
+    },
+    {
+      "title": "SCOTUS’ immigration ‘yes, but’ trend",
+      "link": "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap",
+      "author": "The Daily Docket",
+      "source": "newsletter:The Daily Docket",
+      "pubDate": "2026-12-11T12:45:04.000Z",
+      "summary": "96 + Third-country deportations may survive, with limits. The Daily Docket The Daily Docket A newsletter by Reuters and Westlaw By Caitlin Tremblay --> Good morning. Today I want to kick off with a look at the US Supreme Court ’s “yes, but” trend when it comes to President Trump ’s immigration agend",
+      "llmComment": null
+    },
+    {
+      "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
+      "link": "https://newslink.reuters.com/click/48866857.66362/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMjExMjYmdXRtX2NvbnRlbnQ9MTIxMTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Bb732b42e",
+      "author": "Reuters Business",
+      "source": "newsletter:Reuters Business",
+      "pubDate": "2026-12-11T13:01:59.000Z",
+      "summary": "96 Nvidia CEO Jensen Huang unveiled new measures aimed at preventing the ​company's AI chips from being diverted to China, but lawmakers emerging from a classified hearing expressed outrage over what they described as security failures by Huang and ‌the US government. --> Reuters Business Reuters Bu",
+      "llmComment": null
+    },
+    {
+      "title": "Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders",
+      "link": "https://newslink.reuters.com/click/48870044.44787/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMTEyNiZ1dG1fY29udGVudD0xMjExMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Bc53a05fd",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2026-12-11T16:01:06.000Z",
+      "summary": "96 Anthropic raised its assessment of catastrophic risks from automated AI research on Thursday, while ‌its CEO criticized tech leaders, including Mark Zuckerberg and Jensen Huang, for failing to understand the complexity and unpredictability of AI systems. --> Technology Roundup Technology Roundup ",
       "llmComment": null
     }
   ]
