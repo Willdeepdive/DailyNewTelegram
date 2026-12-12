@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-11T09:55:21.473Z",
+    "updatedAt": "2026-12-12T00:43:06.930Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "JRE MMA Show #190 with Arman Tsarukyan",
+      "link": "https://traffic.megaphone.fm/GLT9590839885.mp3",
+      "pubDate": "2026-12-11T18:00:00.000Z",
+      "duration": "8163",
+      "summary": "Joe sits down with Arman Tsarukyan, a professional mixed martial artist currently competing in the UFC's lightweight division. www.youtube.com/@ArmanTsarukyanOfficialwww.ufc.com/athlete/arman-tsarukya",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/62b8337a-f4f4-11f1-94ab-ffd1bba9fe2e/image/ac99970bf1b14af3d1f7c56fc664a937.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -823,17 +834,6 @@
       "duration": "1195",
       "summary": "When APL (Athletic Propulsion Labs) set out to create basketball shoes that helped athletes instantly jump higher, the technology worked so well that the NBA banned the shoes for providing the wearer ",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "JRE MMA Show #189 with Tommy McMillen",
-      "link": "https://traffic.megaphone.fm/GLT7685860836.mp3",
-      "pubDate": "2026-11-17T18:00:00.000Z",
-      "duration": "8922",
-      "summary": "Joe sits down with Tommy McMillen, a professional mixed martial artist competing in the UFC Featherweight division.www.ufc.com/athlete/tommy-mcmillenwww.youtube.com/@TommyGunMafia Download Uber Eats a",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/e4225d06-e238-11f1-8b63-ab796739cefe/image/3af13aedebea55521f19b57a05fbe000.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
