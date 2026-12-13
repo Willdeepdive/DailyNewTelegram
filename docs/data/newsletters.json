@@ -1,42 +1,6 @@
 {
-  "generatedAt": "2026-12-12T00:43:00.275Z",
+  "generatedAt": "2026-12-13T23:00:02.444Z",
   "items": [
-    {
-      "title": "New York Times to shut down APIs to protect content from unauthorized use",
-      "link": "https://newslink.reuters.com/click/48754640.44076/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMDQyNiZ1dG1fY29udGVudD0xMjA0MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Bec565c55",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-12-04T16:00:54.000Z",
-      "summary": "96 The New York Times said on ​Friday it was shutting ‌down its application programming interfaces (APIs) to protect ​its intellectual property ​from unauthorized use. --> Technology Roundup Technology Roundup New York Times to shut down APIs to protect content from unauthorized use SK Hynix drops $",
-      "llmComment": null
-    },
-    {
-      "title": "Meddling with markets",
-      "link": "https://newslink.reuters.com/click/48751898.62939/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGhlLVdlZWstSW4tQnJlYWtpbmd2aWV3cyZ1dG1fdGVybT0xMjA1MjYmdXRtX2NvbnRlbnQ9MTIwNTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Ba52f76bc",
-      "author": "The Week in Breakingviews",
-      "source": "newsletter:The Week in Breakingviews",
-      "pubDate": "2026-12-05T11:00:06.000Z",
-      "summary": "96 Plus: Measuring wealth effects, and remembering Warren Buffett New: Explore Breakingviews subscription plans The Week in Breakingviews The Week in Breakingviews Insights from Reuters global financial commentary team --> By Peter Thal Larsen, Global Editor Welcome back! I spent the past week at Re",
-      "llmComment": null
-    },
-    {
-      "title": "Downed pilot rescued by drone boat",
-      "link": "https://newslink.reuters.com/click/48765701.461720/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249V2Vla2VuZC1CcmllZmluZyZ1dG1fdGVybT0xMjA1MjYmdXRtX2NvbnRlbnQ9MTIwNTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Ba7edb138",
-      "author": "Reuters Weekend Briefing",
-      "source": "newsletter:Reuters Weekend Briefing",
-      "pubDate": "2026-12-05T12:15:45.000Z",
-      "summary": "96 Plus, Nvidia delays quarterly filing. Weekend Briefing Weekend Briefing From Reuters Daily Briefing By Robert MacMillan, Reuters.com Weekend Editor Thanks for reading the Weekend Briefing. We have the latest on the F-16 pilot rescued by drone boat after a US jet was downed near Iran. Don't miss o",
-      "llmComment": null
-    },
-    {
-      "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-      "link": "https://newslink.reuters.com/click/48767148.46453/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMDUyNiZ1dG1fY29udGVudD0xMjA1MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Bd6e81bb4",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-12-05T16:00:42.000Z",
-      "summary": "96 The move follows an enigmatic warning from the US National Security Agency that unspecified AI-driven discoveries posed a \"significant threat\" to encryption. --> Technology Roundup Technology Roundup Google, Mozilla move to ditch widely used cryptographic standard after NSA warning Binance launch",
-      "llmComment": null
-    },
     {
       "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
       "link": "https://newslink.reuters.com/click/48773065.56924/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMDYyNiZ1dG1fY29udGVudD0xMjA2MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B279a86b1",
@@ -341,6 +305,51 @@
       "source": "newsletter:Reuters Technology Roundup",
       "pubDate": "2026-12-11T16:01:06.000Z",
       "summary": "96 Anthropic raised its assessment of catastrophic risks from automated AI research on Thursday, while ‌its CEO criticized tech leaders, including Mark Zuckerberg and Jensen Huang, for failing to understand the complexity and unpredictability of AI systems. --> Technology Roundup Technology Roundup ",
+      "llmComment": null
+    },
+    {
+      "title": "Profits of gloom",
+      "link": "https://newslink.reuters.com/click/48871003.41402/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGhlLVdlZWstSW4tQnJlYWtpbmd2aWV3cyZ1dG1fdGVybT0xMjEyMjYmdXRtX2NvbnRlbnQ9MTIxMjI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Beda3ca38",
+      "author": "The Week in Breakingviews",
+      "source": "newsletter:The Week in Breakingviews",
+      "pubDate": "2026-12-12T11:00:03.000Z",
+      "summary": "96 Plus: Warren Buffett’s plain speech, defence industry orders New: Explore Breakingviews subscription plans The Week in Breakingviews The Week in Breakingviews Insights from Reuters global financial commentary team --> By Peter Thal Larsen, Global Editor Welcome back! Elon Musk failed to merge his",
+      "llmComment": null
+    },
+    {
+      "title": "Senate passes bill to avert shutdown",
+      "link": "https://newslink.reuters.com/click/48880547.484175/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249V2Vla2VuZC1CcmllZmluZyZ1dG1fdGVybT0xMjEyMjYmdXRtX2NvbnRlbnQ9MTIxMjI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B73798a9a",
+      "author": "Reuters Weekend Briefing",
+      "source": "newsletter:Reuters Weekend Briefing",
+      "pubDate": "2026-12-12T12:04:11.000Z",
+      "summary": "96 And read how AI is confounding mathematicians. Weekend Briefing Weekend Briefing From Reuters Daily Briefing By Robert MacMillan, Reuters.com Weekend Editor In today’s Weekend Briefing: Alice ‘Boss Huang’ ran a Chinese firm linked to Megaspeed for months after she officially departed. It did not ",
+      "llmComment": null
+    },
+    {
+      "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.",
+      "link": "https://newslink.reuters.com/click/48882488.54960/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMTIyNiZ1dG1fY29udGVudD0xMjEyMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Baf0b8eef",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2026-12-12T16:01:01.000Z",
+      "summary": "96 The woman at the center of the Nvidia scandal stayed deeply involved in Megaspeed's business for months after leaving her job there - shortly after US investigators interviewed her about allegations of AI chip smuggling. --> Technology Roundup Technology Roundup Alice 'Boss Huang' ran a Megaspeed",
+      "llmComment": null
+    },
+    {
+      "title": "Where have you been?",
+      "link": "https://newslink.reuters.com/click/6b1e296f6d45764cce33a533/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktRG9ja2V0JnV0bV90ZXJtPTEyMTMyNiZ1dG1fY29udGVudD0xMjEzMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B773ce7ba",
+      "author": "The Daily Docket",
+      "source": "newsletter:The Daily Docket",
+      "pubDate": "2026-12-13T05:13:19.000Z",
+      "summary": "96 It’s been a while since you’ve opened one of our newsletters. The Daily Docket The Daily Docket A newsletter by Reuters and Westlaw Hello! It’s been a while since you’ve opened The Daily Docket. The newsletter is designed to provide you with a quick look at the day's breaking legal news and analy",
+      "llmComment": null
+    },
+    {
+      "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.",
+      "link": "https://newslink.reuters.com/click/48888100.56091/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMTMyNiZ1dG1fY29udGVudD0xMjEzMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Bc1cdc405",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2026-12-13T16:01:24.000Z",
+      "summary": "96 The woman at the center of the Nvidia scandal stayed deeply involved in Megaspeed's business for months after leaving her job there - shortly after US investigators interviewed her about allegations of AI chip smuggling. --> Technology Roundup Technology Roundup Alice 'Boss Huang' ran a Megaspeed",
       "llmComment": null
     }
   ]
