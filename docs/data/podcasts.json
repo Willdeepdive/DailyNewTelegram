@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-14T04:53:55.394Z",
+    "updatedAt": "2026-12-14T08:49:02.817Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,28 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Does it cost more to be buried next to grandma?",
+      "link": "https://www.npr.org/2026/12/14/nx-s1-6075930/does-it-cost-more-to-be-buried-next-to-grandma",
+      "pubDate": "2026-12-14T08:00:04.000Z",
+      "duration": "487",
+      "summary": "You’ve sent in your questions about the economy, and now we have answers. Today on the show, how does pricing work in cemeteries? What’s the difference between direct indexing and how big hedges cut t",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+1+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2Fce%2Fbc768e3b46f1a8cf0b4ea74eaf36%2F662d6847-94ed-407e-a516-7c3c1928f5d0.jpg"
+    },
+    {
+      "showId": "20vc",
+      "showName": "20VC",
+      "category": "vc",
+      "title": "20VC: Inside Creandum: The Inner Workings of Europe's Leading Fund | Why Tripling Revenue Is No Longer Enough | Why Tranched Rounds are a Ponzi Scheme | Are Moats Dead in AI & Is Kingmaking Real with Peter Specht",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-inside-creandum-the-inner-workings-of-europes-leading-fund-why-tripling-revenue-is-no-longer-enough-why-tranched-rounds-are-a-ponzi-scheme-are-moats-dead-in-ai-is-kingmaking-real-with-peter-specht",
+      "pubDate": "2026-12-14T07:07:00.000Z",
+      "duration": "57:06",
+      "summary": "Peter Specht is a General Partner at Creandum, one of Europe's leading early-stage venture firms and an early backer of Spotify, Lovable, Bolt and Trade Republic. Peter led Creandum's investment in Bl",
+      "art": "https://static.libsyn.com/p/assets/e/1/3/0/e130a6d07dc4e223e55e3c100dce7605/WhatsApp_Image_2026-12-11_at_12.24.54.jpeg"
+    },
     {
       "showId": "20vc",
       "showName": "20VC",
@@ -759,17 +781,6 @@
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
     },
     {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Tech blackouts, Black Friday fake-outs, and C-suite tariff cash-outs",
-      "link": "https://www.npr.org/2026/11/20/nx-s1-6047743/tech-blackouts-black-friday-fake-outs-and-c-suite-tariff-cash-outs",
-      "pubDate": "2026-11-20T08:00:00.000Z",
-      "duration": "564",
-      "summary": "This week’s indicators: Software outages are piling up, Black Friday deals might not actually be Black Friday deals, and companies are cashing in on tariff refund payouts. Fact-checking by Leyla Doss.",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd7%2Fce%2F6f4e73014228963205f024e801b7%2F0dcd815b-6f54-4a26-8270-b11e4334de5e.png"
-    },
-    {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
       "category": "general",
@@ -977,17 +988,6 @@
       "duration": "00:54:33",
       "summary": "Democrats are on track to have more power in the next Congress than they’ve had since 2009. How can they navigate the divides in a party that now stretches from Abdul El-Sayed in Michigan to Adam Hami",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "20vc",
-      "showName": "20VC",
-      "category": "vc",
-      "title": "20VC: Mistral CEO on Why Energy Is Not the Bottleneck to AI | Why OpenAI and Anthropic Will Come for Your Business | The Future of the Inference Market | Are Chinese Open-Source Models Truly Safe?",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-mistral-ceo-on-why-energy-is-not-the-bottleneck-to-ai-why-openai-and-anthropic-will-come-for-your-business-the-future-of-the-inference-market-are-chinese-open-source-models-truly-safe",
-      "pubDate": "2026-11-09T07:07:00.000Z",
-      "duration": "49:38",
-      "summary": "Arthur Mensch is the Co-Founder and CEO @ Mistral, the last remaining hope for frontier intelligence in Europe. Mistral has raised approximately $7.5BN, including debt, and reached a valuation above $",
-      "art": "https://static.libsyn.com/p/assets/d/1/f/b/d1fb1b16d6aee6915f2e77a3093c12a1/arthur-2.png"
     },
     {
       "showId": "allin",
