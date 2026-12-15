@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-15T03:57:33.699Z",
+    "updatedAt": "2026-12-15T11:16:00.166Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Just how strong is Russia’s economy?",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6078553/just-how-strong-is-russias-economy",
+      "pubDate": "2026-12-15T08:00:00.000Z",
+      "duration": "503",
+      "summary": "Nearly five years after its full-scale invasion of Ukraine, Russia appears undeterred. The Russian bear seems undiminished on the world stage and continues to punch above its economic weight. How does",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdf%2F75%2Fa7b340e14820b2c29e2c9e4a5bd1%2Fcd5bbda8-c13d-484c-8105-f73fd414f4df.jpg"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -713,17 +724,6 @@
       "duration": "53:28",
       "summary": "(0:00) CrowdStrike CEO, George Kurtz joins the show! (1:38) Are the Outages Cyberattacks? (10:36) How AI Lets Anyone Hack Like a Nation-State Level Threat (16:33) Patching, Technical Debt, and Outages",
       "art": "https://static.libsyn.com/p/assets/6/0/c/d/60cd692a544cded75f2e77a3093c12a1/gk_sqaure_thumb_final.jpg"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "How American money is changing Europe's defense strategy",
-      "link": "https://www.npr.org/2026/11/23/nx-s1-6048592/how-american-money-is-changing-europes-defense-strategy",
-      "pubDate": "2026-11-23T08:00:00.000Z",
-      "duration": "548",
-      "summary": "European Union countries are boosting their defense spending while billions of dollars in private American investment pour in. But does all this cash lead to a stronger, better defended Europe? Fact c",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2F90%2F8563482b45f69b341391d86740e0%2F9e3fbd34-5b08-4d2d-8f22-9ccd675aad90.jpg"
     },
     {
       "showId": "20vc",
