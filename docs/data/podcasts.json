@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16T06:55:44.487Z",
+    "updatedAt": "2026-12-16T09:01:47.608Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Nvidia hires a corporate babysitter",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6080255/nvidia-hires-a-corporate-babysitter",
+      "pubDate": "2026-12-16T08:00:00.000Z",
+      "duration": "565",
+      "summary": "It’s been a tumultuous month for Nvidia. In an embarrassing public hearing, Jensen Huang said the company would hire a Chief Compliance Officer. Today, we explain what a CCO does and if they could eve",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7c%2Fd1%2F9764d6974d70aa8db4e35bc205e9%2Ff4d54c6c-e5d0-4a5f-894a-ddc406554b4a.jpg"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -724,17 +735,6 @@
       "duration": "00:55:50",
       "summary": "It's been called a lot of names: “black October,” “bugmageddon,” “the patchpocalypse,” “a new dark age,” “software Beirut.” Artificial intelligence has thrown us into a new era of digital insecurity, ",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Is Jensen Huang too big to fail?",
-      "link": "https://www.npr.org/2026/11/24/nx-s1-6051562/is-nvidias-jensen-huang-too-big-to-fail",
-      "pubDate": "2026-11-24T08:00:07.000Z",
-      "duration": "569",
-      "summary": "A couple of weeks ago, Jensen Huang resigned as CEO of Nvidia due to a flurry of scandals. Now, Huang is back at the helm. So… what happened? Today on the show, what you need to know about the drama. ",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3386x3386+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe7%2F6b%2F61460b8045bbb704622f00b85ef2%2Fd45444f7-a7b9-48b9-8824-1b201000c4c1.jpg"
     },
     {
       "showId": "allin",
