@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16T09:01:47.608Z",
+    "updatedAt": "2026-12-16T18:12:34.669Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,39 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2597 - Timothy Alberino",
+      "link": "https://traffic.megaphone.fm/GLT3401464324.mp3",
+      "pubDate": "2026-12-16T18:00:00.000Z",
+      "duration": "10156",
+      "summary": "Timothy Alberino is an author, lecturer, and explorer. \"The Book of Giants, the Book of Jubilees, and the Genesis Apocryphon,\" a new book featuring an introduction and commentary by Alberino, is avail",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "allin",
+      "showName": "All-In",
+      "category": "tech",
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "link": "https://allinchamathjason.libsyn.com/andy-jassy-amazons-ai-buildout-1t-aws-open-source-nyc-vs-amazon-the-data-center-fight",
+      "pubDate": "2026-12-16T17:00:00.000Z",
+      "duration": "01:06:31",
+      "summary": "(0:00) Amazon CEO Andy Jassy joins Friedberg! (1:25) Building AWS and Who Wins Enterprise AI (8:54) How AI Is Rewriting Software Engineering (13:17) Amazon's AI Stack and the $220B Infrastructure Bet ",
+      "art": "https://static.libsyn.com/p/assets/7/2/7/d/727dbe6b4d76462d27a2322813b393ee/andy_jassy_1x1_thumb.jpg"
+    },
+    {
+      "showId": "ezraklein",
+      "showName": "The Ezra Klein Show",
+      "category": "politics",
+      "title": "Netanyahu Lost. Who Won?",
+      "link": "https://www.nytimes.com/2026/12/16/opinion/ezra-klein-podcast-dahlia-scheindlin.html",
+      "pubDate": "2026-12-16T10:00:00.000Z",
+      "duration": "01:18:00",
+      "summary": "Last week, Gadi Eisenkot officially replaced Benjamin Netanyahu as the prime minister of Israel. But the governing coalition that Eisenkot was able to cobble together is ideologically vast, beset by i",
+      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -803,17 +836,6 @@
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2583 - Bob Gymlan",
-      "link": "https://traffic.megaphone.fm/GLT1211480054.mp3",
-      "pubDate": "2026-11-19T18:00:00.000Z",
-      "duration": "10209",
-      "summary": "Bob Gymlan is a YouTuber who explores cryptozoology, unexplained phenomena, and other mysterious topics.www.patreon.com/BobGymlanwww.youtube.com/@BobGymlan Perplexity: Download the app or ask Perplexi",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/40e30eaa-e3e2-11f1-9bd1-c34e7b9c9d32/image/817bb93be3a7453d0a3bd56fe12e81d8.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "etw",
       "showName": "声东击西",
       "category": "zh",
@@ -1232,17 +1254,6 @@
       "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
     },
     {
-      "showId": "ezraklein",
-      "showName": "The Ezra Klein Show",
-      "category": "politics",
-      "title": "Is There an A.I. Bubble? A Debate.",
-      "link": "https://www.nytimes.com/2026/10/16/opinion/ezra-klein-podcast-azeem-azhar-paul-kedrosky.html",
-      "pubDate": "2026-10-16T09:00:00.000Z",
-      "duration": "01:07:29",
-      "summary": "The gargantuan bet on the future of A.I. is driving the U.S. stock market and economic growth. And the building of data centers is sucking up so many construction resources, it’s crowding out the cons",
-      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
       "showId": "bg2pod",
       "showName": "BG2Pod",
       "category": "vc",
@@ -1252,17 +1263,6 @@
       "duration": "01:39:52",
       "summary": "Can AI revenues justify the spending? Jensen Huang breaks down the biggest bottlenecks heading into 2027, the path to the singularity, open vs. closed models, and why he’s 99.99% optimistic about the ",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40236188/40236188-1706073929930-da002b9be1355.jpg"
-    },
-    {
-      "showId": "allin",
-      "showName": "All-In",
-      "category": "tech",
-      "title": "Elizabeth Holmes' Husband Billy Evans: The Trial, Prison & Nathan Fielder's Documentary",
-      "link": "https://allinchamathjason.libsyn.com/elizabeth-holmes-husband-billy-evans-the-trial-prison-nathan-fielders-documentary",
-      "pubDate": "2026-10-15T01:54:00.000Z",
-      "duration": "41:55",
-      "summary": "(0:00) Billy Evans joins Friedberg (3:38) How they met, Elizabeth the person vs the headlines, indictment (11:02) Life on trial, having a child, where she went wrong in fundraising (19:28) Understandi",
-      "art": "https://static.libsyn.com/p/assets/9/3/a/e/93ae5febfd8efeb75f2e77a3093c12a1/1_Pod_AIS_Evans.png"
     },
     {
       "showId": "etw",
