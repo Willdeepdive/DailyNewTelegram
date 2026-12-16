@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-15T14:51:38.233Z",
+    "updatedAt": "2026-12-16T03:04:03.908Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,28 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2596 - William Shatner",
+      "link": "https://traffic.megaphone.fm/GLT7379383758.mp3",
+      "pubDate": "2026-12-15T18:00:00.000Z",
+      "duration": "12310",
+      "summary": "William Shatner is an Emmy and Golden Globe Award-winning actor, author, and musician best known for his role as Captain James T. Kirk on \"Star Trek,\" as well as for his leading roles on \"T.J. Hooker\"",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d094be70-f820-11f1-a55b-830b27c3ed42/image/acde6c8878927c5ae4a596d588635174.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "talksat",
+      "showName": "Talks at GS",
+      "category": "finance",
+      "title": "Central Park Conservancy CEO Betsy Smith on Philanthropy and the Future of the Park",
+      "link": "https://traffic.megaphone.fm/GLD2654786021.mp3",
+      "pubDate": "2026-12-15T17:43:00.000Z",
+      "duration": "1438",
+      "summary": "Central Park receives only about 20% of its operating costs from New York City, and the Central Park Conservancy raises the rest, relying on philanthropy to sustain one of the world's most valuable pu",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -836,17 +858,6 @@
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2582 - Greg Anderson",
-      "link": "https://traffic.megaphone.fm/GLT8132860054.mp3",
-      "pubDate": "2026-11-18T18:00:00.000Z",
-      "duration": "9994",
-      "summary": "Greg Anderson is a Brazilian jiu-jitsu black belt, U.S. Army veteran, former law enforcement officer, and founder of Electric North Jiu-Jitsu. He is the author of \"Courage Through Adversity\" and host ",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/2e58f11e-e306-11f1-8e27-277008c7b349/image/0242781da8df6edfd95c11b2c79ddb31.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "allin",
       "showName": "All-In",
       "category": "tech",
@@ -1438,17 +1449,6 @@
       "pubDate": "2026-08-05T21:40:00.000Z",
       "duration": "1454",
       "summary": "WellWithAll is a purpose-led health and wellness company built on an inclusive capitalism model that reinvests 20% of its profits into health equity initiatives to help close the wellness gap across g",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "talksat",
-      "showName": "Talks at GS",
-      "category": "finance",
-      "title": "Arun Gupta on Bringing Silicon Valley’s Spirit to Public Service",
-      "link": "https://traffic.megaphone.fm/GLD7226441257.mp3",
-      "pubDate": "2026-07-29T13:00:00.000Z",
-      "duration": "1547",
-      "summary": "The NobleReach Foundation taps into leaders across sectors – technology, science, government, academia – who have a penchant for national service and a desire to bridge the gap between a flourishing p",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
