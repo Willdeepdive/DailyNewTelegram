@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-17T01:12:50.690Z",
+    "updatedAt": "2026-12-17T14:32:11.159Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,39 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "etw",
+      "showName": "声东击西",
+      "category": "zh",
+      "title": "#413 线下特别现场：那些被毙掉的选题，异想天开的实验和我们没有想明白的问题丨十周年特别节目",
+      "link": "https://etw.fm/2234",
+      "pubDate": "2026-12-17T11:00:00.000Z",
+      "duration": "1:13:24",
+      "summary": "这是一期关于声东击西的幕后故事，也是一次关于内容创作的十年回望。 本期节目是声东击西「十周年」特别系列的最后一期。在这个系列中，我们通过访谈那些亲历结构性变化并拥有独特观察的嘉宾，去听听过去这十年中，他们看见了什么，洞察到了什么，如何理解今天，又如何辨认出那些塑造未来的力量。 2026 年 12 月 5 日，在声动活泼新落成的线下空间，我们邀请了声东击西最早的监制达达、第一位后期制作人迪卡，以及现",
+      "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/episodes/8/82e61eb6-ac98-4763-92ac-89d785f34e4f/cover.jpg?v=1"
+    },
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6081750/the-year-in-tariff-refunds-corporate-campaign-reform-and-a-cartoon-coyote",
+      "pubDate": "2026-12-17T08:00:00.000Z",
+      "duration": "537",
+      "summary": "The Indicator checks back in on Montana trying to get big money out of politics, small businesses and their promised tariff refunds, and if a shelved cartoon coyote got a happy ending. Fact checking b",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F25%2Fbc%2F04745d3141749512c8eefc8bbc89%2F9a6523c9-8f9b-408f-950c-711649d9d846.png"
+    },
+    {
+      "showId": "20vc",
+      "showName": "20VC",
+      "category": "vc",
+      "title": "20VC: Will OpenAI Be Acquired by Microsoft or IPO in 2027? | Meta Blocks Instinct: Who Wins the Agent Wars | Investment Committee; ClickHouse at $25B, Rogo at $3.75B or Exa at $7B? | Bitcoin Collapse and Cyber Stocks Surge: Too Late To Buy Cyber?",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber",
+      "pubDate": "2026-12-17T07:07:00.000Z",
+      "duration": "01:19:52",
+      "summary": "AGENDA: 04:30 – Meta Blocks Instinct on WhatsApp as Amazon Blocks Meta 09:19 – The Rise of AI Agents Could Kill a Generation of SaaS Companies 13:30 – OpenAI Launches Skydive — Is the Keyboard Dead? 1",
+      "art": "https://static.libsyn.com/p/assets/c/6/f/f/c6fffd5328dd944b27a2322813b393ee/WhatsApp_Image_2026-12-16_at_15.55.21.jpeg"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -737,17 +770,6 @@
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Sorry, even store brands are expensive now",
-      "link": "https://www.npr.org/2026/11/25/nx-s1-6053235/sorry-even-store-brands-are-expensive-now",
-      "pubDate": "2026-11-25T08:00:00.000Z",
-      "duration": "508",
-      "summary": "Why have prices for budget groceries risen faster than name brands? Meet cheapflation. Fact checking by Sierra Juarez . Your Next Listen – Go ask ALICE about grocery prices –Over 2,000 episodes in our",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F55%2F90%2Fceaff47746b7ac0b788a820ff462%2Fc51db5f4-97e6-4da5-97f0-1f2dea5f5aa4.png"
-    },
-    {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
       "category": "general",
@@ -977,17 +999,6 @@
       "duration": "16:58",
       "summary": "如果热爱和梦想需要付出巨大代价，你会如何选择？ 对于登山滑雪运动员吉姆·莫里森（Jim Morrison）和他的伴侣 希拉里·尼尔森 （Hilaree Nelson） 来说，他们的热爱和梦想是从珠穆朗玛峰的北壁登顶，再踩着雪板滑降而下，途中是陡峭的雪沟、冰面和裸露的岩石。而且他们知道，追逐这样的热爱和梦想会非常危险。 《徒手攀岩》的导演金国威（Jimmy Chin）把这段旅程拍成了纪录片「珠穆朗玛",
       "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
-    },
-    {
-      "showId": "20vc",
-      "showName": "20VC",
-      "category": "vc",
-      "title": "20VC: Jensen Huang Investigation: What Happens Now | Sequoia Leave London, Close Scout Program and End Evergreen Fund | NASDAQ Loses $2.5TRN in 24 hours | Anthropic targets $1.4TRN IPO valuation",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-jensen-huang-investigation-what-happens-now-sequoia-leave-london-close-scout-program-and-end-evergreen-fund-nasdaq-loses-25trn-in-24-hours-anthropic-targets-14trn-ipo-valuation",
-      "pubDate": "2026-11-12T07:07:00.000Z",
-      "duration": "01:06:46",
-      "summary": "AGENDA: 03:47 Sequoia exits London and ends its scout program 14:46 Nvidia board opens inquiry into Jensen Huang 21:51 Nasdaq 100 sheds $2.5T in one day 24:13 Anthropic targets $1T IPO valuation at $7",
-      "art": "https://static.libsyn.com/p/assets/7/2/7/1/72719cd1d3fab9eea04421dee9605cbd/WhatsApp_Image_2026-11-11_at_16.36.40.jpeg"
     },
     {
       "showId": "lexfridman",
@@ -1428,17 +1439,6 @@
       "duration": "16376",
       "summary": "In 1984, the Walt Disney Company was worth more dead than alive. Disney Animation — the heart of Walt's famous flywheel — had stagnated for years, bleeding away talent while corporate raiders circled,",
       "art": "https://img.transistorcdn.com/GwI1v26-YH_dXUXm6cxbMAU8_kLZ0TucnptVEAbOElY/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80ZmU3/ZGE4MTQ3NjAzZGZj/MWU5YzVjYzViNTAw/OTIwYS5qcGc.jpg"
-    },
-    {
-      "showId": "etw",
-      "showName": "声东击西",
-      "category": "zh",
-      "title": "#399 贾扬清：我所经历的「人工智能已死」到「AI 颠覆世界」的数年巨变丨十周年特别节目",
-      "link": "https://etw.fm/2219",
-      "pubDate": "2026-08-06T11:30:00.000Z",
-      "duration": "2:08:08",
-      "summary": "2016年10月末，「声东击西」第一期节目上线；到2026年10月末，「声东击西」将更新整整十年。在这十年中，我们采访了很多身处变化之中的人，也和大家一起经历了一个不断变化和转向的世界。 十周年之际，我们的确想做一些特别节目，但不太想只做一次简单回顾。所以我们决定还是用「声东击西」熟悉的形式，通过访谈那些亲历结构性变化并拥有独特观察的嘉宾们，去听听过去这十年中，他们看见了什么，洞察到了什么，如何理",
-      "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/episodes/b/b8cd9085-c37e-4dd3-92d7-5d7be257f078/cover.jpg?v=1"
     },
     {
       "showId": "talksat",
