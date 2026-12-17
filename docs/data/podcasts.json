@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-17T14:32:11.159Z",
+    "updatedAt": "2026-12-17T18:53:18.134Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,28 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2598 - Dave Smith",
+      "link": "https://traffic.megaphone.fm/GLT7935167962.mp3",
+      "pubDate": "2026-12-17T18:00:00.000Z",
+      "duration": "9623",
+      "summary": "Dave Smith is a comedian, political commentator, and host of the \"Part of the Problem\" podcast. He is currently on tour.www.youtube.com/@PartOfTheProblemwww.partoftheproblem.comwww.comicdavesmith.com ",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/f8324736-f9ba-11f1-906c-774e437b400e/image/a36c41b94576277bcd892c24ce52927d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "talksat",
+      "showName": "Talks at GS",
+      "category": "finance",
+      "title": "Sal Khan on the Evolution of Learning in the AI Age",
+      "link": "https://traffic.megaphone.fm/GLD4667575407.mp3",
+      "pubDate": "2026-12-17T15:40:00.000Z",
+      "duration": "1562",
+      "summary": "Education has long been constrained by geography, cost, and unequal access to one-on-one teaching support. In a Talks at GS session, Sal Khan, founder and CEO of the nonprofit Khan Academy, explains t",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "etw",
       "showName": "声东击西",
@@ -836,17 +858,6 @@
       "art": "https://static.libsyn.com/p/assets/2/2/f/d/22fd0b9c51d9114ea04421dee9605cbd/1_Pod_E298.png"
     },
     {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2584 - Mike Baker",
-      "link": "https://traffic.megaphone.fm/GLT2887940704.mp3",
-      "pubDate": "2026-11-20T18:00:00.000Z",
-      "duration": "10079",
-      "summary": "Mike Baker is a former CIA covert operations officer and CEO of Portman Square Group, a global intelligence and security firm. He is the author of \"Company Rules\" and host of the twice-daily news podc",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/1ea015ee-e497-11f1-8bae-bb726a86569e/image/0ca9f9f522caabb328c6ce7d87999875.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "ezraklein",
       "showName": "The Ezra Klein Show",
       "category": "politics",
@@ -1439,17 +1450,6 @@
       "duration": "16376",
       "summary": "In 1984, the Walt Disney Company was worth more dead than alive. Disney Animation — the heart of Walt's famous flywheel — had stagnated for years, bleeding away talent while corporate raiders circled,",
       "art": "https://img.transistorcdn.com/GwI1v26-YH_dXUXm6cxbMAU8_kLZ0TucnptVEAbOElY/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS80ZmU3/ZGE4MTQ3NjAzZGZj/MWU5YzVjYzViNTAw/OTIwYS5qcGc.jpg"
-    },
-    {
-      "showId": "talksat",
-      "showName": "Talks at GS",
-      "category": "finance",
-      "title": "Demond Martin on Purpose, Community, and Giving What You Have",
-      "link": "https://traffic.megaphone.fm/GLD3930590252.mp3",
-      "pubDate": "2026-08-05T21:40:00.000Z",
-      "duration": "1454",
-      "summary": "WellWithAll is a purpose-led health and wellness company built on an inclusive capitalism model that reinvests 20% of its profits into health equity initiatives to help close the wellness gap across g",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "lexfridman",
