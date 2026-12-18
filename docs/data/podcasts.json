@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-18T14:14:10.368Z",
+    "updatedAt": "2026-12-18T18:42:52.495Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2599 - Lucy Biggers",
+      "link": "https://traffic.megaphone.fm/GLT8696999775.mp3",
+      "pubDate": "2026-12-18T18:00:00.000Z",
+      "duration": "10132",
+      "summary": "Lucy Biggers is a former climate activist who is now a writer at \"The Free Press.\" Look for her book \"Chill: The Encouraging Truth About Climate Change,\" in Fall 2027. www.youtube.com/@lucy.biggerswww",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/e6e1350e-faa6-11f1-a831-bfbcf18fe36b/image/bb91aa6a254de73ccc1c4168b9a33ecd.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -790,17 +801,6 @@
       "duration": "1232",
       "summary": "After losing his sight at the age of 14, Lord Chris Holmes became one of Britain’s most successful Paralympic swimmers and went on to build a career spanning law, public service, and technology policy",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2585 - Sam Tripoli & Eddie Bravo",
-      "link": "https://traffic.megaphone.fm/GLT3903659981.mp3",
-      "pubDate": "2026-11-24T18:00:00.000Z",
-      "duration": "10481",
-      "summary": "Sam Tripoli is a stand-up comedian, writer, and host of the \"Tin Foil Hat with Sam Tripoli\" podcast. He also co-hosts several podcasts, including \"Cash Daddies\" and \"Broken Simulation.\" His latest sta",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/f0ddd1ca-e7b9-11f1-a591-d7385ac06142/image/6be06ba8f7fa3521240c26c8f984f1b1.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
