@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-18T23:14:40.378Z",
+    "updatedAt": "2026-12-19T13:29:12.423Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,28 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "20vc",
+      "showName": "20VC",
+      "category": "vc",
+      "title": "20VC: 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense and Are BS | Missing Etched and Hugging Face and How it Changed Me as an Investor with Ed Lando",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando",
+      "pubDate": "2026-12-19T07:07:00.000Z",
+      "duration": "01:16:02",
+      "summary": "Ed Lando is the most prolific angel investor in history. Ed has written 1,150 angel checks over the last decade. Today, he and his team write two new checks per week. Ed has invested in the first roun",
+      "art": "https://static.libsyn.com/p/assets/5/3/f/d/53fdbb834100d3a027a2322813b393ee/WhatsApp_Image_2026-12-18_at_14.42.24.jpeg"
+    },
+    {
+      "showId": "allin",
+      "showName": "All-In",
+      "category": "tech",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "link": "https://allinchamathjason.libsyn.com/lutnick-testifies-market-rallies-rsi-potential-buffetts-leaked-will",
+      "pubDate": "2026-12-19T00:45:00.000Z",
+      "duration": "01:17:42",
+      "summary": "(0:00) Bestie intros! (0:20) Lutnick's Senate hearing, the \"guilty until innocent\" problem (23:22) China relationship, Nvidia rallies, RSI/AI escape velocity, hardware/software reaction (40:35) Mamdan",
+      "art": "https://static.libsyn.com/p/assets/d/0/8/1/d081a02b79299dcfe55e3c100dce7605/1_Pod_E301.png"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -968,17 +990,6 @@
       "art": "https://static.libsyn.com/p/assets/b/f/d/5/bfd52159943d37415f2e77a3093c12a1/WhatsApp_Image_2026-11-15_at_00.31.15.jpeg"
     },
     {
-      "showId": "20vc",
-      "showName": "20VC",
-      "category": "vc",
-      "title": "20VC: Taking on NVIDIA: Fractile CEO on the Future of Chips | What Everyone Gets Wrong About Capex Spending | The Winners and Losers in Neo Clouds with Walter Goodwin",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-taking-on-nvidia-fractile-ceo-on-the-future-of-chips-what-everyone-gets-wrong-about-capex-spending-the-winners-and-losers-in-neo-clouds-with-walter-goodwin",
-      "pubDate": "2026-11-14T07:07:00.000Z",
-      "duration": "01:15:33",
-      "summary": "Walter Goodwin is the founder and CEO of Fractile, the British chipmaker taking on Nvidia in the race to make AI models answer faster. Fractile has raised $940M , including a $720M Series C that value",
-      "art": "https://static.libsyn.com/p/assets/b/9/f/1/b9f1a2aebe9370a15f2e77a3093c12a1/WhatsApp_Image_2026-11-13_at_12.16.37.jpeg"
-    },
-    {
       "showId": "allin",
       "showName": "All-In",
       "category": "tech",
@@ -1252,17 +1263,6 @@
       "duration": "13820",
       "summary": "Seinfeld, which ended three decades ago, has been watched by 72 million Americans so far THIS YEAR. Behind that incredible stat is an equally incredible business story: obsessive creators, perfect mar",
       "art": "https://img.transistorcdn.com/UeflZq2BnWJL1OgSrOEoiAs2XTQAn_T8KemShoFGQ3Y/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8zYTMw/MDFhMjlmMmNhZTNl/ZDMxNWVhNzJlNzZh/NjRiNC5qcGc.jpg"
-    },
-    {
-      "showId": "allin",
-      "showName": "All-In",
-      "category": "tech",
-      "title": "CoreWeave Crash, AI Trade Cracks, Anthropic IPO Red Flags, Bill Gates Doomer",
-      "link": "https://allinchamathjason.libsyn.com/coreweave-crash-ai-trade-cracks-anthropic-ipo-red-flags-bill-gates-doomer",
-      "pubDate": "2026-10-17T01:51:00.000Z",
-      "duration": "01:34:06",
-      "summary": "(0:00) Ben Horowitz fills in for Friedberg! (2:18) CoreWeave's debt selloff: did the AI bubble just pop? (31:14) AI's deflationary impact: decompiled software (45:44) Anthropic's investor day gets mix",
-      "art": "https://static.libsyn.com/p/assets/c/b/d/8/cbd880726b042b345f2e77a3093c12a1/1_Pod_E293.png"
     },
     {
       "showId": "etw",
