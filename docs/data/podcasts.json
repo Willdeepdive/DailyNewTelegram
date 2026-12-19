@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-19T18:10:22.926Z",
-    "totalEpisodes": 135,
+    "updatedAt": "2026-12-19T22:39:42.050Z",
+    "totalEpisodes": 150,
     "health": [
       {
         "id": "20vc",
@@ -18,8 +18,8 @@
       {
         "id": "jre",
         "name": "Joe Rogan Experience",
-        "ok": false,
-        "error": "所有源均失败"
+        "ok": true,
+        "count": 15
       },
       {
         "id": "indicator",
@@ -96,7 +96,7 @@
       "id": "jre",
       "name": "Joe Rogan Experience",
       "category": "general",
-      "art": null,
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "link": "https://feeds.megaphone.fm/GLT1412515089"
     },
     {
@@ -165,6 +165,17 @@
   ],
   "episodes": [
     {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Mike Schur on the economics of TV comedy",
+      "link": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/b8c6b898-da60-4407-a532-db183f1d1751/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&amp;awEpisodeId=b8c6b898-da60-4407-a532-db183f1d1751&amp;feed=IFy3imsg&amp;t=podcast&amp;e=nx-s1-6078544&amp;p=510325&amp;d=2600&amp;size=41627106",
+      "pubDate": "2026-12-19T20:00:00.000Z",
+      "duration": "2600",
+      "summary": "In this extended interview, Mike Schur — co-creator of Parks and Recreation and Brooklyn-Nine-Nine — calls half-hour comedies \"a casualty of our streaming era.\" He argues an industry shift to \"minutes",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F5d%2F6c%2F628bda544ddf980c0410ff059e2c%2F67363c67-7dc1-4fa3-bfec-3ead45e56afa.png"
+    },
+    {
       "showId": "20vc",
       "showName": "20VC",
       "category": "vc",
@@ -187,6 +198,17 @@
       "art": "https://static.libsyn.com/p/assets/d/0/8/1/d081a02b79299dcfe55e3c100dce7605/1_Pod_E301.png"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2599 - Lucy Biggers",
+      "link": "https://traffic.megaphone.fm/GLT8696999775.mp3",
+      "pubDate": "2026-12-18T18:00:00.000Z",
+      "duration": "10132",
+      "summary": "Lucy Biggers is a former climate activist who is now a writer at \"The Free Press.\" Look for her book \"Chill: The Encouraging Truth About Climate Change,\" in Fall 2027. www.youtube.com/@lucy.biggerswww",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/e6e1350e-faa6-11f1-a831-bfbcf18fe36b/image/bb91aa6a254de73ccc1c4168b9a33ecd.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -196,6 +218,17 @@
       "duration": "523",
       "summary": "On Indicators of the week we recap our favorite numbers from the news! Today, we discuss Trump Media’s merger with a nuclear fusion company, a troubling holiday spending trend and a blockbuster Christ",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2Fea%2F4426cb7543c5b6c8dafd530e3065%2Fdad30e6c-124e-4ff3-94ee-3846a09f460e.jpg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2598 - Dave Smith",
+      "link": "https://traffic.megaphone.fm/GLT7935167962.mp3",
+      "pubDate": "2026-12-17T18:00:00.000Z",
+      "duration": "9623",
+      "summary": "Dave Smith is a comedian, political commentator, and host of the \"Part of the Problem\" podcast. He is currently on tour.www.youtube.com/@PartOfTheProblemwww.partoftheproblem.comwww.comicdavesmith.com ",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/f8324736-f9ba-11f1-906c-774e437b400e/image/a36c41b94576277bcd892c24ce52927d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -242,6 +275,17 @@
       "art": "https://static.libsyn.com/p/assets/c/6/f/f/c6fffd5328dd944b27a2322813b393ee/WhatsApp_Image_2026-12-16_at_15.55.21.jpeg"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2597 - Timothy Alberino",
+      "link": "https://traffic.megaphone.fm/GLT3401464324.mp3",
+      "pubDate": "2026-12-16T18:00:00.000Z",
+      "duration": "10396",
+      "summary": "Timothy Alberino is an author, lecturer, and explorer. \"The Book of Giants, the Book of Jubilees, and the Genesis Apocryphon,\" a new book featuring an introduction and commentary by Alberino, is avail",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "allin",
       "showName": "All-In",
       "category": "tech",
@@ -273,6 +317,17 @@
       "duration": "565",
       "summary": "It’s been a tumultuous month for Nvidia. In an embarrassing public hearing, Jensen Huang said the company would hire a Chief Compliance Officer. Today, we explain what a CCO does and if they could eve",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7c%2Fd1%2F9764d6974d70aa8db4e35bc205e9%2Ff4d54c6c-e5d0-4a5f-894a-ddc406554b4a.jpg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2596 - William Shatner",
+      "link": "https://traffic.megaphone.fm/GLT7379383758.mp3",
+      "pubDate": "2026-12-15T18:00:00.000Z",
+      "duration": "12310",
+      "summary": "William Shatner is an Emmy and Golden Globe Award-winning actor, author, and musician best known for his role as Captain James T. Kirk on \"Star Trek,\" as well as for his leading roles on \"T.J. Hooker\"",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d094be70-f820-11f1-a55b-830b27c3ed42/image/acde6c8878927c5ae4a596d588635174.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -341,6 +396,17 @@
       "art": "https://static.libsyn.com/p/assets/a/3/8/9/a38939aa311e73dc27a2322813b393ee/1_Pod_E300-20261212-q63fpey6rw.png"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "JRE MMA Show #190 with Arman Tsarukyan",
+      "link": "https://traffic.megaphone.fm/GLT9590839885.mp3",
+      "pubDate": "2026-12-11T18:00:00.000Z",
+      "duration": "8163",
+      "summary": "Joe sits down with Arman Tsarukyan, a professional mixed martial artist currently competing in the UFC's lightweight division. www.youtube.com/@ArmanTsarukyanOfficialwww.ufc.com/athlete/arman-tsarukya",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/62b8337a-f4f4-11f1-94ab-ffd1bba9fe2e/image/ac99970bf1b14af3d1f7c56fc664a937.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -363,6 +429,17 @@
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2595 - Jessica Jackson & Josh Dubin",
+      "link": "https://traffic.megaphone.fm/GLT3909965789.mp3",
+      "pubDate": "2026-12-10T18:00:00.000Z",
+      "duration": "9391",
+      "summary": "Jessica Jackson is an American human rights attorney and chief executive officer at REFORM Alliance. She is also the co-founder of Dream Corps JUSTICE, a national bipartisan effort aimed at reducing A",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/1a473d38-f432-11f1-90cc-cba489ba2db9/image/85ecb3f6e00cad9a5c3c0bcf2654a226.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -383,6 +460,17 @@
       "duration": "01:21:50",
       "summary": "AGENDA: 04:10 Jensen Huang Grilled by the Senate: What Happens Next? 17:30 OpenAI's Revenue Under Scrutiny as Spending Hits $45 Billion 24:20 Meta's Muse Takes Aim at ChatGPT 27:00 Bitcoin Falls on AI",
       "art": "https://static.libsyn.com/p/assets/0/f/9/3/0f934975f133120427a2322813b393ee/WhatsApp_Image_2026-12-09_at_17.22.43-20261209-8bbo5zrbtq.jpeg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2594 - Luke Reagan",
+      "link": "https://traffic.megaphone.fm/GLT6385747512.mp3",
+      "pubDate": "2026-12-09T18:00:00.000Z",
+      "duration": "10599",
+      "summary": "Luke \"Caverns\" Reagan is an explorer and YouTuber whose content focuses on lost worlds, archaeology, anthropology, history, and travel. http://www.youtube.com/@LukeCavernshttps://luke-caverns-shop.fou",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/29bea0b6-f36b-11f1-9995-4347dbbd3fdf/image/727badb4068c352ff8351757f0835f84.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -416,6 +504,17 @@
       "duration": "1107",
       "summary": "The future of AI involves multiple models for different use cases—and Microsoft is focused on supporting that to deliver the best value to its clients, Amy Hood, the company's CFO, says. Speaking to G",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2593 - Dave Stewart",
+      "link": "https://traffic.megaphone.fm/GLT7834883458.mp3",
+      "pubDate": "2026-12-08T18:00:00.000Z",
+      "duration": "10341",
+      "summary": "Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock & Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Aw",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "indicator",
@@ -484,6 +583,17 @@
       "art": "https://static.libsyn.com/p/assets/e/d/2/a/ed2a276afb597bb2a04421dee9605cbd/1_Pod_E299.png"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2592 - Taylor McMahon",
+      "link": "https://traffic.megaphone.fm/GLT9754217744.mp3",
+      "pubDate": "2026-12-04T18:00:00.000Z",
+      "duration": "10548",
+      "summary": "Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.www.youtube.com/@tayjmcm www.tayjmcm.com Perplexity: Download the app or ask Perplexity any",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -515,6 +625,17 @@
       "duration": "01:08:10",
       "summary": "Most of us already know that the way we treat animals in industrial agriculture is wrong. In polls, Americans overwhelmingly find many standard factory farming practices unacceptable. But the system c",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2591 - Derek, More Plates More Dates",
+      "link": "https://traffic.megaphone.fm/GLT6030254032.mp3",
+      "pubDate": "2026-12-03T18:00:00.000Z",
+      "duration": "9350",
+      "summary": "Derek is the fitness educator, entrepreneur, and preventive health advocate behind the \"More Plates More Dates\" YouTube channel, podcast, and companion website. He is also a co-founder of Marek Health",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "20vc",
@@ -550,6 +671,17 @@
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4297x4297+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2F31%2F3fa90aca492e85a9ad6cd977d041%2F6de5d2d2-0d3e-4b73-8761-7ad81992c9a1.jpg"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2590 - Helen Andrews",
+      "link": "https://traffic.megaphone.fm/GLT2801915453.mp3",
+      "pubDate": "2026-12-02T18:00:00.000Z",
+      "duration": "9598",
+      "summary": "Helen Andrews is a writer and political commentator. She is a former senior editor at \"The American Conservative\" and former managing editor of the \"Washington Examiner.\" She is the author of \"Boomers",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/4ffc02ac-ede2-11f1-a0c8-17ecffe13d64/image/f6784279c0b89b023d3f9f2eb9c72c9d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -570,6 +702,17 @@
       "duration": "3:48:01",
       "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI cou",
       "art": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2589 - Bobby Lee",
+      "link": "https://traffic.megaphone.fm/GLT5209042220.mp3",
+      "pubDate": "2026-12-01T18:00:00.000Z",
+      "duration": "6807",
+      "summary": "Bobby Lee is a comedian and actor who hosts \"Bad Friends\" with Andrew Santino and \"TigerBelly\" with Khalyla Kuhn. His new special, \"Finally,\" is streaming on Hulu.www.hulu.com/movie/bobby-lee-finally ",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/603b6366-ed0f-11f1-9e67-e7751a0c5a42/image/3ee4ece1ded301472c4aa29876b2c769.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -594,17 +737,6 @@
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2Ff9%2Fa5eb37aa4ddb874290cd8a9d97b8%2Fc89b1e11-7147-4865-9174-182fb8a0e8cf.png"
     },
     {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "The Killing of an Invasive Deer",
-      "link": "https://www.npr.org/2026/11/30/nx-s1-6054930/the-killing-of-an-invasive-deer",
-      "pubDate": "2026-11-30T08:00:00.000Z",
-      "duration": "513",
-      "summary": "What happens when an ecological problem becomes big business? On today’s episode: Inside Maui’s booming venison biz, where invasive deer are becoming a hot commodity. Fact checking by Sierra Juarez . ",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F77%2Fb8d53d29432b90c510ef25b03f71%2F96f897e8-a6b6-4491-8bb9-a19144675075.png"
-    },
-    {
       "showId": "20vc",
       "showName": "20VC",
       "category": "vc",
@@ -627,6 +759,28 @@
       "art": "https://static.libsyn.com/p/assets/5/8/b/b/58bb128641335017a04421dee9605cbd/WhatsApp_Image_2026-11-27_at_12.10.01.jpeg"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2588 - Deric Poston & Ehsan Ahmad",
+      "link": "https://traffic.megaphone.fm/GLT5769762647.mp3",
+      "pubDate": "2026-11-27T18:00:00.000Z",
+      "duration": "10739",
+      "summary": "Deric Poston and Ehsan Ahmad are stand-up comedians and hosts of \"The Solid Show with Deric and Ehsan.\"www.youtube.com/@TheSolidShow1www.patreon.com/cw/TheSolidShowwww.youtube.com/@ehsanjahmadwww.ehsa",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/9e6fd7d6-e9f7-11f1-a7d8-8f63ca85b2be/image/e900079264ea970b6cb687a43b46d11c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2587 - Anthony Kim",
+      "link": "https://traffic.megaphone.fm/GLT9030692803.mp3",
+      "pubDate": "2026-11-26T18:00:00.000Z",
+      "duration": "8193",
+      "summary": "Anthony Kim is a professional golfer competing in LIV Golf. A three-time PGA Tour winner and member of the 2008 U.S. Ryder Cup team, he returned to professional golf in 2024 following a 12-year absenc",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/cd9cc458-e92d-11f1-85de-7723364e53f0/image/773e84fe8b593efad8ceb25164090619.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "etw",
       "showName": "声东击西",
       "category": "zh",
@@ -647,6 +801,17 @@
       "duration": "01:09:54",
       "summary": "AGENDA: 04:00 Jensen's $1 Trillion Comeback: Nvidia's King Returns 13:00 Anthropic Goes Public: Inside the Biggest IPO Ever 21:00 AI Cyberattacks Threaten SaaS and Vibe Coding 29:00 Cognition Eyes $75",
       "art": "https://static.libsyn.com/p/assets/c/8/a/5/c8a56cf003798980a04421dee9605cbd/WhatsApp_Image_2026-11-25_at_13.48.33.jpeg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2586 - Jocko Willink",
+      "link": "https://traffic.megaphone.fm/GLT3001876879.mp3",
+      "pubDate": "2026-11-25T18:00:00.000Z",
+      "duration": "9414",
+      "summary": "Jocko Willink is a retired U.S. Navy SEAL, author, podcaster, and leadership instructor. He hosts the \"Jocko Podcast\" and authored several books, including \"Way of the Warrior Kid,\" which has been ada",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d65cc440-e7f6-11f1-92c7-07f9881e21ab/image/c71a3adb1fb611dc0ae79d3ffaf6eb0c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
