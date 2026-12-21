@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-20T22:57:58.041Z",
+    "updatedAt": "2026-12-21T17:03:23.469Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,39 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "talksat",
+      "showName": "Talks at GS",
+      "category": "finance",
+      "title": "World Cup Star Sir Geoff Hurst and Grassroot Soccer's Rachel Riley MBE: The Power of Sport",
+      "link": "https://traffic.megaphone.fm/GLD4512933561.mp3",
+      "pubDate": "2026-12-21T16:59:00.000Z",
+      "duration": "830",
+      "summary": "Grassroot Soccer has reached more than 25 million adolescents in over 60 countries, and leverages the power of soccer to equip young people with the life-saving information, services, and mentorship t",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Financial prepping in the era of tech outages",
+      "link": "https://www.npr.org/2026/12/21/nx-s1-6085623/financial-prepping-in-the-era-of-tech-outages",
+      "pubDate": "2026-12-21T08:00:00.000Z",
+      "duration": "593",
+      "summary": "These tech outages got you spooked? You’re not alone! So today on the show, we are doing some digital prepping, hearing from a listener, a mayor, and a past FBI deputy assistant director of cyber. The",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2F56%2Fa9f3c78d4dabaebc062e28ede8c6%2F898f5abf-5f42-4f85-91c4-75a856649d83.jpg"
+    },
+    {
+      "showId": "etw",
+      "showName": "声东击西",
+      "category": "zh",
+      "title": "#414 梁杰财案背后，少年司法的两难与美国社会的困局",
+      "link": "https://etw.fm/2235",
+      "pubDate": "2026-12-21T04:00:00.000Z",
+      "duration": "1:17:04",
+      "summary": "12 月 18 日，哀悼者涌入纽约布鲁克林，参加一位素未谋面的华人厨师——梁杰财——的葬礼。他在几周前于下班回家的途中遭到三名未成年人的袭击，最终不治身亡。而他原本已经买好了回国的机票，准备与年迈的母亲和 11 岁的儿子团聚。 哀悼者为梁杰财悲伤，也为说共同面对的治安问题感到愤怒。人们密切关注导致梁杰财死亡的三名施暴者会面临什么样的司法处理和审判，这三名施暴者分别是 17 岁、15 岁和 12 岁",
+      "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
+    },
     {
       "showId": "lexfridman",
       "showName": "Lex Fridman Podcast",
@@ -735,17 +768,6 @@
       "duration": "01:06:30",
       "summary": "Kazuo Ishiguro is one of our great living novelists, a winner of a Nobel Prize in Literature and someone I’ve been hoping to have on the show for years. His novels — including “ Never Let Me Go ,” “ T",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Data center backlash, GTA VI, and an econ teacher from Jersey",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6059392/data-center-backlash-gta-vi-and-an-econ-teacher-from-jersey",
-      "pubDate": "2026-12-01T08:00:00.000Z",
-      "duration": "599",
-      "summary": "It’s time for another Indicator Quiz! On today’s quiz, we’re testing an econ teacher who moonlights as a DJ. Interested in being a contestant on our next Indicator Quiz? Email us your name and phone n",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2Ff9%2Fa5eb37aa4ddb874290cd8a9d97b8%2Fc89b1e11-7147-4865-9174-182fb8a0e8cf.png"
     },
     {
       "showId": "20vc",
@@ -1331,17 +1353,6 @@
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
-      "showId": "talksat",
-      "showName": "Talks at GS",
-      "category": "finance",
-      "title": "Ryan Serhant on the Art of Selling Luxury Real Estate",
-      "link": "https://traffic.megaphone.fm/GLD1928625607.mp3",
-      "pubDate": "2026-09-21T17:14:00.000Z",
-      "duration": "1167",
-      "summary": "The luxury real estate brokerage SERHANT. generates over $1 billion in transactions every month. On Talks at GS, Ryan Serhant, founder and CEO of SERHANT., joins Tucker York, chair of Goldman Sachs gl",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
       "showId": "etw",
       "showName": "声东击西",
       "category": "zh",
@@ -1427,17 +1438,6 @@
       "pubDate": "2026-08-20T11:15:00.000Z",
       "duration": "1:16:46",
       "summary": "1956 年夏天，一群年轻研究者聚在美国东北部的达特茅斯学院，他们原本想用几周时间，解决「如何创造一台思考机器」的问题，但聚会很快丢掉了日程表：有人只来几天，教室里最多的时候只有八个人，最后也没有形成明确共识。这样一场看似松散、甚至没有明确成果的聚会，为什么后来被公认为为「人工智能」（ Artificial Intelligence ）的起点？ 在持续约八周的讨论中，符号主义、神经网络与概率推理等",
-      "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
-    },
-    {
-      "showId": "etw",
-      "showName": "声东击西",
-      "category": "zh",
-      "title": "#400 社交媒体的「大烟草时刻」：谁该为青少年的成瘾负责？",
-      "link": "https://etw.fm/2220",
-      "pubDate": "2026-08-13T08:15:00.000Z",
-      "duration": "1:00:36",
-      "summary": "去年12月，澳大利亚实施全球首个针对16岁以下未成年人的社交媒体禁令，此后不久，法国、英国、西班牙等更多国家便相继跟进。但反对者的声音也随之而来。他们认为禁令本身难以执行、年龄划分过于一刀切，更关键的是，科学尚未证明社交媒体与青少年心理问题之间存在明确的因果关系。然而，这些反对的理由真的成立吗？ 今年3月，社交媒体迎来「大烟草时刻」。被视为风向标的 K.G.M. v. Meta et al. 一案",
       "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
     },
     {
