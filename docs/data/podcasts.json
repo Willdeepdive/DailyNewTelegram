@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-22T15:14:12.762Z",
+    "updatedAt": "2026-12-22T20:17:16.447Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -118,7 +118,7 @@
       "name": "Talks at GS",
       "category": "finance",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
-      "link": "http://www.goldmansachs.com/our-thinking/talks-at-gs/index.html"
+      "link": "https://www.goldmansachs.com/insights/talks-at-gs"
     },
     {
       "id": "bg2pod",
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2600 - Matt McCusker",
+      "link": "https://traffic.megaphone.fm/GLT7726486199.mp3",
+      "pubDate": "2026-12-22T18:00:00.000Z",
+      "duration": "10383",
+      "summary": "Matt McCusker is a comedian, writer, actor, and co-host of “Matt and Shane’s Secret Podcast” with Shane Gillis. He is currently touring.www.netflix.com/title/82014936www.youtube.com/@MSsecretpodwww.yo",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/67424ec4-fdb1-11f1-a69b-7f8895deb00e/image/fc600af9503baa93962c9a16a13dbc41.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "ezraklein",
       "showName": "The Ezra Klein Show",
@@ -856,17 +867,6 @@
       "duration": "01:09:54",
       "summary": "AGENDA: 04:00 Jensen's $1 Trillion Comeback: Nvidia's King Returns 13:00 Anthropic Goes Public: Inside the Biggest IPO Ever 21:00 AI Cyberattacks Threaten SaaS and Vibe Coding 29:00 Cognition Eyes $75",
       "art": "https://static.libsyn.com/p/assets/c/8/a/5/c8a56cf003798980a04421dee9605cbd/WhatsApp_Image_2026-11-25_at_13.48.33.jpeg"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2586 - Jocko Willink",
-      "link": "https://traffic.megaphone.fm/GLT3001876879.mp3",
-      "pubDate": "2026-11-25T18:00:00.000Z",
-      "duration": "9414",
-      "summary": "Jocko Willink is a retired U.S. Navy SEAL, author, podcaster, and leadership instructor. He hosts the \"Jocko Podcast\" and authored several books, including \"Way of the Warrior Kid,\" which has been ada",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/d65cc440-e7f6-11f1-92c7-07f9881e21ab/image/c71a3adb1fb611dc0ae79d3ffaf6eb0c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
