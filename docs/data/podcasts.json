@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-23T00:03:47.584Z",
+    "updatedAt": "2026-12-23T15:03:27.889Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year",
+      "pubDate": "2026-12-23T08:00:00.000Z",
+      "duration": "491",
+      "summary": "Help us pick the economic story that defined 2026! Was it sky high oil prices? An increasingly AI-centered stock market? Or the 10-Year Treasury yield? Let us know who made the best argument. Send an ",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F94%2Fe985642144a6ab26575d18a87f2c%2F3dfc615f-f9fc-437a-90d3-1df49421ffb5.jpg"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -746,17 +757,6 @@
       "duration": "1:09:15",
       "summary": "过去十多年，中国城市经历了一场怎样的变化？本期节目是声东击西「十周年」特别系列的第八期。在这个系列中，我们通过访谈那些亲历结构性变化并拥有独特观察的嘉宾，去听听过去这十年中，他们看见了什么，洞察到了什么，如何理解今天，又如何辨认出那些塑造未来的力量。 2013 年，武汉同时有五座万达在建，一座商场从拿地到开业只要十八个月。十年之后，大规模建设的时代已经过去，新建的商业体和写字楼，只有当年的一半，最",
       "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/episodes/4/4b4237a9-3ed6-49b1-b00b-54bc6cd2176c/cover.jpg?v=1"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Canada wants the old America back",
-      "link": "https://www.npr.org/2026/12/03/nx-s1-6058254/canada-wants-the-old-america-back",
-      "pubDate": "2026-12-03T08:00:01.000Z",
-      "duration": "590",
-      "summary": "The U.S. and Canada’s economies used to be locked arm-in-arm. Now, the relationship is on the rocks. Is America the “unreliable boyfriend” to Canada’s “girl next door?” Chrystia Freeland thinks so. Bu",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4297x4297+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2F31%2F3fa90aca492e85a9ad6cd977d041%2F6de5d2d2-0d3e-4b73-8761-7ad81992c9a1.jpg"
     },
     {
       "showId": "jre",
