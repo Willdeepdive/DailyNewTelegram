@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-24T15:00:17.445Z",
+    "updatedAt": "2026-12-24T19:52:05.248Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2601 - Brian Redban",
+      "link": "https://traffic.megaphone.fm/GLT8727673595.mp3",
+      "pubDate": "2026-12-24T18:00:00.000Z",
+      "duration": "9793",
+      "summary": "Brian Redban is a comedian, producer, co-host of the podcast and live-streaming YouTube show “Kill Tony,” founder of the Deathsquad podcast network, and co-owner of the Sunset Strip Comedy Club in Aus",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/bf079cc0-ff3e-11f1-a811-0f3b61a92ee0/image/17758d2050c577f138fdba6e351de58c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -856,17 +867,6 @@
       "duration": "01:00:34",
       "summary": "David Paffenholz is the Co-Founder and CEO of Juicebox, one of Silicon Valley's fastest-growing AI startups. To date, Juicebox has raised $116M in funding, most recently an $80M Series B at an $850M v",
       "art": "https://static.libsyn.com/p/assets/5/8/b/b/58bb128641335017a04421dee9605cbd/WhatsApp_Image_2026-11-27_at_12.10.01.jpeg"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2588 - Deric Poston & Ehsan Ahmad",
-      "link": "https://traffic.megaphone.fm/GLT5769762647.mp3",
-      "pubDate": "2026-11-27T18:00:00.000Z",
-      "duration": "10739",
-      "summary": "Deric Poston and Ehsan Ahmad are stand-up comedians and hosts of \"The Solid Show with Deric and Ehsan.\"www.youtube.com/@TheSolidShow1www.patreon.com/cw/TheSolidShowwww.youtube.com/@ehsanjahmadwww.ehsa",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/9e6fd7d6-e9f7-11f1-a7d8-8f63ca85b2be/image/e900079264ea970b6cb687a43b46d11c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "etw",
