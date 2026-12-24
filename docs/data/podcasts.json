@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-23T23:54:29.502Z",
+    "updatedAt": "2026-12-24T15:00:17.445Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,39 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Consumers are mad as hell and aren't going to take it anymore (Encore)",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6081630/consumers-are-mad-as-hell-and-arent-going-to-take-it-anymore-encore",
+      "pubDate": "2026-12-24T08:00:00.000Z",
+      "duration": "584",
+      "summary": "Rage. That’s what consumers are feeling right now. Just think about the modern consumer experience: hidden fees, ballooning customer support wait times (perpetually experiencing higher call volumes th",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2d%2Fca%2F2a6f78e940a28db4c0a55aaffddb%2Ff6596c2a-9bc9-4a33-98da-ea61c68222cd.jpg"
+    },
+    {
+      "showId": "etw",
+      "showName": "声东击西",
+      "category": "zh",
+      "title": "#415 请收下这枚记录 2026 年的声音时光胶囊",
+      "link": "https://etw.fm/2236",
+      "pubDate": "2026-12-24T08:00:00.000Z",
+      "duration": "30:55",
+      "summary": "“旧秩序不会回来了。” 这是加拿大总理马克·卡尼 2026 年年初在达沃斯世界经济论坛演讲中的一句话。他当时谈论的是一个这个正在发生深刻变化的世界，以及那些曾经支撑国际秩序、如今却正逐渐失去效力的规则。 而这一年，我们似乎在不断见证这句话成为现实。 AI 开始挑战人类积累了数百年的知识；战争让远方的危机影响眼前的生活；熟悉的行业和生活方式，也在经历意想不到的变化。我们似乎正在习惯一些曾经难以想象的",
+      "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
+    },
+    {
+      "showId": "allin",
+      "showName": "All-In",
+      "category": "tech",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "link": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
+      "pubDate": "2026-12-24T04:08:00.000Z",
+      "duration": "53:47",
+      "summary": "(0:00) Hugging Face CEO, Clément Delangue joins Jason! (1:16) Open Source vs. Frontier Models (8:20) Inside the OpenAI Hugging Face Hack & Guardrails That Backfire (21:15) NVIDIA's Hugging Face Deal &",
+      "art": "https://static.libsyn.com/p/assets/d/f/3/8/df38d220f64142ce27a2322813b393ee/clem.jpg"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -702,17 +735,6 @@
       "duration": "10548",
       "summary": "Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.www.youtube.com/@tayjmcm www.tayjmcm.com Perplexity: Download the app or ask Perplexity any",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Is America’s creative class shrinking?",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6064856/is-americas-creative-class-shrinking",
-      "pubDate": "2026-12-04T15:48:34.000Z",
-      "duration": "537",
-      "summary": "Is the creative class in the U.S. shrinking? It’s not easy to find out. Today on the show: the art and science of measuring how cultural workers are faring amid disruptions like generative AI. Fact ch",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2Fb6%2Ffc254697474c835bcf35be8ec081%2F30da5c47-57ab-4357-ac4e-6de2460142f0.png"
     },
     {
       "showId": "talksat",
@@ -1276,17 +1298,6 @@
       "art": "https://static.libsyn.com/p/assets/3/9/0/4/3904e785e65853035f2e77a3093c12a1/All-In_Audio_Thumbnails_1.jpg"
     },
     {
-      "showId": "allin",
-      "showName": "All-In",
-      "category": "tech",
-      "title": "Dylan Field: Is AI Replacing Designers?, Design is the New Code & Democratizing Creativity",
-      "link": "https://allinchamathjason.libsyn.com/dylan-field-is-ai-replacing-designers-design-is-the-new-code-democratizing-creativity",
-      "pubDate": "2026-10-19T20:43:00.000Z",
-      "duration": "40:33",
-      "summary": "(0:00) Dylan Field joins the show: Figma's origin story and mission (3:16) Adobe's $20B deal blocked: inside the antitrust fight (12:29) Is AI killing SaaS? Frontier Companies vs. Figma, the \"SaaS apo",
-      "art": "https://static.libsyn.com/p/assets/1/d/9/5/1d95ecdfc80cd5e8a04421dee9605cbd/signal-2026-10-19-17-08-19-380.jpg"
-    },
-    {
       "showId": "acquired",
       "showName": "Acquired",
       "category": "tech",
@@ -1428,17 +1439,6 @@
       "duration": "5:21:57",
       "summary": "DHH is the creator of Ruby on Rails, Omarchy Linux, CTO of 37signals, and a racecar driver. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep501-sc See below for tim",
       "art": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg"
-    },
-    {
-      "showId": "etw",
-      "showName": "声东击西",
-      "category": "zh",
-      "title": "#401 边域、「慢聚漫奏」：我们还能迎来另外一个达特茅斯的夏天吗？",
-      "link": "https://etw.fm/2221",
-      "pubDate": "2026-08-20T11:15:00.000Z",
-      "duration": "1:16:46",
-      "summary": "1956 年夏天，一群年轻研究者聚在美国东北部的达特茅斯学院，他们原本想用几周时间，解决「如何创造一台思考机器」的问题，但聚会很快丢掉了日程表：有人只来几天，教室里最多的时候只有八个人，最后也没有形成明确共识。这样一场看似松散、甚至没有明确成果的聚会，为什么后来被公认为为「人工智能」（ Artificial Intelligence ）的起点？ 在持续约八周的讨论中，符号主义、神经网络与概率推理等",
-      "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
     },
     {
       "showId": "lexfridman",
