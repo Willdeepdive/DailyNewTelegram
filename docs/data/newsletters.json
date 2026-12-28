@@ -1,15 +1,6 @@
 {
-  "generatedAt": "2026-12-27T14:44:09.736Z",
+  "generatedAt": "2026-12-28T18:02:29.202Z",
   "items": [
-    {
-      "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
-      "link": "https://newslink.reuters.com/click/49001430.59959/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMjAyNiZ1dG1fY29udGVudD0xMjIwMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B1b6481e2",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-12-20T16:00:46.000Z",
-      "summary": "96 Alphabet , Google's parent company, reported paying just $362 million in income tax across the European Union outside Ireland in 2025, despite generating around $100 billion ​in European sales. --> Technology Roundup Technology Roundup Alphabet pays $362 million in EU tax outside Ireland despite ",
-      "llmComment": null
-    },
     {
       "title": "European defense firms step up security",
       "link": "https://newslink.reuters.com/click/49006049.390993/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktQnJpZWZpbmcmdXRtX3Rlcm09MTIyMTI2JnV0bV9jb250ZW50PTEyMjEyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158Bbcc98fcd",
@@ -188,6 +179,33 @@
       "source": "newsletter:Reuters Technology Roundup",
       "pubDate": "2026-12-26T16:01:17.000Z",
       "summary": "96 His comments drew a warning of countermeasures from Beijing and &zwnj;raised the prospect of renewed trade tensions between the world's two biggest economies. --> Technology Roundup Technology Roundup Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation What ha",
+      "llmComment": null
+    },
+    {
+      "title": "Coinbase says hackers exploited bug to steal corporate cash",
+      "link": "https://newslink.reuters.com/click/49097949.54891/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMjcyNiZ1dG1fY29udGVudD0xMjI3MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Be2bd31b6",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2026-12-27T16:00:54.000Z",
+      "summary": "96 Coinbase said on Friday that a bug ​in its platform was exploited &zwnj;as hackers took \"a small amount\" of the company's corporate cash, amid a wave of cyberattacks ​targeting businesses from banks to ​grocers around the world. --> Technology Roundup Technology Roundup Coinbase says hackers expl",
+      "llmComment": null
+    },
+    {
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "link": "https://newslink.reuters.com/click/49103020.59093/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMjI4MjYmdXRtX2NvbnRlbnQ9MTIyODI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Bc8842b59",
+      "author": "Reuters Business",
+      "source": "newsletter:Reuters Business",
+      "pubDate": "2026-12-28T13:00:23.000Z",
+      "summary": "96 President Donald Trump said he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, ​and warned that it would harm relations with Beijing. --> Reuters Business Reuters Busine",
+      "llmComment": null
+    },
+    {
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "link": "https://newslink.reuters.com/click/49105337.60692/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMjgyNiZ1dG1fY29udGVudD0xMjI4MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B71ccf13b",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2026-12-28T16:00:30.000Z",
+      "summary": "96 President Donald Trump said he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, ​and warned that it would harm relations with Beijing. --> Technology Roundup Technology R",
       "llmComment": null
     }
   ]
