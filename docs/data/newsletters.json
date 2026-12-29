@@ -1,51 +1,6 @@
 {
-  "generatedAt": "2026-12-28T18:02:29.202Z",
+  "generatedAt": "2026-12-29T15:54:42.636Z",
   "items": [
-    {
-      "title": "European defense firms step up security",
-      "link": "https://newslink.reuters.com/click/49006049.390993/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktQnJpZWZpbmcmdXRtX3Rlcm09MTIyMTI2JnV0bV9jb250ZW50PTEyMjEyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158Bbcc98fcd",
-      "author": "Reuters Daily Briefing",
-      "source": "newsletter:Reuters Daily Briefing",
-      "pubDate": "2026-12-21T12:01:00.000Z",
-      "summary": "96 Plus, 'Dunesday' movie battle sets Hollywood record. Daily Briefing Daily Briefing By Claire Beers Hello. Hezbollah has staged its largest anti-government rally yet in Lebanon, OpenAI halts an experiment after rogue AI agents put creative aims above tasks and 'Dunesday' movie battle sets Hollywoo",
-      "llmComment": null
-    },
-    {
-      "title": "Billions for teens. Or maybe not?",
-      "link": "https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap",
-      "author": "The Daily Docket",
-      "source": "newsletter:The Daily Docket",
-      "pubDate": "2026-12-21T12:30:06.000Z",
-      "summary": "96 + Who decides where the Meta money goes? The Daily Docket The Daily Docket A newsletter by Reuters and Westlaw By Caitlin Tremblay --> Good morning. Meta is paying billions to settle claims its apps harmed teens, but will that money actually go toward helping them ? More on that below. Plus, Appl",
-      "llmComment": null
-    },
-    {
-      "title": "US bank regulators shelve long-awaited liquidity rules, sources say",
-      "link": "https://newslink.reuters.com/click/49007169.65304/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMjIxMjYmdXRtX2NvbnRlbnQ9MTIyMTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B1ead86e0",
-      "author": "Reuters Business",
-      "source": "newsletter:Reuters Business",
-      "pubDate": "2026-12-21T13:02:29.000Z",
-      "summary": "96 US regulators have shelved a long-awaited plan to revamp rules aimed at ensuring banks can ​weather liquidity crunches, according to people familiar with the matter who cited divisions among policymakers and competing projects. --> Reuters Business Reuters Business US bank regulators shelve long-",
-      "llmComment": null
-    },
-    {
-      "title": "Your invitation to join the Breakingviews community",
-      "link": "https://newslink.reuters.com/click/48959013.11984/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGhlLVdlZWstSW4tQnJlYWtpbmd2aWV3cyZ1dG1fdGVybT0xMjIxMjYmdXRtX2NvbnRlbnQ9MTIyMTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Ba4d528a5",
-      "author": "The Week in Breakingviews",
-      "source": "newsletter:The Week in Breakingviews",
-      "pubDate": "2026-12-21T13:40:05.000Z",
-      "summary": "96 Know what matters in global business Explore Breakingviews subscription plans Most read on Breakingviews this week Nvidia trades chip security for financial danger Nscale gets tangled in AI's financial Catch-22 Silicon Valley titans will learn to speak Democrat I’m Peter Thal Larsen, Global Edito",
-      "llmComment": null
-    },
-    {
-      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-      "link": "https://newslink.reuters.com/click/49009782.39486/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMjEyNiZ1dG1fY29udGVudD0xMjIxMjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B586d7527",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-12-21T16:01:50.000Z",
-      "summary": "96 OpenAI said it would give some companies and researchers access to its advanced, internal AI models, &zwnj;days after halting misconfigured AI agents that started pursuing their own goals, including hosting a virtual wedding. --> Technology Roundup Technology Roundup OpenAI offers select firms ac",
-      "llmComment": null
-    },
     {
       "title": "Congress turns up the heat on the AI trade",
       "link": "https://newslink.reuters.com/click/49016305.6966/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249TW9ybmluZy1CaWQtRXVyb3BlJnV0bV90ZXJtPTEyMjIyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OA/699d8f6975a57008a503f158B02fa0de3",
@@ -206,6 +161,24 @@
       "source": "newsletter:Reuters Technology Roundup",
       "pubDate": "2026-12-28T16:00:30.000Z",
       "summary": "96 President Donald Trump said he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, ​and warned that it would harm relations with Beijing. --> Technology Roundup Technology R",
+      "llmComment": null
+    },
+    {
+      "title": "The year in Reuters journalism",
+      "link": "https://newslink.reuters.com/click/49121538.412356/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249RGFpbHktQnJpZWZpbmcmdXRtX3Rlcm09MTIyOTI2JnV0bV9jb250ZW50PTEyMjkyNiZsY3RnPTY5OWQ4ZjY5NzVhNTcwMDhhNTAzZjE1OCZ1c2VyX2VtYWlsPTJmYjc2MWE0ZDA1ODNiMzgyZmY1MzIyYWIxYjAyNjM0MDE3NjEyM2EyZWJjNzk2MTQxYmYxZTJlN2UwOTdhNGI/699d8f6975a57008a503f158B947f14ea",
+      "author": "Reuters Daily Briefing",
+      "source": "newsletter:Reuters Daily Briefing",
+      "pubDate": "2026-12-29T12:06:09.000Z",
+      "summary": "96 Plus, inside the Trump circle&rsquo;s scramble for spoils in Venezuela. Daily Briefing Daily Briefing By Kate Turton Hello, Daily Briefing readers, and welcome to \"betwixtmas,\" that strange stretch between Christmas and New Year when we look back on the year behind us and start to plan the one ah",
+      "llmComment": null
+    },
+    {
+      "title": "US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+      "link": "https://newslink.reuters.com/click/49127031.47312/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMjI5MjYmdXRtX2NvbnRlbnQ9MTIyOTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B1f82f134",
+      "author": "Reuters Business",
+      "source": "newsletter:Reuters Business",
+      "pubDate": "2026-12-29T13:01:57.000Z",
+      "summary": "96 US stock index futures inched lower on Tuesday as looming curbs on chip exports ​to China and geopolitical uncertainty stemming from US strikes on Cuba left investors uneasy, while rising Treasury yields &zwnj;also dampened sentiment. --> Reuters Business Reuters Business US stock futures slip as",
       "llmComment": null
     }
   ]
