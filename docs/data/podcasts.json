@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-29T02:42:23.380Z",
+    "updatedAt": "2026-12-29T15:54:50.482Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,28 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "ezraklein",
+      "showName": "The Ezra Klein Show",
+      "category": "politics",
+      "title": "Best Of: The More You Study Consciousness, the Weirder It Gets",
+      "link": "https://www.nytimes.com/2026/03/31/opinion/eza-klein-podcast-michael-pollan.html",
+      "pubDate": "2026-12-29T10:00:00.000Z",
+      "duration": "01:28:22",
+      "summary": "This conversation, with the science writer Michael Pollan, was one of my favorites from this year, so I wanted to revisit it as we enter a new year. Pollan is known for deep dives like “The Omnivore’s",
+      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+    },
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Why are fewer Americans working the night shift? (Encore)",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6081541/why-are-fewer-americans-working-the-night-shift-encore",
+      "pubDate": "2026-12-29T08:00:00.000Z",
+      "duration": "523",
+      "summary": "The night shift isn’t for everyone, but it often means a boost in pay and a foot in the door. Yet a smaller share of Americans are working the graveyard shift than in decades past. Today on the show, ",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb5%2F8c%2F1956f1a94c41981822fa02a20c22%2Fc7bbe71c-7597-4f09-ac25-5c8ddfe171e4.jpg"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -691,17 +713,6 @@
       "duration": "10341",
       "summary": "Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock & Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Aw",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "Will Anthropic and OpenAI be able to build a moat?",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6068274/will-anthropic-and-openai-be-able-to-build-a-moat",
-      "pubDate": "2026-12-08T08:00:00.000Z",
-      "duration": "543",
-      "summary": "AI companies are racing to become the default option for all your artificial intelligence needs. But the road to a long-term competitive advantage might be harder than you think. Morgan Housel, author",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F41%2F23%2F9a450b1a4d8a9e93f08d47fc4e5a%2F3cd0ffa0-f0ad-431e-bec0-ff4f7b8d896c.jpg"
     },
     {
       "showId": "20vc",
@@ -1263,17 +1274,6 @@
       "duration": "01:43:23",
       "summary": "(0:00) Bestie intros! (0:11) Ken Griffin's AI bubble warning (8:19) Palo Alto Networks CEO Nikesh Arora joins (14:24) AI Cyber panic: PHP exploits and the tumultuous year ahead (44:17) France on the b",
       "art": "https://static.libsyn.com/p/assets/a/a/d/5/aad5ad1303ccae075f2e77a3093c12a1/1_Pod_E294.png"
-    },
-    {
-      "showId": "ezraklein",
-      "showName": "The Ezra Klein Show",
-      "category": "politics",
-      "title": "What Hundreds of Focus Groups With Trump Voters Revealed",
-      "link": "https://www.nytimes.com/2026/10/23/opinion/ezra-klein-podcast-sarah-longwell.html",
-      "pubDate": "2026-10-23T09:00:00.000Z",
-      "duration": "01:08:21",
-      "summary": "Sarah Longwell has probably conducted more focus groups with Trump voters than anyone else in America — hundreds of them, starting in Trump’s first term. So she has a treasure trove of qualitative evi",
-      "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
     },
     {
       "showId": "etw",
