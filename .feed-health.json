@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-30",
+  "lastRun": "2026-12-31",
   "feeds": [
     {
       "name": "Stratechery",
@@ -210,7 +210,7 @@
       "name": "email",
       "url": "sources/newsletters.json",
       "ok": true,
-      "itemCount": 18,
+      "itemCount": 15,
       "consecutiveFails": 0,
       "skipped": false
     }
