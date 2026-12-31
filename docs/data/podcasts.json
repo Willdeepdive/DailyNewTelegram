@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-30T20:37:36.228Z",
-    "totalEpisodes": 135,
+    "updatedAt": "2026-12-31T00:44:58.735Z",
+    "totalEpisodes": 150,
     "health": [
       {
         "id": "20vc",
@@ -18,8 +18,8 @@
       {
         "id": "jre",
         "name": "Joe Rogan Experience",
-        "ok": false,
-        "error": "所有源均失败"
+        "ok": true,
+        "count": 15
       },
       {
         "id": "indicator",
@@ -96,7 +96,7 @@
       "id": "jre",
       "name": "Joe Rogan Experience",
       "category": "general",
-      "art": null,
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress",
       "link": "https://feeds.megaphone.fm/GLT1412515089"
     },
     {
@@ -165,6 +165,17 @@
   ],
   "episodes": [
     {
+      "showId": "etw",
+      "showName": "声东击西",
+      "category": "zh",
+      "title": "#416 在加速的世界里，重新理解稀缺、连接与「纯过日子」丨2026 年度观察",
+      "link": "https://etw.fm/2237",
+      "pubDate": "2026-12-30T22:00:00.000Z",
+      "duration": "1:05:21",
+      "summary": "观察、研究、制作了一整年节目，「声动活泼」编辑部不同节目组的制作人对2026年会有什么洞察，对世界的判断发生了哪些变化，又想将什么样的判断带入到 2027 年？ 本期节目延续了去年年末的传统：「声动活泼」旗下不同节目的制作人聚在一起，盘点过去一年在各自内容现场看到的洞察，也聊聊到底哪些东西值得我们带进 2027 年：从 AI 带来的生产力变革与人的价值焦虑，到消费市场里「纯过日子」的心态、食品工业",
+      "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
+    },
+    {
       "showId": "allin",
       "showName": "All-In",
       "category": "tech",
@@ -176,6 +187,17 @@
       "art": "https://static.libsyn.com/p/assets/5/0/f/9/50f9d3f33b9d2989e55e3c100dce7605/1_Pod_E302.png"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "JRE MMA Show #192 - John Danaher & Gordon Ryan",
+      "link": "https://traffic.megaphone.fm/GLT1891185557.mp3",
+      "pubDate": "2026-12-30T18:00:00.000Z",
+      "duration": "10672",
+      "summary": "Joe sits down with renowned jiu-jitsu practitioners and Kingsway BJJ co-founders and instructors John Danaher and Gordon Ryan.www.bjjfanatics.com/collections/instructional-videos/fighter_john-danaherw",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/13e59eb2-03ff-11f2-af3b-df76ef63a066/image/9ab5ed4579fc5d41889982b8d236a0ff.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -185,6 +207,17 @@
       "duration": "551",
       "summary": "When you're in a grocery store nowadays, chances are your data is being collected. But what if that data meant a grocer could charge you a different price than another shopper? On today's show, the ev",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F66%2Fda%2F38da28b24ea6b042f0b442b851c6%2Ff57cc814-0d90-4312-a55d-5dbc533f00c2.jpg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2602 - Brian Cory Dobbs",
+      "link": "https://traffic.megaphone.fm/GLT8908141753.mp3",
+      "pubDate": "2026-12-29T18:00:00.000Z",
+      "duration": "10553",
+      "summary": "Brian Cory Dobbs is the director of the documentary \"Blue Planet Red,\" which is now available on multiple streaming platforms.www.youtube.com/@briancorydobbswww.blueplanetred.netwww.briandobbs.com Per",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/cb9c837a-0320-11f2-ad3c-075590be1dc5/image/4045e5f589ed07162b3c696aea4a2ad3.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -231,6 +264,17 @@
       "art": "https://static.libsyn.com/p/assets/9/3/3/4/93344aa18d7245ae27a2322813b393ee/WhatsApp_Image_2026-12-21_at_21.34.25.jpeg"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2601 - Brian Redban",
+      "link": "https://traffic.megaphone.fm/GLT8727673595.mp3",
+      "pubDate": "2026-12-24T18:00:00.000Z",
+      "duration": "9793",
+      "summary": "Brian Redban is a comedian, producer, co-host of the podcast and live-streaming YouTube show “Kill Tony,” founder of the Deathsquad podcast network, and co-owner of the Sunset Strip Comedy Club in Aus",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/bf079cc0-ff3e-11f1-a811-0f3b61a92ee0/image/17758d2050c577f138fdba6e351de58c.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -264,6 +308,17 @@
       "art": "https://static.libsyn.com/p/assets/d/f/3/8/df38d220f64142ce27a2322813b393ee/clem.jpg"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "JRE MMA Show #191 - Protect Ya Neck",
+      "link": "https://traffic.megaphone.fm/GLT6683942575.mp3",
+      "pubDate": "2026-12-23T18:00:00.000Z",
+      "duration": "11718",
+      "summary": "Joe is joined by mixed martial artists John Rallo, Matt Serra, and Din Thomas.John Rallo owns Shogun Fights and is the owner and head coach of Ground Control Mixed Martial Arts Academy.www.groundcontr",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/516cc506-fe6b-11f1-b67e-ffb702629817/image/96ce1cf9a26ff45dcb1246a94899120d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -273,6 +328,17 @@
       "duration": "491",
       "summary": "Help us pick the economic story that defined 2026! Was it sky high oil prices? An increasingly AI-centered stock market? Or the 10-Year Treasury yield? Let us know who made the best argument. Send an ",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F94%2Fe985642144a6ab26575d18a87f2c%2F3dfc615f-f9fc-437a-90d3-1df49421ffb5.jpg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2600 - Matt McCusker",
+      "link": "https://traffic.megaphone.fm/GLT7726486199.mp3",
+      "pubDate": "2026-12-22T18:00:00.000Z",
+      "duration": "10383",
+      "summary": "Matt McCusker is a comedian, writer, actor, and co-host of “Matt and Shane’s Secret Podcast” with Shane Gillis. He is currently touring.www.netflix.com/title/82014936www.youtube.com/@MSsecretpodwww.yo",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/67424ec4-fdb1-11f1-a69b-7f8895deb00e/image/fc600af9503baa93962c9a16a13dbc41.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "ezraklein",
@@ -385,6 +451,17 @@
       "art": "https://static.libsyn.com/p/assets/d/0/8/1/d081a02b79299dcfe55e3c100dce7605/1_Pod_E301.png"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2599 - Lucy Biggers",
+      "link": "https://traffic.megaphone.fm/GLT8696999775.mp3",
+      "pubDate": "2026-12-18T18:00:00.000Z",
+      "duration": "10132",
+      "summary": "Lucy Biggers is a former climate activist who is now a writer at \"The Free Press.\" Look for her book \"Chill: The Encouraging Truth About Climate Change,\" in Fall 2027. www.youtube.com/@lucy.biggerswww",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/e6e1350e-faa6-11f1-a831-bfbcf18fe36b/image/bb91aa6a254de73ccc1c4168b9a33ecd.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -394,6 +471,17 @@
       "duration": "523",
       "summary": "On Indicators of the week we recap our favorite numbers from the news! Today, we discuss Trump Media’s merger with a nuclear fusion company, a troubling holiday spending trend and a blockbuster Christ",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd1%2Fea%2F4426cb7543c5b6c8dafd530e3065%2Fdad30e6c-124e-4ff3-94ee-3846a09f460e.jpg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2598 - Dave Smith",
+      "link": "https://traffic.megaphone.fm/GLT7935167962.mp3",
+      "pubDate": "2026-12-17T18:00:00.000Z",
+      "duration": "9623",
+      "summary": "Dave Smith is a comedian, political commentator, and host of the \"Part of the Problem\" podcast. He is currently on tour.www.youtube.com/@PartOfTheProblemwww.partoftheproblem.comwww.comicdavesmith.com ",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/f8324736-f9ba-11f1-906c-774e437b400e/image/a36c41b94576277bcd892c24ce52927d.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -440,6 +528,17 @@
       "art": "https://static.libsyn.com/p/assets/c/6/f/f/c6fffd5328dd944b27a2322813b393ee/WhatsApp_Image_2026-12-16_at_15.55.21.jpeg"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2597 - Timothy Alberino",
+      "link": "https://traffic.megaphone.fm/GLT3401464324.mp3",
+      "pubDate": "2026-12-16T18:00:00.000Z",
+      "duration": "10396",
+      "summary": "Timothy Alberino is an author, lecturer, and explorer. \"The Book of Giants, the Book of Jubilees, and the Genesis Apocryphon,\" a new book featuring an introduction and commentary by Alberino, is avail",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/8e5bcebc-ca16-11ee-89f0-0fa0b9bdfc7c/image/8be4c98f6aff9e407c1257ce3c35beea.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "allin",
       "showName": "All-In",
       "category": "tech",
@@ -471,6 +570,17 @@
       "duration": "565",
       "summary": "It’s been a tumultuous month for Nvidia. In an embarrassing public hearing, Jensen Huang said the company would hire a Chief Compliance Officer. Today, we explain what a CCO does and if they could eve",
       "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7c%2Fd1%2F9764d6974d70aa8db4e35bc205e9%2Ff4d54c6c-e5d0-4a5f-894a-ddc406554b4a.jpg"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2596 - William Shatner",
+      "link": "https://traffic.megaphone.fm/GLT7379383758.mp3",
+      "pubDate": "2026-12-15T18:00:00.000Z",
+      "duration": "12310",
+      "summary": "William Shatner is an Emmy and Golden Globe Award-winning actor, author, and musician best known for his role as Captain James T. Kirk on \"Star Trek,\" as well as for his leading roles on \"T.J. Hooker\"",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/d094be70-f820-11f1-a55b-830b27c3ed42/image/acde6c8878927c5ae4a596d588635174.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
@@ -539,6 +649,17 @@
       "art": "https://static.libsyn.com/p/assets/a/3/8/9/a38939aa311e73dc27a2322813b393ee/1_Pod_E300-20261212-q63fpey6rw.png"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "JRE MMA Show #190 with Arman Tsarukyan",
+      "link": "https://traffic.megaphone.fm/GLT9590839885.mp3",
+      "pubDate": "2026-12-11T18:00:00.000Z",
+      "duration": "8163",
+      "summary": "Joe sits down with Arman Tsarukyan, a professional mixed martial artist currently competing in the UFC's lightweight division. www.youtube.com/@ArmanTsarukyanOfficialwww.ufc.com/athlete/arman-tsarukya",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/62b8337a-f4f4-11f1-94ab-ffd1bba9fe2e/image/ac99970bf1b14af3d1f7c56fc664a937.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "indicator",
       "showName": "The Indicator",
       "category": "macro",
@@ -559,6 +680,17 @@
       "duration": "1551",
       "summary": "Artificial intelligence (AI) is beginning to change not only how lawyers work, but also how legal services are priced, delivered, and scaled, says Winston Weinberg, co-founder and CEO of Harvey. He ex",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2595 - Jessica Jackson & Josh Dubin",
+      "link": "https://traffic.megaphone.fm/GLT3909965789.mp3",
+      "pubDate": "2026-12-10T18:00:00.000Z",
+      "duration": "9391",
+      "summary": "Jessica Jackson is an American human rights attorney and chief executive officer at REFORM Alliance. She is also the co-founder of Dream Corps JUSTICE, a national bipartisan effort aimed at reducing A",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/1a473d38-f432-11f1-90cc-cba489ba2db9/image/85ecb3f6e00cad9a5c3c0bcf2654a226.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "indicator",
@@ -583,6 +715,17 @@
       "art": "https://static.libsyn.com/p/assets/0/f/9/3/0f934975f133120427a2322813b393ee/WhatsApp_Image_2026-12-09_at_17.22.43-20261209-8bbo5zrbtq.jpeg"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2594 - Luke Reagan",
+      "link": "https://traffic.megaphone.fm/GLT6385747512.mp3",
+      "pubDate": "2026-12-09T18:00:00.000Z",
+      "duration": "10599",
+      "summary": "Luke \"Caverns\" Reagan is an explorer and YouTuber whose content focuses on lost worlds, archaeology, anthropology, history, and travel. http://www.youtube.com/@LukeCavernshttps://luke-caverns-shop.fou",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/29bea0b6-f36b-11f1-9995-4347dbbd3fdf/image/727badb4068c352ff8351757f0835f84.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "ezraklein",
       "showName": "The Ezra Klein Show",
       "category": "politics",
@@ -603,6 +746,17 @@
       "duration": "1107",
       "summary": "The future of AI involves multiple models for different use cases—and Microsoft is focused on supporting that to deliver the best value to its clients, Amy Hood, the company's CFO, says. Speaking to G",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/d7dd0072-23bb-11e8-a138-ebc0493f0300/image/f42c08e86983fb85b23803bf9d271384.png?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2593 - Dave Stewart",
+      "link": "https://traffic.megaphone.fm/GLT7834883458.mp3",
+      "pubDate": "2026-12-08T18:00:00.000Z",
+      "duration": "10341",
+      "summary": "Dave Stewart is a Grammy Award-winning musician, songwriter, and producer, best known as co-founder of Eurythmics. A Rock & Roll Hall of Fame inductee, four-time BRIT Award winner, and Golden Globe Aw",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/a63fabe0-f2a2-11f1-ba9f-1b2f3f32dee1/image/e22970dc5fca9187c1e372129bd34c91.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "20vc",
@@ -649,6 +803,17 @@
       "art": "https://static.libsyn.com/p/assets/e/d/2/a/ed2a276afb597bb2a04421dee9605cbd/1_Pod_E299.png"
     },
     {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2592 - Taylor McMahon",
+      "link": "https://traffic.megaphone.fm/GLT9754217744.mp3",
+      "pubDate": "2026-12-04T18:00:00.000Z",
+      "duration": "10548",
+      "summary": "Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.www.youtube.com/@tayjmcm www.tayjmcm.com Perplexity: Download the app or ask Perplexity any",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
+    {
       "showId": "talksat",
       "showName": "Talks at GS",
       "category": "finance",
@@ -669,6 +834,17 @@
       "duration": "01:08:10",
       "summary": "Most of us already know that the way we treat animals in industrial agriculture is wrong. In polls, Americans overwhelmingly find many standard factory farming practices unacceptable. But the system c",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
+    },
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2591 - Derek, More Plates More Dates",
+      "link": "https://traffic.megaphone.fm/GLT6030254032.mp3",
+      "pubDate": "2026-12-03T18:00:00.000Z",
+      "duration": "9350",
+      "summary": "Derek is the fitness educator, entrepreneur, and preventive health advocate behind the \"More Plates More Dates\" YouTube channel, podcast, and companion website. He is also a co-founder of Marek Health",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "20vc",
@@ -1251,17 +1427,6 @@
       "pubDate": "2026-09-03T10:00:00.000Z",
       "duration": "45:16",
       "summary": "80 年前，国泰航空第一架飞机 Betsy 降落上海龙华机场；80 年后，一场关于飞行的对谈，在这片曾经的机场旧址展开：从最初连接几座城市的货运与客运航线，到今天遍布世界的航空网络，一架飞机、一座机场，一条航线如何改变人们抵达远方的方式，又如何深刻影响一座城市的发展，乃至一个国家与世界之间的关系？ 8月末，在「国泰航空八十周年庆典」现场，国泰航空联合「声东击西」进行了一场线下圆桌。我们邀请到了北京",
-      "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
-    },
-    {
-      "showId": "etw",
-      "showName": "声东击西",
-      "category": "zh",
-      "title": "#402 即将中断的粮食援助：一个中国人在南苏丹看到的饥饿",
-      "link": "https://etw.fm/2222",
-      "pubDate": "2026-08-27T10:45:00.000Z",
-      "duration": "41:21",
-      "summary": "当最基本的粮食援助可能在几周后停止，生活在南苏丹难民营里的人们，接下来要靠什么活下去？ 2026 年 8 月，联合国世界粮食计划署与联合国难民署发出警告：由于人道主义援助资金严重不足，南苏丹超过 24 万名难民和寻求庇护者可能在数周内失去粮食援助，其中绝大多数是妇女和儿童。 本期节目，我们采访了正在世界粮食计划署（WFP）南苏丹国家办公室工作的王宏锐。不久前，他第一次前往位于南苏丹西北部阿维尔的难",
       "art": "https://cdn.fireside.fm/file/fireside-images-2024/podcasts/images/8/8dd8a56f-9636-415a-8c00-f9ca6778e511/cover.jpg?v=4"
     },
     {
