@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T00:44:58.735Z",
+    "updatedAt": "2026-12-31T15:36:53.822Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "indicator",
+      "showName": "The Indicator",
+      "category": "macro",
+      "title": "Why boardinghouses could make a comeback",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6084141/why-boardinghouses-could-make-a-comeback",
+      "pubDate": "2026-12-31T08:00:00.000Z",
+      "duration": "601",
+      "summary": "There is a burgeoning effort across the U.S. to revive boardinghouses, aka single room occupancy units or SROs, as a solution to the housing crisis. But what happened to them in the first place? We tr",
+      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc2%2F7d%2F2d623d33449a88e44406191d9e6b%2F48d0aa18-d57c-4bac-a37a-224070915c78.jpg"
+    },
     {
       "showId": "etw",
       "showName": "声东击西",
@@ -691,17 +702,6 @@
       "duration": "9391",
       "summary": "Jessica Jackson is an American human rights attorney and chief executive officer at REFORM Alliance. She is also the co-founder of Dream Corps JUSTICE, a national bipartisan effort aimed at reducing A",
       "art": "https://megaphone-images.spotifycdn.com/podcasts/1a473d38-f432-11f1-90cc-cba489ba2db9/image/85ecb3f6e00cad9a5c3c0bcf2654a226.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
-    },
-    {
-      "showId": "indicator",
-      "showName": "The Indicator",
-      "category": "macro",
-      "title": "How GTA VI could fix the gender gap",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6070960/how-gta-vi-could-fix-the-gender-gap",
-      "pubDate": "2026-12-10T08:00:00.000Z",
-      "duration": "569",
-      "summary": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason. Could the latest installment of Rockstar’s popular crime sim",
-      "art": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F32%2Fd1%2F6a9b0e0d4e43b8d0c84b162a9d1c%2Fe417a302-4a5a-4413-9dce-a256a61a13b6.jpg"
     },
     {
       "showId": "20vc",
