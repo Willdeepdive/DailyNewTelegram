@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T15:36:53.822Z",
+    "updatedAt": "2026-12-31T20:49:42.029Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2603 - Brian Simpson",
+      "link": "https://traffic.megaphone.fm/GLT2704339099.mp3",
+      "pubDate": "2026-12-31T18:00:00.000Z",
+      "duration": "11597",
+      "summary": "Brian Simpson is a comedian, writer, host of the \"Bottom of the Barrel\" comedy show at the Comedy Mothership, and host of the podcast \"BS with Brian Simpson.\" His special, \"Live from the Mothership,\" ",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/b626661a-04af-11f2-9cea-63ca4e4bd817/image/ab13f990c1671deccbef732f45817196.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "indicator",
       "showName": "The Indicator",
@@ -834,17 +845,6 @@
       "duration": "01:08:10",
       "summary": "Most of us already know that the way we treat animals in industrial agriculture is wrong. In polls, Americans overwhelmingly find many standard factory farming practices unacceptable. But the system c",
       "art": "https://image.simplecastcdn.com/images/47913775-afcf-4643-935f-31f1dcc86cfb/6a0e5e15-04a3-47c8-9c50-2f2fe8e84437/3000x3000/teks-album-20art-3000px.jpg?aid=rss_feed"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2591 - Derek, More Plates More Dates",
-      "link": "https://traffic.megaphone.fm/GLT6030254032.mp3",
-      "pubDate": "2026-12-03T18:00:00.000Z",
-      "duration": "9350",
-      "summary": "Derek is the fitness educator, entrepreneur, and preventive health advocate behind the \"More Plates More Dates\" YouTube channel, podcast, and companion website. He is also a co-founder of Marek Health",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/9ec8db8c-eecb-11f1-b33e-5f3e3111b1fc/image/46bbc3871dbb43585ffa5a21f0a19a2a.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "20vc",
