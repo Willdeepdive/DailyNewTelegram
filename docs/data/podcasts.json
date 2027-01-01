@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2027-01-01T15:58:07.287Z",
+    "updatedAt": "2027-01-01T21:13:31.369Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "jre",
+      "showName": "Joe Rogan Experience",
+      "category": "general",
+      "title": "#2604 - Joey Diaz",
+      "link": "https://traffic.megaphone.fm/GLT9384942284.mp3",
+      "pubDate": "2027-01-01T18:00:00.000Z",
+      "duration": "9150",
+      "summary": "Joey Diaz is a stand-up comedian, actor, and writer. He is the host of the podcast “The Church of What’s Happening Now: The New Testament” and the author of “Tremendous: The Life of a Comedy Savage.” ",
+      "art": "https://megaphone-images.spotifycdn.com/podcasts/db931366-0578-11f2-b4cd-af9aed695881/image/4d169f6caebe4dac4c39e00ff801cee9.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
+    },
     {
       "showId": "lexfridman",
       "showName": "Lex Fridman Podcast",
@@ -823,17 +834,6 @@
       "duration": "01:26:40",
       "summary": "(0:00) RIP Warren Buffett: Legacy and lessons (14:08) What Jensen's return means, contentious hearings, spy narrative shift, state-controlled AI (29:33) Market reaction, Nvidia's new world, open sourc",
       "art": "https://static.libsyn.com/p/assets/e/d/2/a/ed2a276afb597bb2a04421dee9605cbd/1_Pod_E299.png"
-    },
-    {
-      "showId": "jre",
-      "showName": "Joe Rogan Experience",
-      "category": "general",
-      "title": "#2592 - Taylor McMahon",
-      "link": "https://traffic.megaphone.fm/GLT9754217744.mp3",
-      "pubDate": "2026-12-04T18:00:00.000Z",
-      "duration": "10548",
-      "summary": "Taylor McMahon hosts a YouTube channel investigating conspiracies, the supernatural, and alternative history.www.youtube.com/@tayjmcm www.tayjmcm.com Perplexity: Download the app or ask Perplexity any",
-      "art": "https://megaphone-images.spotifycdn.com/podcasts/9cfa3dd0-ef86-11f1-9cf3-0bb635701bd0/image/ec37e14da321f46fb09d43ac00675760.jpg?max-w=3000&amp;max-h=3000&amp;fit=crop&amp;auto=format,compress"
     },
     {
       "showId": "talksat",
