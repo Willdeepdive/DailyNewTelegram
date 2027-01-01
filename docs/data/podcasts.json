@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T20:49:42.029Z",
+    "updatedAt": "2027-01-01T01:01:39.281Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "lexfridman",
+      "showName": "Lex Fridman Podcast",
+      "category": "tech",
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying Privacy",
+      "link": "https://lexfridman.com/bruce-schneier/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bruce-schneier",
+      "pubDate": "2026-12-31T23:31:18.000Z",
+      "duration": "2:47:45",
+      "summary": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hackers Mind and his classic book, Applied Cryptography. For more than 30 years, he has been stud",
+      "art": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -1604,17 +1615,6 @@
       "duration": "01:03:40",
       "summary": "In this BG2 guest interview, Altimeter Partner Apoorv Agrawal sits down with Nick Turley of OpenAI for a deep dive into how ChatGPT became one of the fastest-growing products in history—and what comes",
       "art": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40236188/40236188-1706073929930-da002b9be1355.jpg"
-    },
-    {
-      "showId": "lexfridman",
-      "showName": "Lex Fridman Podcast",
-      "category": "tech",
-      "title": "#493 – Jeff Kaplan: World of Warcraft, Overwatch, Blizzard, and Future of Gaming",
-      "link": "https://lexfridman.com/jeff-kaplan/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=jeff-kaplan",
-      "pubDate": "2026-03-11T20:37:33.000Z",
-      "duration": "5:16:57",
-      "summary": "Jeff Kaplan is a legendary Blizzard game designer of World of Warcraft and Overwatch, now preparing to launch a new game, The Legend of California, from his new studio Kintsugiyama available to wishli",
-      "art": "https://lexfridman.com/wordpress/wp-content/uploads/powerpress/lex_fridman_podcast_cover_3000.jpg"
     },
     {
       "showId": "acquired",
