@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2027-01-01T15:58:00.209Z",
+  "generatedAt": "2027-01-02T14:44:36.278Z",
   "items": [
-    {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-      "link": "https://newslink.reuters.com/click/49085752.55957/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249UmV1dGVycy1CdXNpbmVzcyZ1dG1fdGVybT0xMjI1MjYmdXRtX2NvbnRlbnQ9MTIyNTI2JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158Baed9e9e5",
-      "author": "Reuters Business",
-      "source": "newsletter:Reuters Business",
-      "pubDate": "2026-12-25T13:00:34.000Z",
-      "summary": "96 His comments drew a warning of countermeasures from Beijing and &zwnj;raised the prospect of renewed trade tensions between the world's two biggest economies. --> Reuters Business Reuters Business Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Meta ordere",
-      "llmComment": null
-    },
-    {
-      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-      "link": "https://newslink.reuters.com/click/49086905.47958/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMjUyNiZ1dG1fY29udGVudD0xMjI1MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158Be6c934ef",
-      "author": "Reuters Technology Roundup",
-      "source": "newsletter:Reuters Technology Roundup",
-      "pubDate": "2026-12-25T16:00:28.000Z",
-      "summary": "96 His comments drew a warning of countermeasures from Beijing and &zwnj;raised the prospect of renewed trade tensions between the world's two biggest economies. --> Technology Roundup Technology Roundup Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Pope Le",
-      "llmComment": null
-    },
     {
       "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
       "link": "https://newslink.reuters.com/click/49092046.60995/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTEyMjYyNiZ1dG1fY29udGVudD0xMjI2MjYmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B60f27bef",
@@ -134,6 +116,24 @@
       "source": "newsletter:Reuters Business",
       "pubDate": "2027-01-01T13:00:30.000Z",
       "summary": "96 US President Donald Trump raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, stopping short of ​the doubling of tariffs he had previously threatened. --> Reuters Business Reuters Business US raises tariff on Canadian autos, intensifying trade war New York’s AI saf",
+      "llmComment": null
+    },
+    {
+      "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+      "link": "https://newslink.reuters.com/click/49178034.51622/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249VGVjaG5vbG9neS1Sb3VuZHVwJnV0bV90ZXJtPTAxMDEyNyZ1dG1fY29udGVudD0wMTAxMjcmbGN0Zz02OTlkOGY2OTc1YTU3MDA4YTUwM2YxNTgmdXNlcl9lbWFpbD0yZmI3NjFhNGQwNTgzYjM4MmZmNTMyMmFiMWIwMjYzNDAxNzYxMjNhMmViYzc5NjE0MWJmMWUyZTdlMDk3YTRi/699d8f6975a57008a503f158B46bfeb2c",
+      "author": "Reuters Technology Roundup",
+      "source": "newsletter:Reuters Technology Roundup",
+      "pubDate": "2027-01-01T16:00:36.000Z",
+      "summary": "96 Italian utility A2A said on Friday that hackers using artificial intelligence had stolen ​personal data belonging to some of &zwnj;its customers in a recent cyberattack, forcing it to suspend online services. --> Technology Roundup Technology Roundup Italian utility A2A says customer data stolen ",
+      "llmComment": null
+    },
+    {
+      "title": "US, Israel reignite war on Iran",
+      "link": "https://newslink.reuters.com/click/49181931.465803/aHR0cHM6Ly9yZXV0ZXJzLmNvbT91dG1fc291cmNlPVNhaWx0aHJ1JnV0bV9tZWRpdW09TmV3c2xldHRlciZ1dG1fY2FtcGFpZ249V2Vla2VuZC1CcmllZmluZyZ1dG1fdGVybT0wMTAyMjcmdXRtX2NvbnRlbnQ9MDEwMjI3JmxjdGc9Njk5ZDhmNjk3NWE1NzAwOGE1MDNmMTU4JnVzZXJfZW1haWw9MmZiNzYxYTRkMDU4M2IzODJmZjUzMjJhYjFiMDI2MzQwMTc2MTIzYTJlYmM3OTYxNDFiZjFlMmU3ZTA5N2E0Yg/699d8f6975a57008a503f158B7797ccc7",
+      "author": "Reuters Weekend Briefing",
+      "source": "newsletter:Reuters Weekend Briefing",
+      "pubDate": "2027-01-02T12:00:36.000Z",
+      "summary": "96 And Iran launches air attacks across the region. Weekend Briefing Weekend Briefing From Reuters Daily Briefing By Robert MacMillan, Reuters.com Weekend Editor The new strikes on Iran follow months follow months of deadlocked talks over the strait of Hormuz and Tehran’s nuclear program. Our live t",
       "llmComment": null
     }
   ]
