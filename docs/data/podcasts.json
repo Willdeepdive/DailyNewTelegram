@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2027-01-01T21:13:31.369Z",
+    "updatedAt": "2027-01-02T14:44:42.667Z",
     "totalEpisodes": 150,
     "health": [
       {
@@ -164,6 +164,17 @@
     }
   ],
   "episodes": [
+    {
+      "showId": "20vc",
+      "showName": "20VC",
+      "category": "vc",
+      "title": "20VC: Sales Playbook Scaling Databricks to $7BN in ARR | Do You Have to Have FDEs To Sell To Enterprise | How Has What Enterprise Buyers Changed | Signing Databricks First $1BN Deal: Lessons Learned with Ron Gabrisko",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-sales-playbook-scaling-databricks-to-7bn-in-arr-do-you-have-to-have-fdes-to-sell-to-enterprise-how-has-what-enterprise-buyers-changed-signing-databricks-first-1bn-deal-lessons-learned-with-ron-gabrisko",
+      "pubDate": "2027-01-02T07:07:00.000Z",
+      "duration": "52:27",
+      "summary": "Ron Gabrisko is the Chief Revenue Officer of Databricks, where he has scaled ARR from $0 to over $7BN. He now oversees a global field organisation of 6,000 people, with Databricks serving the vast maj",
+      "art": "https://static.libsyn.com/p/assets/4/d/8/2/4d82c17d765af48e27a2322813b393ee/WhatsApp_Image_2027-01-01_at_22.22.24.jpeg"
+    },
     {
       "showId": "jre",
       "showName": "Joe Rogan Experience",
@@ -988,17 +999,6 @@
       "duration": "56:36",
       "summary": "Anjney Midha is one of Anthropic's earliest angel investors, backing the company in its founding round in 2021. Previously a General Partner at Andreessen Horowitz, he led investments in Mistral and B",
       "art": "https://static.libsyn.com/p/assets/e/b/d/6/ebd6ee025124bf28a04421dee9605cbd/WhatsApp_Image_2026-11-20_at_16.27.07.jpeg"
-    },
-    {
-      "showId": "20vc",
-      "showName": "20VC",
-      "category": "vc",
-      "title": "20VC: The State of Compute: What Everyone Needs to Know | Why Neo-Clouds are Great Businesses | What Everyone Is Missing About GPU Prices? | How AI Infrastructure Investors Will Win with Kush Bavaria, Co-Founder @ Ornn",
-      "link": "https://thetwentyminutevc.libsyn.com/20vc-the-state-of-compute-what-everyone-needs-to-know-why-neo-clouds-are-great-businesses-what-everyone-is-missing-about-gpu-prices-how-ai-infrastructure-investors-will-win-with-kush-bavaria-co-founder-ornn",
-      "pubDate": "2026-11-21T14:50:00.000Z",
-      "duration": "01:12:30",
-      "summary": "Kush Bavaria is the Co-founder and CEO of Ornn, building the financial market for AI compute. Ornn helps companies price, finance and hedge GPU capacity—bringing the tools of commodity markets to AI i",
-      "art": "https://static.libsyn.com/p/assets/b/3/b/1/b3b1e73c6867eee9a04421dee9605cbd/WhatsApp_Image_2026-11-20_at_16.04.16.jpeg"
     },
     {
       "showId": "allin",
